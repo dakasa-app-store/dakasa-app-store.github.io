@@ -5,29 +5,49 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Help for Needlepoint Thread Calculator (Thread Calc) on iPhone and Android: contact support, restore purchases, and manage or cancel Thread Calc Pro.">
 <title>Needlepoint Thread Calculator (Thread Calc) Support</title>
+<link rel="icon" type="image/png" href="icon-180.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="theme-color" content="#B5154F">
 <style>
-:root { color-scheme: light; }
+@font-face { font-family: "Bricolage Grotesque"; src: url("fonts/BricolageGrotesque_800ExtraBold.ttf") format("truetype"); font-weight: 800; font-style: normal; font-display: swap; }
+:root { color-scheme: light; --ink: #1E1422; --muted: #5B4F61; --rasp: #B5154F; --rasp-dark: #8C0F3C; --line: #E4DDE2; --field: #F5F1F4; }
 * { box-sizing: border-box; }
-body { margin: 0; background: #F5F1E7; color: #192924; font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; -webkit-text-size-adjust: 100%; overflow-wrap: break-word; }
-header, main, footer { max-width: 42rem; margin: 0 auto; padding: 0 1.25rem; }
-header { padding-top: 2rem; }
-h1 { font-size: 1.75rem; line-height: 1.25; margin: 0 0 .75rem; }
-h2 { font-size: 1.3rem; line-height: 1.3; margin: 2.25rem 0 .75rem; }
-h3 { font-size: 1.05rem; line-height: 1.4; margin: 1.5rem 0 .4rem; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; background: #FFFFFF; color: var(--ink); font: 1rem/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; overflow-wrap: break-word; }
+.brand { display: flex; align-items: center; gap: .75rem; max-width: 44rem; margin: 0 auto; padding: 1.5rem 1.25rem 0; color: var(--ink); text-decoration: none; }
+.brand img { width: 48px; height: 48px; border-radius: 11px; flex: none; }
+.brand span { font: 800 1.2rem/1.2 "Bricolage Grotesque", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; letter-spacing: -0.01em; }
+body > header, body > main, body > footer { max-width: 44rem; margin: 0 auto; padding-left: 1.25rem; padding-right: 1.25rem; }
+body > header { padding-top: 1.5rem; }
+main { padding-top: .5rem; padding-bottom: 3rem; }
+main header { padding-top: 1.5rem; }
+h1, h2, h3 { font-family: "Bricolage Grotesque", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; font-weight: 800; letter-spacing: -0.01em; }
+h1 { font-size: 2rem; line-height: 1.15; margin: 0 0 .75rem; }
+h2 { font-size: 1.35rem; line-height: 1.25; margin: 2.5rem 0 .75rem; }
+main h2 { padding-top: 1rem; border-top: 1.5px solid var(--ink); }
+h3 { font-size: 1.1rem; line-height: 1.35; margin: 1.5rem 0 .4rem; }
 p, ul, ol, address { margin: 0 0 1rem; }
 ul, ol { padding-left: 1.4rem; }
-li { margin-bottom: .4rem; }
-a { color: #1C5144; text-underline-offset: 2px; }
-a:hover, a:focus { text-decoration-thickness: 2px; }
-b { font-weight: 600; }
-.lead { font-size: 1.125rem; }
-.muted { color: #46574C; }
-.card { background: #FFFDF7; border: 1px solid #D9DDD0; border-radius: 12px; padding: 1rem 1.25rem .25rem; margin: 0 0 1rem; }
-address { font-style: normal; }
-footer { margin-top: 2.5rem; padding-top: 1rem; padding-bottom: 2.5rem; border-top: 1px solid #D9DDD0; color: #46574C; font-size: .95rem; }
+li { margin: 0 0 .45rem; }
+a { color: var(--rasp); text-decoration-thickness: 1px; text-underline-offset: 2px; overflow-wrap: anywhere; }
+a:hover, a:focus { color: var(--rasp-dark); text-decoration-thickness: 2px; }
+b, strong { font-weight: 650; }
+.lead { font-size: 1.15rem; }
+.muted, .meta { color: var(--muted); }
+.meta { margin-bottom: 1.25rem; }
+.card, nav.toc, address { background: #FFFFFF; border: 1.5px solid var(--ink); border-radius: 12px; box-shadow: 4px 4px 0 var(--ink); padding: 1rem 1.25rem .25rem; margin: 0 0 1.5rem; }
+address { font-style: normal; padding-bottom: 1rem; }
+nav.toc { padding-bottom: 1rem; }
+nav.toc h2 { margin: 0 0 .5rem; padding: 0; border: 0; font-size: 1.05rem; }
+nav.toc ol { margin: 0; padding-left: 1.25rem; }
+nav.toc li { margin: 0 0 .25rem; }
+pre { background: var(--field); border-radius: 12px; padding: 1rem 1.1rem; margin: 0 0 1.5rem; font: .8rem/1.5 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; white-space: pre-wrap; overflow-wrap: anywhere; }
+footer { color: var(--muted); font-size: .95rem; margin-top: 2.5rem; padding-top: 1rem; padding-bottom: 2.5rem; border-top: 1.5px solid var(--ink); }
+main footer { padding-left: 0; padding-right: 0; }
 </style>
 </head>
 <body>
+<a class="brand" href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/"><img src="icon-180.png" alt="" width="48" height="48"><span>Thread Calc</span></a>
 <header>
 <h1>Needlepoint Thread Calculator support</h1>
 <p class="lead">Know how many skeins of yarn or floss to buy for each color of your canvas.</p>
@@ -39,7 +59,7 @@ footer { margin-top: 2.5rem; padding-top: 1rem; padding-bottom: 2.5rem; border-t
 <h2 id="help">Get help</h2>
 <div class="card">
 <p>Email us at <a href="mailto:suporte@dakasa.me?subject=Needlepoint%20Thread%20Calculator%20support">suporte@dakasa.me</a>.</p>
-<p>In the app, tap <b>About</b> (top right), then <b>Contact support</b>. Your email app opens with our address.</p>
+<p>In the app, tap <b>About</b> (top right of the home screen), then <b>Contact support</b>. Your email app opens with our address.</p>
 </div>
 <p>So we can help, please include:</p>
 <ul>
@@ -55,7 +75,7 @@ footer { margin-top: 2.5rem; padding-top: 1rem; padding-bottom: 2.5rem; border-t
 <h2 id="restore">Restore purchases</h2>
 <p>There’s no Thread Calc account. Thread Calc Pro and Remove Ads belong to the App Store or Google Play account that bought them. After you reinstall the app or move to a new phone, sign in to that same account on the phone, then:</p>
 <ol>
-<li>Open the app and tap <b>About</b> (top right).</li>
+<li>Open the app and, on the home screen, tap <b>About</b> (top right).</li>
 <li>Tap <b>Restore purchases</b>.</li>
 </ol>
 <p><b>Restore purchases</b> is also at the bottom of the Thread Calc Pro screen. Purchases don’t move between the App Store and Google Play, so a purchase made on an iPhone can’t be restored on an Android phone, or the other way around.</p>
@@ -67,7 +87,7 @@ footer { margin-top: 2.5rem; padding-top: 1rem; padding-bottom: 2.5rem; border-t
 <p>Thread Calc Pro subscriptions are billed and managed by Apple or Google. You can change or cancel yours at any time.</p>
 
 <h3>From the app</h3>
-<p>While your subscription is active, tap <b>About</b> (top right), then <b>Manage subscription</b>. It opens your App Store or Google Play subscription settings.</p>
+<p>While your subscription is active, tap <b>About</b> (top right of the home screen), then <b>Manage subscription</b>. It opens your App Store or Google Play subscription settings.</p>
 
 <h3>On iPhone</h3>
 <ol>
@@ -118,6 +138,7 @@ footer { margin-top: 2.5rem; padding-top: 1rem; padding-bottom: 2.5rem; border-t
 <ul>
 <li><a href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/privacy-policy.html">Privacy Policy</a></li>
 <li><a href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/terms-of-use.html">Terms of Use</a></li>
+<li><a href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/licenses.html">Font and icon licenses</a></li>
 </ul>
 </section>
 
