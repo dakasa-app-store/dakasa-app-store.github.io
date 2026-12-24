@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Eurokolikot: Album Tesoro -sovelluksen tietosuojakäytäntö iOS:lle ja Androidille, julkaisija DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA.">
+<title>Tietosuojakäytäntö – Eurokolikot: Album Tesoro</title>
+<meta name="theme-color" content="#F1F6F3">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDI0IDEwMjQiPjxnIGlkPSJmdW5kbyI+PHJlY3Qgd2lkdGg9IjEwMjQiIGhlaWdodD0iMTAyNCIgcng9IjIyMCIgZmlsbD0iIzE3Njk0QSIvPjwvZz4gPGcgaWQ9ImRlc2VuaG8iIGZpbGw9IiNGRkZGRkYiPiA8cGF0aCBkPSJNMjgyIDQ4NVY0NDNDMjgyIDM1NC44IDM2MC4yIDMxNyA0MzguNCAzMTdINTg1LjZDNjYzLjggMzE3IDc0MiAzNTQuOCA3NDIgNDQzVjQ4NUg2NjEuNDRBMTUwIDE1MCAwIDAgMCAzNjIuNTYgNDg1WiIgZmlsbD0iI0ZGRkZGRiIvPiA8cGF0aCBkPSJNMjgyIDUxMUgzNjIuNTZBMTUwIDE1MCAwIDAgMCA2NjEuNDQgNTExSDc0MlY2NzNBMzQgMzQgMCAwIDEgNzA4IDcwN0gzMTZBMzQgMzQgMCAwIDEgMjgyIDY3M1oiIGZpbGw9IiNGRkZGRkYiLz4gPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMzg4IDQ5OGExMjQgMTI0IDAgMSAwIDI0OCAwYTEyNCAxMjQgMCAxIDAgLTI0OCAwWk00ODkuMSA1MDAuMDFBMzcuMiAzNy4yIDAgMSAxIDUzNC45IDUwMC4wMUw1NTQuMiA1NjkuOUg0NjkuOFoiIGZpbGw9IiNFOUI5M0UiLz4gPC9nPjwvc3ZnPg==">
+<style>
+/* Eurokolikot: Album Tesoro: colores del diseño (docs/design, prancheta Sistema): papel, tinta y el verde de la hoja para los enlaces.
+   Contraste sobre --fundo: texto 14,8:1; texto-2 7,4:1; link 6,1:1; marcador 3,7:1. */
+:root {
+  color-scheme: light;
+  --fundo: #F1F6F3;
+  --fundo-marca: #FFFFFF;
+  --cartao: #FFFFFF;
+  --borda: #D7E2DC;
+  --texto: #12241C;
+  --texto-2: #40544A;
+  --link: #17694A;
+  --marcador: #6F8379;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; background: var(--fundo); color: var(--texto); font: 1.0625rem/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; overflow-wrap: break-word; }
+.marca { border-bottom: 1px solid var(--borda); background: var(--fundo-marca); }
+.marca a { display: flex; align-items: center; gap: .75rem; max-width: 44rem; margin: 0 auto; padding: .875rem 1.25rem; color: var(--texto); text-decoration: none; font-weight: 600; letter-spacing: .01em; }
+.marca a:hover span, .marca a:focus-visible span { text-decoration: underline; text-underline-offset: 3px; }
+.icone { display: block; flex: none; width: 40px; height: 40px; border-radius: 9px; box-shadow: 0 0 0 1px var(--borda); }
+.icone-grande { display: block; width: 88px; height: 88px; border-radius: 20px; box-shadow: 0 0 0 1px var(--borda); margin: 2rem 0 0; }
+header, main, footer { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
+main header { padding: 0; }
+h1 { font-size: 1.875rem; line-height: 1.2; margin: 1.75rem 0 .75rem; letter-spacing: -.01em; }
+h2 { font-size: 1.3rem; line-height: 1.3; margin: 2.5rem 0 .75rem; padding-top: 1.25rem; border-top: 1px solid var(--borda); }
+h3 { font-size: 1.05rem; line-height: 1.4; margin: 1.5rem 0 .4rem; }
+p, ul, ol { margin: 0 0 1rem; }
+ul, ol { padding-left: 1.4rem; }
+li { margin: 0 0 .5rem; }
+li::marker { color: var(--marcador); }
+a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 3px; overflow-wrap: anywhere; }
+a:hover, a:focus-visible { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; border-radius: 2px; }
+b, strong { font-weight: 600; color: var(--texto); }
+sup { line-height: 0; }
+.lead { font-size: 1.15rem; }
+.muted, .meta { color: var(--texto-2); }
+.card, nav.toc, address { background: var(--cartao); border: 1px solid var(--borda); border-radius: 12px; padding: 1rem 1.25rem; margin: 0 0 1rem; font-style: normal; }
+.card > :last-child, nav.toc > :last-child, address > :last-child { margin-bottom: 0; }
+nav.toc { margin: 1.5rem 0; }
+nav.toc h2 { margin: 0 0 .5rem; padding: 0; border: 0; font-size: 1rem; }
+nav.toc ol { margin: 0; padding-left: 1.25rem; }
+nav.toc li { margin: 0 0 .25rem; }
+footer { margin-top: 2.5rem; padding-top: 1rem; padding-bottom: 2.5rem; border-top: 1px solid var(--borda); color: var(--texto-2); font-size: .95rem; }
+footer a { margin-right: 1rem; }
+</style>
+</head>
+<body>
+<div class="marca"><a href="index.html"><svg class="icone" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><g id="fundo"><rect width="1024" height="1024" fill="#17694A"/></g> <g id="desenho" fill="#FFFFFF"> <path d="M282 485V443C282 354.8 360.2 317 438.4 317H585.6C663.8 317 742 354.8 742 443V485H661.44A150 150 0 0 0 362.56 485Z" fill="#FFFFFF"/> <path d="M282 511H362.56A150 150 0 0 0 661.44 511H742V673A34 34 0 0 1 708 707H316A34 34 0 0 1 282 673Z" fill="#FFFFFF"/> <path fill-rule="evenodd" d="M388 498a124 124 0 1 0 248 0a124 124 0 1 0 -248 0ZM489.1 500.01A37.2 37.2 0 1 1 534.9 500.01L554.2 569.9H469.8Z" fill="#E9B93E"/> </g></svg><span>Eurokolikot: Album Tesoro</span></a></div>
+<main>
+<header>
+<h1>Eurokolikot: Album Tesoro -sovelluksen tietosuojakäytäntö</h1>
+<p class="meta"><strong>Voimassa alkaen:</strong> 24. joulukuuta 2026</p>
+</header>
+
+<p>Tässä käytännössä kerrotaan, miten Eurokolikot: Album Tesoro -sovellus iOS:lle ja Androidille (”sovellus”) käsittelee tietoja. Puhelimessa sovelluksen nimi on Album Tesoro. Sitä tarjoaa Suomessa ja muissa euromaissa App Storessa ja Google Playssa brasilialainen rajavastuuyhtiö DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA (”me”).</p>
+
+<nav class="toc" aria-labelledby="toc">
+<h2 id="toc">Sisältö</h2>
+<ol>
+<li><a href="#resumen">Tiivistelmä</a></li>
+<li><a href="#movil">Mitä puhelimeesi tallentuu</a></li>
+<li><a href="#recogida">Mitä keräämme</a></li>
+<li><a href="#admob">Google AdMobin mainokset</a></li>
+<li><a href="#compras">Ostot</a></li>
+<li><a href="#opciones">Suostumus ja mainosvalinnat</a></li>
+<li><a href="#menores">Alaikäiset</a></li>
+<li><a href="#conservacion">Säilytys ja poistaminen</a></li>
+<li><a href="#rgpd">Oikeutesi ja GDPR</a></li>
+<li><a href="#seguridad">Tietoturva</a></li>
+<li><a href="#cambios">Käytännön muutokset</a></li>
+<li><a href="#contacto">Yhteystiedot</a></li>
+</ol>
+</nav>
+
+<section id="resumen">
+<h2>Tiivistelmä</h2>
+<ul>
+<li>Sovelluksessa ei ole tilejä eikä rekisteröitymistä. Meillä ei ole sovellukselle palvelimia, emmekä koskaan saa kokoelmaasi.</li>
+<li>Merkitsemäsi kolikot ja asetuksesi tallentuvat vain puhelimeesi.</li>
+<li>Jos otat käyttöön ilmoitukset uusista kolikoista, sovellus ajastaa ne puhelimessasi. Emme saa mitään ilmoitustunnistetta.</li>
+<li>Emme käytä omia tilasto- tai kaatumisraporttityökaluja.</li>
+<li>Ilmaisversiossa näkyy Google AdMobin mainoksia. Google kerää joitakin tietoja puhelimesta ja käytöstä, jotta se voi näyttää ja mitata mainoksia. Googlen viesti pyytää lupaasi kohdennettuihin mainoksiin ja tietojen tallentamiseen puhelimeesi. iPhonessa sovellus ei seuraa sinua siinä merkityksessä, jonka Apple sanalle antaa. Kun käytössä on Album Tesoro Pro tai ”Poista mainokset”, sovellus ei enää pyydä mainoksia.</li>
+<li>Ostot kulkevat Applen tai Googlen kautta. Avautuessaan sovellus tarkistaa RevenueCatista, mitä olet ostanut. Se käyttää satunnaista tunnistetta, jota ei ole yhdistetty nimeesi eikä tiliisi.</li>
+<li>Sinulla on GDPR:n mukaiset oikeudet, ja voit tehdä valituksen tietosuojavaltuutetun toimistolle.</li>
+</ul>
+</section>
+
+<section id="movil">
+<h2>Mitä puhelimeesi tallentuu</h2>
+<p>Sovellus käyttää tilaa, jonka järjestelmä varaa kullekin sovellukselle, ja tallentaa siihen:</p>
+<ul>
+<li><strong>Kokoelmasi:</strong> mitkä kolikot olet merkinnyt ja montako sinulla on kutakin.</li>
+<li><strong>Asetuksesi:</strong> kielen, oman maasi, albumin näkymän ja, jos olet ottanut ilmoitukset käyttöön, niiden maat. Ensimmäisellä kerralla sovellus ehdottaa kieltä ja maata puhelimen kielen ja alueen perusteella; se ei käytä sijaintiasi.</li>
+<li><strong>Käyttötahdin:</strong> montako kertaa ja monenako päivänä olet avannut sovelluksen ja onko Pro-tarjous ja arvostelupyyntö jo näytetty, jotta niitä ei toisteta.</li>
+<li><strong>Ostojesi tilan:</strong> ovatko Pro tai ”Poista mainokset” käytössä, jotta sovellus toimii ilman verkkoyhteyttä. Myös RevenueCatin SDK tallentaa satunnaisen tunnisteesi ja kopion ostoistasi.</li>
+</ul>
+<p>Lukuun ottamatta sitä, mitä RevenueCatin SDK lähettää RevenueCatille (katso ”<a href="#compras">Ostot</a>”), nämä tiedot eivät poistu puhelimestasi: emme voi nähdä emmekä palauttaa niitä.</p>
+<p>Jos puhelimesi varmuuskopioi sovelluksia (iCloudilla tai Google-tililläsi), nämä tiedot voivat sisältyä varmuuskopioihin. Apple tai Google hallinnoi niitä omien ehtojensa mukaisesti.</p>
+<p><strong>Jakaminen ja vienti.</strong> Listat ja taulukot luodaan puhelimessasi, ja ne menevät vain valitsemaasi sovellukseen tai valitsemallesi henkilölle.</p>
+<p><strong>Ilmoitukset.</strong> Ne ovat pois päältä, kunnes otat ne käyttöön. Ne tulevat puhelimesta itsestään, enintään yksi kuukaudessa, ja voit poistaa ne käytöstä sovelluksessa tai puhelimen asetuksissa.</p>
+<p id="correo"><strong>Meille kirjoittaminen.</strong> Jos lähetät meille sähköpostia, saamme osoitteesi ja sen, mitä kerrot. Käytämme niitä vain vastataksemme sinulle ja säilytämme niitä enintään 24 kuukautta.</p>
+</section>
+
+<section id="recogida">
+<h2>Mitä keräämme</h2>
+<p>Me emme saa emmekä tallenna sovelluksesta henkilötietoja, emmekä myy tietoja. Sovelluksessa on kaksi muiden yritysten palvelua, jotka keräävät tietoja puhelimestasi: Google AdMob ja RevenueCat. Koska keruu tapahtuu sovelluksessa, App Storen ja Google Playn tuotesivut esittävät sen sovelluksen tekemänä. AdMobista saamme vain koosteraportteja, kuten nähtyjen mainosten määrän maittain, eikä sinua voi tunnistaa niistä.</p>
+</section>
+
+<section id="admob">
+<h2>Google AdMobin mainokset</h2>
+<p>Sovellus näyttää mainoksia Google Mobile Ads SDK:n (AdMob) avulla. Suostumusviestiin se käyttää Googlen User Messaging Platform (UMP) SDK:ta, joka noudattaa IAB Europen TCF-kehystä. Googlen julkaisemien tietojen mukaan SDK kerää ja lähettää Googlelle seuraavat tiedot, kun sovellus pyytää tai näyttää mainoksen:</p>
+<ul>
+<li><strong>IP-osoite,</strong> jonka perusteella voidaan arvioida likimääräinen sijaintisi;</li>
+<li><strong>sovelluksen käyttö,</strong> kuten avaamiset, napautukset ja nähdyt mainokset;</li>
+<li><strong>diagnostiikkatiedot,</strong> kuten suorituskyky ja kaatumiset;</li>
+<li><strong>laitteen tunnisteet.</strong> Androidissa mainostunnus, sovellusjoukon tunnus ja tarvittaessa muita tunnisteita. iOS:ssä tunnisteita, jotka rajoittuvat yhteen sovellukseen tai julkaisijaan; mainostunnus (IDFA) lähetetään vain, jos sallit seurannan, eikä tämä sovellus pyydä sitä;</li>
+<li><strong>mainontatiedot,</strong> kuten näkemäsi mainokset.</li>
+</ul>
+<p>Google käyttää niitä mainosten näyttämiseen ja mittaamiseen, tilastoihin ja petosten estämiseen. Androidissa mainokset voivat valintasi mukaan olla kohdennettuja (sen perusteella, mitä teet tässä ja muissa sovelluksissa ja verkkosivustoilla) tai kohdentamattomia (asiayhteyden, kuten tämän sovelluksen ja likimääräisen sijaintisi, perusteella).</p>
+<p>iPhonessa sovellus ei pyydä lupaa seurantaan ja pyytää Googlelta vain kohdentamattomia mainoksia. Google valitsee ne asiayhteyden perusteella ja voi käyttää laitteen tietoja rajoittaakseen, montako kertaa näet saman mainoksen, laskeakseen mainoksia ja estääkseen petoksia. Mainoksesta tulevien asennusten laskemiseen Google voi käyttää Applen SKAdNetworkia, joka ei tunnista sinua.</p>
+<p>Lisätietoja Googlelta:</p>
+<ul>
+<li>tietosuojakäytäntö: <a href="https://policies.google.com/privacy?hl=fi">https://policies.google.com/privacy?hl=fi</a></li>
+<li>miten Google käyttää tietoja sovelluksista, jotka käyttävät sen palveluja: <a href="https://policies.google.com/technologies/partner-sites?hl=fi">https://policies.google.com/technologies/partner-sites?hl=fi</a></li>
+<li>SDK:n tiedot Androidissa: <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">https://developers.google.com/admob/android/privacy/play-data-disclosure</a></li>
+<li>SDK:n tiedot iOS:ssä: <a href="https://developers.google.com/admob/ios/privacy/data-disclosure">https://developers.google.com/admob/ios/privacy/data-disclosure</a></li>
+</ul>
+<p>Google on ainoa sovellukseen liitetty mainospalvelu. Mainospaikan täyttämiseksi se voi tehdä yhteistyötä muiden yritysten kanssa, ja mainos voi latautua niiden palvelimilta. Luettelo yrityksistä on suostumusviestissä. Googlen tietojen käyttöön sovelletaan sen tietosuojakäytäntöä ja sen julkaisijasopimuksia, jotka edellyttävät vähintään tämän käytännön tasoista suojaa.</p>
+</section>
+
+<section id="compras">
+<h2>Ostot</h2>
+<p>Album Tesoro Pro (kuukausi- tai vuositilaus) ja ”Poista mainokset” (kertamaksu) myydään App Storessa ja Google Playssa. Apple tai Google käsittelee maksun; emme koskaan näe korttiasi, nimeäsi emmekä tiliäsi.</p>
+<p>Ostojen käyttöönottoon ja palauttamiseen toisessa puhelimessa sovellus käyttää RevenueCat, Inc. -yhtiötä, joka toimii puolestamme henkilötietojen käsittelijänä. Kun avaat sovelluksen, ostat jotain tai palautat ostoja, sen SDK lähettää RevenueCatille:</p>
+<ul>
+<li><strong>satunnaisen tunnisteen,</strong> joka on luotu puhelimessasi ja jota ei ole yhdistetty nimeesi, sähköpostiisi eikä tiliisi;</li>
+<li><strong>iPhonessa toimittajatunnisteen (IDFV),</strong> jonka Apple antaa kaikille saman julkaisijan sovelluksille yhdessä laitteessa. Se ei ole mainostunnus;</li>
+<li><strong>ostohistoriasi:</strong> tuotteen, hinnan ja valuutan, tapahtuman tunnisteen sekä oston, uusiutumisen, kokeilun ja perumisen päivämäärät. Myös Apple ja Google ilmoittavat sille muutoksista;</li>
+<li><strong>teknisiä tietoja,</strong> kuten sovelluksen ja järjestelmän version, kaupan maan ja IP-osoitteesi, josta se voi päätellä maasi.</li>
+</ul>
+<p>Käytämme näitä tietoja vain antaaksemme sinulle sen, mistä olet maksanut, palauttaaksemme sen, selvittääksemme laskutuskysymyksiä ja nähdäksemme myynnin koosteraportteja. RevenueCat ei käytä tietoja mainosten näyttämiseen sinulle, ja sopimuksemme velvoittaa sen suojaamaan niitä vähintään tämän käytännön mukaisesti. Sen tietosuojakäytäntö: <a href="https://www.revenuecat.com/privacy/">https://www.revenuecat.com/privacy/</a></p>
+<p>Tilausvaihtoehdoista, ilmaisesta kokeilusta, uusiutumisesta ja peruuttamisoikeudesta kerrotaan <a href="terms-of-use.html">käyttöehdoissa</a>.</p>
+</section>
+
+<section id="opciones">
+<h2>Suostumus ja mainosvalinnat</h2>
+<ul>
+<li><strong>Suostumusviesti.</strong> Suomessa, kuten muuallakin Euroopan talousalueella, kohdennettuihin mainoksiin sekä tietojen tallentamiseen puhelimeesi ja lukemiseen siitä mainontaa varten tarvitaan suostumuksesi. Sovellus näyttää Googlen viestin ennen ensimmäistä mainosta ja uudelleen, kun vastauksesi on uusittava. UMP SDK tallentaa vastauksen puhelimeesi.</li>
+<li><strong>Vastauksen muuttaminen tai peruminen.</strong> Napauta <strong>Asetukset &gt; Mainosten tietosuoja</strong>. Valinta näkyy niin kauan kuin sovelluksessa on mainoksia. Suostumuksen peruminen ei vaikuta siihen, mitä on tehty ennen sitä.</li>
+<li><strong>Seuranta iPhonessa.</strong> Sovellus ei pyydä lupaa seurata sinua, eikä sovellus tai Google käytä IDFA-tunnistetta.</li>
+<li><strong>Mainostunnus Androidissa.</strong> Voit nollata tai poistaa sen puhelimen asetuksissa kohdassa Yksityisyys &gt; Mainokset tai Google &gt; Mainokset.</li>
+<li><strong>Googlen asetukset.</strong> Jos sinulla on Google-tili, voit hallita kohdentamista osoitteessa <a href="https://myadcenter.google.com/">https://myadcenter.google.com/</a>.</li>
+</ul>
+<p>Jos et hyväksy kohdennettuja mainoksia, näet edelleen mainoksia, mutta ne ovat kohdentamattomia tai rajoitettuja.</p>
+</section>
+
+<section id="menores">
+<h2>Alaikäiset</h2>
+<p>Sovellus sopii kaikenikäisille ja on tehty ennen kaikkea kolikoiden keräilijöille. Sitä ei ole suunnattu alle 13-vuotiaille, emmekä kerää tietoisesti heidän henkilötietojaan.</p>
+<p>Suomessa alaikäinen voi itse antaa suostumuksen tietojensa käsittelyyn verkkopalvelussa 13 vuotta täytettyään; sitä nuoremmalta tarvitaan huoltajan suostumus (tietosuojalain (1050/2018) 5 § ja GDPR:n 8 artikla). Jos olet alle 13-vuotias, älä hyväksy Googlen viestiä yksin: hylkää se tai päättäkää yhdessä huoltajasi kanssa.</p>
+<p>Jos epäilet, että alaikäinen on lähettänyt meille henkilötietoja esimerkiksi sähköpostissa, kirjoita osoitteeseen <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a>, niin poistamme ne.</p>
+</section>
+
+<section id="conservacion">
+<h2 id="retention">Säilytys ja poistaminen</h2>
+<ul>
+<li><strong>Puhelimessasi olevat tiedot</strong> säilyvät, kunnes muutat niitä tai poistat sovelluksen. Sovelluksen poistaminen poistaa kokoelmasi, asetuksesi ja mainoksia koskevan vastauksesi, ellei puhelimen varmuuskopio säilytä niitä. Jos lopetat Pro-tilauksen, kokoelmasi pysyy puhelimessasi.</li>
+<li><strong>Meillä ei ole kopiota</strong> kokoelmastasi, joten emme voi palauttaa sitä.</li>
+<li><strong>RevenueCatin tietoja</strong> säilytetään niin kauan kuin niitä tarvitaan ostojen tarkistamiseen, palauttamiseen tai todentamiseen, ja tositteita niin kauan kuin vero- ja kirjanpitosäännöt vaativat. Jos haluat, että tiedot poistetaan, kirjoita meille ja mainitse kuittisi tilausnumero; poistamisen jälkeen ostoa ei ehkä voi enää palauttaa. Jos et ole koskaan ostanut mitään, emme voi tietää, mitkä tiedot ovat sinun; sovelluksen poistaminen poistaa tunnisteen puhelimestasi.</li>
+<li><strong>Googlen AdMobilla keräämiin tietoihin</strong> sovelletaan Googlen sääntöjä: <a href="https://policies.google.com/technologies/retention?hl=fi">https://policies.google.com/technologies/retention?hl=fi</a>.</li>
+<li><strong>Sähköposteja</strong> säilytetään enintään 24 kuukautta ja lyhyempään, jos pyydät sitä.</li>
+</ul>
+</section>
+
+<section id="rgpd">
+<h2>Oikeutesi ja GDPR</h2>
+<p>Tietojen käsittelyyn sovelletaan yleistä tietosuoja-asetusta (EU) 2016/679 (GDPR) ja tietosuojalakia (1050/2018).</p>
+
+<h3 id="responsable">Rekisterinpitäjä</h3>
+<p>DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA, Estr. João Ducim 12, Jardim Jamaica, Santo André – SP, 09185-000, Brasilia, <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a>. RevenueCat käsittelee ostotietoja puolestamme. Google on erillinen rekisterinpitäjä niille tiedoille, jotka se kerää SDK:llaan; me vastaamme siitä, että olemme liittäneet SDK:n sovellukseen, ja suostumuksesi pyytämisestä. Apple ja Google ovat rekisterinpitäjiä maksujen osalta.</p>
+
+<h3 id="finalidades">Käyttötarkoitukset ja oikeusperusteet</h3>
+<ul>
+<li><strong>Kohdennetut mainokset sekä tietojen tallentaminen puhelimeesi ja lukeminen siitä mainontaa varten:</strong> suostumuksesi (GDPR, 6 artiklan 1 kohdan a alakohta, ja sähköisen viestinnän palveluista annetun lain (917/2014) 205 §). Voit perua sen milloin haluat.</li>
+<li><strong>Kohdentamattomat mainokset, mittaaminen ja petosten estäminen:</strong> oikeutettu etumme ylläpitää ilmaisversiota ja suojata sovellusta (GDPR, 6 artiklan 1 kohdan f alakohta).</li>
+<li><strong>Ostojen tarkistaminen, käyttöönotto ja palauttaminen:</strong> sopimuksen täytäntöönpano (GDPR, 6 artiklan 1 kohdan b alakohta) ja sovelluksen avautuessa tehtävän tarkistuksen osalta oikeutettu etumme tietää, onko jotain otettava käyttöön (GDPR, 6 artiklan 1 kohdan f alakohta).</li>
+<li><strong>Ostotositteiden säilyttäminen:</strong> oikeutettu etumme noudattaa meitä koskevia vero- ja kirjanpitosääntöjä ja puolustaa oikeuksiamme (GDPR, 6 artiklan 1 kohdan f alakohta).</li>
+<li><strong>Sähköposteihisi vastaaminen:</strong> oikeutettu etumme vastata sinulle (GDPR, 6 artiklan 1 kohdan f alakohta).</li>
+<li><strong>Tiedot, jotka ovat vain puhelimessasi:</strong> ne eivät tule meille, ja niiden tallentaminen on välttämätöntä pyytämääsi palvelua varten.</li>
+</ul>
+<p>Sinun ei ole pakko antaa meille henkilötietoja: sovellus toimii ilman tiliä. Emme tee automaattisia päätöksiä, jotka vaikuttaisivat sinuun merkittävästi.</p>
+
+<h3 id="destinatarios">Kuka saa tiedot</h3>
+<p>Google ja suostumusviestissä luetellut mainosyritykset; RevenueCat, Inc. (Yhdysvallat); Apple ja Google maksujen osalta; ja me, kun lähetät meille sähköpostia. Emme myy tietojasi emmekä anna niitä kenellekään muulle, ellei laki velvoita siihen.</p>
+
+<h3 id="transferencias">Siirrot Euroopan unionin ulkopuolelle</h3>
+<p>Google ja RevenueCat voivat käsitellä tietoja Yhdysvalloissa ja muissa maissa. Julkaisemiensa tietojen mukaan ne käyttävät siirroissa Euroopan komission vakiosopimuslausekkeita, EU:n ja Yhdysvaltojen tietosuojakehystä (Data Privacy Framework) tai molempia. Jos kirjoitat meille, viestisi tulee Brasiliaan, jossa toimimme.</p>
+
+<h3 id="derechos">Oikeutesi</h3>
+<p>Voit pyytää pääsyä tietoihisi, niiden oikaisemista, poistamista, käsittelyn rajoittamista ja tietojen siirtämistä järjestelmästä toiseen. Voit myös vastustaa oikeutettuun etuumme perustuvaa käsittelyä ja perua suostumuksesi milloin tahansa ilman, että se vaikuttaa aiemmin tehtyyn.</p>
+<p>Kirjoita osoitteeseen <a href="mailto:suporte@dakasa.me?subject=Tietosuoja">suporte@dakasa.me</a>, laita aiheeksi ”Tietosuoja” ja kerro, mitä oikeutta haluat käyttää. Meillä on yleensä vain sähköpostisi ja tiedot, joita RevenueCat säilyttää puolestamme; jotta löydämme ne, kerro kuittisi tilausnumero. Autamme sinua myös ottamaan yhteyttä Googleen. Vastaamme kuukauden kuluessa. Jos pyyntö on monimutkainen, aikaa voidaan jatkaa kahdella kuukaudella; ilmoittaisimme siitä ensimmäisen kuukauden aikana. Tämä on maksutonta. Jos meillä on perusteltu syy epäillä henkilöllisyyttäsi, voimme pyytää lisätietoja.</p>
+
+<h3 id="aepd">Valitus tietosuojavaltuutetulle</h3>
+<p>Jos tietojasi ei mielestäsi käsitellä oikein, voit tehdä valituksen tietosuojavaltuutetun toimistolle (<a href="https://tietosuoja.fi/">tietosuoja.fi</a>) tai sen Euroopan unionin maan valvontaviranomaiselle, jossa asut tai työskentelet. Halutessasi voit kirjoittaa ensin meille, niin yritämme ratkaista asian.</p>
+</section>
+
+<section id="seguridad">
+<h2>Tietoturva</h2>
+<p>Puhelimeesi tallentuvia tietoja suojaa puhelimen oma suojaus. Googlen mukaan sen SDK:n tiedot siirretään salattuina, ja RevenueCatin SDK käyttää salattuja yhteyksiä (HTTPS). Mikään menetelmä ei ole täysin turvallinen.</p>
+</section>
+
+<section id="cambios">
+<h2>Käytännön muutokset</h2>
+<p>Jos muutamme tätä käytäntöä, julkaisemme uuden version tällä sivulla ja merkitsemme siihen päivämäärän. Jos muutos on tärkeä, kerromme siitä myös sovelluksen päivitystiedoissa, ja kun laki sitä vaatii, pyydämme suostumuksesi uudelleen.</p>
+</section>
+
+<section id="contacto">
+<h2>Yhteystiedot</h2>
+<address>
+<strong>DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</strong><br>
+Estr. João Ducim 12, Jardim Jamaica<br>
+Santo André – SP, 09185-000<br>
+Brasilia<br>
+Sähköposti: <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a>
+</address>
+</section>
+</main>
+
+<footer>
+<p><a href="index.html">Ohje</a> <a href="privacy-policy.html">Tietosuojakäytäntö</a> <a href="terms-of-use.html">Käyttöehdot</a> <a href="https://dakasa-app-store.github.io/">Julkaisijan verkkosivut</a></p>
+<p>© 2026 DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</p>
+</footer>
+</body>
+</html>

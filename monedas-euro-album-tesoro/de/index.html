@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Hilfe zu 2 Euro Münzen: Album Tesoro für iPhone und Android. Schreib uns, stelle deine Käufe wieder her, verwalte oder kündige Album Tesoro Pro und erfahre, woher die Daten stammen.">
+<title>Hilfe – 2 Euro Münzen: Album Tesoro</title>
+<meta name="theme-color" content="#F1F6F3">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDI0IDEwMjQiPjxnIGlkPSJmdW5kbyI+PHJlY3Qgd2lkdGg9IjEwMjQiIGhlaWdodD0iMTAyNCIgcng9IjIyMCIgZmlsbD0iIzE3Njk0QSIvPjwvZz4gPGcgaWQ9ImRlc2VuaG8iIGZpbGw9IiNGRkZGRkYiPiA8cGF0aCBkPSJNMjgyIDQ4NVY0NDNDMjgyIDM1NC44IDM2MC4yIDMxNyA0MzguNCAzMTdINTg1LjZDNjYzLjggMzE3IDc0MiAzNTQuOCA3NDIgNDQzVjQ4NUg2NjEuNDRBMTUwIDE1MCAwIDAgMCAzNjIuNTYgNDg1WiIgZmlsbD0iI0ZGRkZGRiIvPiA8cGF0aCBkPSJNMjgyIDUxMUgzNjIuNTZBMTUwIDE1MCAwIDAgMCA2NjEuNDQgNTExSDc0MlY2NzNBMzQgMzQgMCAwIDEgNzA4IDcwN0gzMTZBMzQgMzQgMCAwIDEgMjgyIDY3M1oiIGZpbGw9IiNGRkZGRkYiLz4gPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMzg4IDQ5OGExMjQgMTI0IDAgMSAwIDI0OCAwYTEyNCAxMjQgMCAxIDAgLTI0OCAwWk00ODkuMSA1MDAuMDFBMzcuMiAzNy4yIDAgMSAxIDUzNC45IDUwMC4wMUw1NTQuMiA1NjkuOUg0NjkuOFoiIGZpbGw9IiNFOUI5M0UiLz4gPC9nPjwvc3ZnPg==">
+<style>
+/* 2 Euro Münzen: Album Tesoro: colores del diseño (docs/design, prancheta Sistema): papel, tinta y el verde de la hoja para los enlaces.
+   Contraste sobre --fundo: texto 14,8:1; texto-2 7,4:1; link 6,1:1; marcador 3,7:1. */
+:root {
+  color-scheme: light;
+  --fundo: #F1F6F3;
+  --fundo-marca: #FFFFFF;
+  --cartao: #FFFFFF;
+  --borda: #D7E2DC;
+  --texto: #12241C;
+  --texto-2: #40544A;
+  --link: #17694A;
+  --marcador: #6F8379;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; background: var(--fundo); color: var(--texto); font: 1.0625rem/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; overflow-wrap: break-word; }
+.marca { border-bottom: 1px solid var(--borda); background: var(--fundo-marca); }
+.marca a { display: flex; align-items: center; gap: .75rem; max-width: 44rem; margin: 0 auto; padding: .875rem 1.25rem; color: var(--texto); text-decoration: none; font-weight: 600; letter-spacing: .01em; }
+.marca a:hover span, .marca a:focus-visible span { text-decoration: underline; text-underline-offset: 3px; }
+.icone { display: block; flex: none; width: 40px; height: 40px; border-radius: 9px; box-shadow: 0 0 0 1px var(--borda); }
+.icone-grande { display: block; width: 88px; height: 88px; border-radius: 20px; box-shadow: 0 0 0 1px var(--borda); margin: 2rem 0 0; }
+header, main, footer { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
+main header { padding: 0; }
+h1 { font-size: 1.875rem; line-height: 1.2; margin: 1.75rem 0 .75rem; letter-spacing: -.01em; }
+h2 { font-size: 1.3rem; line-height: 1.3; margin: 2.5rem 0 .75rem; padding-top: 1.25rem; border-top: 1px solid var(--borda); }
+h3 { font-size: 1.05rem; line-height: 1.4; margin: 1.5rem 0 .4rem; }
+p, ul, ol { margin: 0 0 1rem; }
+ul, ol { padding-left: 1.4rem; }
+li { margin: 0 0 .5rem; }
+li::marker { color: var(--marcador); }
+a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 3px; overflow-wrap: anywhere; }
+a:hover, a:focus-visible { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; border-radius: 2px; }
+b, strong { font-weight: 600; color: var(--texto); }
+sup { line-height: 0; }
+.lead { font-size: 1.15rem; }
+.muted, .meta { color: var(--texto-2); }
+.card, nav.toc, address { background: var(--cartao); border: 1px solid var(--borda); border-radius: 12px; padding: 1rem 1.25rem; margin: 0 0 1rem; font-style: normal; }
+.card > :last-child, nav.toc > :last-child, address > :last-child { margin-bottom: 0; }
+nav.toc { margin: 1.5rem 0; }
+nav.toc h2 { margin: 0 0 .5rem; padding: 0; border: 0; font-size: 1rem; }
+nav.toc ol { margin: 0; padding-left: 1.25rem; }
+nav.toc li { margin: 0 0 .25rem; }
+footer { margin-top: 2.5rem; padding-top: 1rem; padding-bottom: 2.5rem; border-top: 1px solid var(--borda); color: var(--texto-2); font-size: .95rem; }
+footer a { margin-right: 1rem; }
+</style>
+</head>
+<body>
+<div class="marca"><a href="index.html"><svg class="icone" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><g id="fundo"><rect width="1024" height="1024" fill="#17694A"/></g> <g id="desenho" fill="#FFFFFF"> <path d="M282 485V443C282 354.8 360.2 317 438.4 317H585.6C663.8 317 742 354.8 742 443V485H661.44A150 150 0 0 0 362.56 485Z" fill="#FFFFFF"/> <path d="M282 511H362.56A150 150 0 0 0 661.44 511H742V673A34 34 0 0 1 708 707H316A34 34 0 0 1 282 673Z" fill="#FFFFFF"/> <path fill-rule="evenodd" d="M388 498a124 124 0 1 0 248 0a124 124 0 1 0 -248 0ZM489.1 500.01A37.2 37.2 0 1 1 534.9 500.01L554.2 569.9H469.8Z" fill="#E9B93E"/> </g></svg><span>2 Euro Münzen: Album Tesoro</span></a></div>
+<header>
+<svg class="icone-grande" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><g id="fundo"><rect width="1024" height="1024" fill="#17694A"/></g> <g id="desenho" fill="#FFFFFF"> <path d="M282 485V443C282 354.8 360.2 317 438.4 317H585.6C663.8 317 742 354.8 742 443V485H661.44A150 150 0 0 0 362.56 485Z" fill="#FFFFFF"/> <path d="M282 511H362.56A150 150 0 0 0 661.44 511H742V673A34 34 0 0 1 708 707H316A34 34 0 0 1 282 673Z" fill="#FFFFFF"/> <path fill-rule="evenodd" d="M388 498a124 124 0 1 0 248 0a124 124 0 1 0 -248 0ZM489.1 500.01A37.2 37.2 0 1 1 534.9 500.01L554.2 569.9H469.8Z" fill="#E9B93E"/> </g></svg>
+<h1>Hilfe zu 2 Euro Münzen: Album Tesoro</h1>
+<p class="lead">Das Album für 2-Euro-Gedenkmünzen und Kursmünzen: Markiere, was du hast, was doppelt ist und was dir fehlt.</p>
+<p class="muted">2 Euro Münzen: Album Tesoro ist eine App für iPhone und Android. Du bekommst sie in den 21 Ländern des Euroraums im App Store und bei Google Play. Auf dem Handy heißt sie Album Tesoro. Herausgegeben wird sie von DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA.</p>
+</header>
+
+<main>
+<section aria-labelledby="ayuda">
+<h2 id="ayuda">Schreib uns</h2>
+<div class="card">
+<p>Unsere E-Mail-Adresse ist <a href="mailto:suporte@dakasa.me?subject=Album%20Tesoro">suporte@dakasa.me</a>.</p>
+<p>Tippe in der App auf <b>Einstellungen</b> und dann auf <b>Schreib uns</b>. Deine Mail-App öffnet sich mit unserer Adresse und der Version der App.</p>
+</div>
+<p>Damit wir dir besser helfen können, schreib uns:</p>
+<ul>
+<li>ob du ein iPhone oder ein Android-Handy benutzt;</li>
+<li>die Version der App; sie steht ganz unten in den <b>Einstellungen</b>;</li>
+<li>was du gerade gemacht hast und was passiert ist;</li>
+<li>bei Fragen zu einem Kauf die Bestellnummer aus dem Beleg vom App Store oder von Google Play.</li>
+</ul>
+<p>Fehlt eine Münze oder stimmt eine Angabe nicht? Nenn uns das Land, das Jahr und was dir aufgefallen ist. Du kannst auch unter <b>Einstellungen &gt; Über den Katalog</b> auf <b>Fehler melden</b> tippen.</p>
+</section>
+
+<section aria-labelledby="restaurar">
+<h2 id="restaurar">Käufe wiederherstellen</h2>
+<p>Die App hat keine Konten. Album Tesoro Pro und „Werbung entfernen“ gehören zu dem Konto im App Store oder bei Google Play, mit dem du sie gekauft hast. Wenn du die App neu installiert oder das Handy gewechselt hast, melde dich auf dem Handy mit demselben Konto an und mach dann Folgendes:</p>
+<ol>
+<li>Öffne die App und tippe auf <b>Einstellungen</b>.</li>
+<li>Tippe auf <b>Käufe wiederherstellen</b>.</li>
+</ol>
+<p><b>Käufe wiederherstellen</b> findest du auch auf der Seite von Album Tesoro Pro. Käufe lassen sich nicht von einem Store in den anderen mitnehmen: Was du auf einem iPhone gekauft hast, kannst du auf einem Android-Handy nicht wiederherstellen, und umgekehrt.</p>
+<p>Wenn die App keine Käufe findet, prüfe, ob das Handy mit dem Internet verbunden ist und ob es das Konto ist, mit dem du gekauft hast. Hilft das nicht, schreib uns und nenne die Bestellnummer aus dem Beleg.</p>
+</section>
+
+<section aria-labelledby="suscripcion">
+<h2 id="suscripcion">Album Tesoro Pro verwalten oder kündigen</h2>
+<p>Apple oder Google rechnen die Abos ab und verwalten sie. Du kannst deines jederzeit ändern oder kündigen.</p>
+
+<h3>In der App</h3>
+<p>Wenn dein Abo läuft, tippe auf <b>Einstellungen</b> und dann auf <b>Abo verwalten</b>. Es öffnen sich deine Abos im App Store oder bei Google Play.</p>
+
+<h3>Auf einem iPhone</h3>
+<ol>
+<li>Öffne die <b>Einstellungen</b> des iPhones und tippe auf deinen Namen.</li>
+<li>Tippe auf <b>Abonnements</b>.</li>
+<li>Tippe auf Album Tesoro Pro und dann auf <b>Abo kündigen</b>.</li>
+</ol>
+<p>Du kannst auch direkt <a href="https://apps.apple.com/account/subscriptions">deine Abos im App Store</a> öffnen.</p>
+
+<h3>Auf einem Android-Handy</h3>
+<ol>
+<li>Öffne den <b>Google Play Store</b>.</li>
+<li>Tippe auf dein Profilbild, dann auf <b>Zahlungen &amp; Abos</b> und auf <b>Abos</b>.</li>
+<li>Wähle Album Tesoro Pro und tippe auf <b>Abo kündigen</b>.</li>
+</ol>
+<p>Du kannst auch direkt <a href="https://play.google.com/store/account/subscriptions">deine Abos bei Google Play</a> öffnen.</p>
+
+<h3>Gut zu wissen</h3>
+<ul>
+<li>Damit der nächste Zeitraum nicht abgebucht wird, kündige vor dem Ende des laufenden: im App Store mindestens 24&nbsp;Stunden vorher, bei Google Play jederzeit vor der Verlängerung. Für die Gratis-Testphase des Jahresabos gilt dasselbe.</li>
+<li>Wenn du die App löschst, ist das Abo damit nicht gekündigt.</li>
+<li>Nach der Kündigung bleibt Pro aktiv, bis der bezahlte Zeitraum oder die Testphase endet.</li>
+<li>„Werbung entfernen“ ist eine einmalige Zahlung und kein Abo: Da gibt es nichts zu kündigen.</li>
+<li>Um Zahlungen, Erstattungen und das Widerrufsrecht kümmern sich Apple und Google nach ihren eigenen Regeln. Beim App Store stellst du den Antrag unter <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. Bei Google Play hilft dir <a href="https://support.google.com/googleplay/answer/2479637?hl=de">die Hilfeseite zu Erstattungen</a>. Mehr dazu steht in den <a href="terms-of-use.html#desistimiento">Nutzungsbedingungen</a>.</li>
+</ul>
+</section>
+
+<section aria-labelledby="planes">
+<h2 id="planes">Was gratis ist und was Pro dazugibt</h2>
+<p>Gratis bekommst du den ganzen Katalog, unbegrenztes Markieren von vorhandenen, doppelten und fehlenden Münzen, den Stand nach Land und Jahr, die Suche und die Hinweise auf neue Münzen. Die Gratisversion zeigt Werbung von Google AdMob.</p>
+<ul>
+<li><b>Album Tesoro Pro</b> ist ein Monats- oder Jahresabo. Dazu kommen die ganze Fehlliste, alle Doppelten zum Tauschen, das Teilen der Listen, der Export der Sammlung und die Zahlen in <b>Meine Sammlung</b>, und die Werbung verschwindet. Beim Jahresabo sind 7&nbsp;Tage gratis, wenn du zum ersten Mal abonnierst und der Store es zulässt.</li>
+<li><b>Werbung entfernen</b> ist eine einmalige Zahlung, die nur die Werbung entfernt.</li>
+</ul>
+<p>Der App Store oder Google Play zeigen dir den Preis, bevor du bestätigst. Die Abos findest du in den <b>Einstellungen</b>.</p>
+</section>
+
+<section aria-labelledby="preguntas">
+<h2 id="preguntas">Häufige Fragen</h2>
+<h3>Wie markiere ich eine Münze?</h3>
+<p>Tippe auf der Seite eines Landes auf das leere Feld der Münze. Tippe auf den Namen, um mehr über sie zu lesen. Hast du dich vertippt, tippe auf <b>Rückgängig</b>.</p>
+<h3>Wie trage ich eine Doppelte ein?</h3>
+<p>Öffne die Münze und tippe auf <b>+</b> oder halte ihr Rähmchen auf der Seite gedrückt.</p>
+<h3>Warum gibt es keine Fotos der Münzen?</h3>
+<p>Die Rechte an jeder nationalen Seite liegen bei dem Land, das sie ausgibt. Darum sind die Zeichnungen von uns und zeigen, was auf der Münze zu sehen ist. Mit <b>Offizielles Foto ansehen</b> öffnet sich die Website der Europäischen Zentralbank.</p>
+<h3>Wie viel bringt meine Münze ein?</h3>
+<p>Die App nennt keine Preise und schätzt keine Münzen. Sie zeigt die Auflage, denn die ist öffentlich.</p>
+<h3>Wie ändere ich meine Auswahl zur Werbung?</h3>
+<p>Google fragt dich in einer Nachricht danach. Wenn du sie ändern willst, tippe auf <b>Einstellungen</b> und <b>Datenschutz bei Werbung</b>. Auf dem iPhone ist die Werbung nie personalisiert. Genaueres steht in der <a href="privacy-policy.html#opciones">Datenschutzerklärung</a>.</p>
+</section>
+
+<section aria-labelledby="fuentes">
+<h2 id="fuentes">Woher die Daten stammen</h2>
+<p>Der Katalog beruht auf den Mitteilungen im <a href="https://eur-lex.europa.eu/oj/direct-access.html?locale=de">Amtsblatt der Europäischen Union</a> und auf den Seiten der <a href="https://www.ecb.europa.eu/euro/coins/comm/html/index.de.html">Europäischen Zentralbank</a> und der <a href="https://economy-finance.ec.europa.eu/euro/euro-coins-and-notes/euro-coins/national-sides-euro-coins_en">Europäischen Kommission</a>. Die kurzen Namen, die Beschreibungen und die Zeichnungen sind von uns.</p>
+<p><b>2 Euro Münzen: Album Tesoro ist eine unabhängige, inoffizielle App. Sie gehört weder zur Europäischen Zentralbank noch zur Europäischen Kommission noch zu einer Regierung, und keine dieser Stellen hat sie genehmigt.</b></p>
+</section>
+
+<section aria-labelledby="datos">
+<h2 id="datos">Deine Daten</h2>
+<ul>
+<li>Deine Sammlung und deine Einstellungen liegen nur auf deinem Handy und in seinem Backup. Wir können sie weder sehen noch wiederherstellen.</li>
+<li>Das Album funktioniert ohne Internet. Die App braucht das Internet für die Werbung, zum Prüfen deiner Käufe und zum Öffnen von Links.</li>
+<li>In der <a href="privacy-policy.html">Datenschutzerklärung</a> steht, was Google und RevenueCat erhalten und wie du deine Rechte ausübst.</li>
+</ul>
+</section>
+
+<section aria-labelledby="editor">
+<h2 id="editor">Anbieter</h2>
+<address>
+<b>DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</b><br>
+Estr. João Ducim 12, Jardim Jamaica<br>
+Santo André – SP, 09185-000<br>
+Brasilien<br>
+E-Mail: <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a>
+</address>
+</section>
+</main>
+
+<footer>
+<p><a href="index.html">Hilfe</a> <a href="privacy-policy.html">Datenschutzerklärung</a> <a href="terms-of-use.html">Nutzungsbedingungen</a> <a href="https://dakasa-app-store.github.io/">Website des Anbieters</a></p>
+<p>© 2026 DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</p>
+</footer>
+</body>
+</html>

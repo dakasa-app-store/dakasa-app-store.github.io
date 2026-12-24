@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Ajuda de Moedas Euro: Álbum Tesoro para iPhone e Android. Contactar-nos, restaurar as tuas compras, gerir ou cancelar o Álbum Tesoro Pro e saber de onde vêm os dados.">
+<title>Ajuda – Moedas Euro: Álbum Tesoro</title>
+<meta name="theme-color" content="#F1F6F3">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDI0IDEwMjQiPjxnIGlkPSJmdW5kbyI+PHJlY3Qgd2lkdGg9IjEwMjQiIGhlaWdodD0iMTAyNCIgcng9IjIyMCIgZmlsbD0iIzE3Njk0QSIvPjwvZz4gPGcgaWQ9ImRlc2VuaG8iIGZpbGw9IiNGRkZGRkYiPiA8cGF0aCBkPSJNMjgyIDQ4NVY0NDNDMjgyIDM1NC44IDM2MC4yIDMxNyA0MzguNCAzMTdINTg1LjZDNjYzLjggMzE3IDc0MiAzNTQuOCA3NDIgNDQzVjQ4NUg2NjEuNDRBMTUwIDE1MCAwIDAgMCAzNjIuNTYgNDg1WiIgZmlsbD0iI0ZGRkZGRiIvPiA8cGF0aCBkPSJNMjgyIDUxMUgzNjIuNTZBMTUwIDE1MCAwIDAgMCA2NjEuNDQgNTExSDc0MlY2NzNBMzQgMzQgMCAwIDEgNzA4IDcwN0gzMTZBMzQgMzQgMCAwIDEgMjgyIDY3M1oiIGZpbGw9IiNGRkZGRkYiLz4gPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMzg4IDQ5OGExMjQgMTI0IDAgMSAwIDI0OCAwYTEyNCAxMjQgMCAxIDAgLTI0OCAwWk00ODkuMSA1MDAuMDFBMzcuMiAzNy4yIDAgMSAxIDUzNC45IDUwMC4wMUw1NTQuMiA1NjkuOUg0NjkuOFoiIGZpbGw9IiNFOUI5M0UiLz4gPC9nPjwvc3ZnPg==">
+<style>
+/* Monedas Euro: Álbum Tesoro: colores del diseño (docs/design, prancheta Sistema): papel, tinta y el verde de la hoja para los enlaces.
+   Contraste sobre --fundo: texto 14,8:1; texto-2 7,4:1; link 6,1:1; marcador 3,7:1. */
+:root {
+  color-scheme: light;
+  --fundo: #F1F6F3;
+  --fundo-marca: #FFFFFF;
+  --cartao: #FFFFFF;
+  --borda: #D7E2DC;
+  --texto: #12241C;
+  --texto-2: #40544A;
+  --link: #17694A;
+  --marcador: #6F8379;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; background: var(--fundo); color: var(--texto); font: 1.0625rem/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; overflow-wrap: break-word; }
+.marca { border-bottom: 1px solid var(--borda); background: var(--fundo-marca); }
+.marca a { display: flex; align-items: center; gap: .75rem; max-width: 44rem; margin: 0 auto; padding: .875rem 1.25rem; color: var(--texto); text-decoration: none; font-weight: 600; letter-spacing: .01em; }
+.marca a:hover span, .marca a:focus-visible span { text-decoration: underline; text-underline-offset: 3px; }
+.icone { display: block; flex: none; width: 40px; height: 40px; border-radius: 9px; box-shadow: 0 0 0 1px var(--borda); }
+.icone-grande { display: block; width: 88px; height: 88px; border-radius: 20px; box-shadow: 0 0 0 1px var(--borda); margin: 2rem 0 0; }
+header, main, footer { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
+main header { padding: 0; }
+h1 { font-size: 1.875rem; line-height: 1.2; margin: 1.75rem 0 .75rem; letter-spacing: -.01em; }
+h2 { font-size: 1.3rem; line-height: 1.3; margin: 2.5rem 0 .75rem; padding-top: 1.25rem; border-top: 1px solid var(--borda); }
+h3 { font-size: 1.05rem; line-height: 1.4; margin: 1.5rem 0 .4rem; }
+p, ul, ol { margin: 0 0 1rem; }
+ul, ol { padding-left: 1.4rem; }
+li { margin: 0 0 .5rem; }
+li::marker { color: var(--marcador); }
+a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 3px; overflow-wrap: anywhere; }
+a:hover, a:focus-visible { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; border-radius: 2px; }
+b, strong { font-weight: 600; color: var(--texto); }
+sup { line-height: 0; }
+.lead { font-size: 1.15rem; }
+.muted, .meta { color: var(--texto-2); }
+.card, nav.toc, address { background: var(--cartao); border: 1px solid var(--borda); border-radius: 12px; padding: 1rem 1.25rem; margin: 0 0 1rem; font-style: normal; }
+.card > :last-child, nav.toc > :last-child, address > :last-child { margin-bottom: 0; }
+nav.toc { margin: 1.5rem 0; }
+nav.toc h2 { margin: 0 0 .5rem; padding: 0; border: 0; font-size: 1rem; }
+nav.toc ol { margin: 0; padding-left: 1.25rem; }
+nav.toc li { margin: 0 0 .25rem; }
+footer { margin-top: 2.5rem; padding-top: 1rem; padding-bottom: 2.5rem; border-top: 1px solid var(--borda); color: var(--texto-2); font-size: .95rem; }
+footer a { margin-right: 1rem; }
+</style>
+</head>
+<body>
+<div class="marca"><a href="./"><svg class="icone" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><g id="fundo"><rect width="1024" height="1024" fill="#17694A"/></g> <g id="desenho" fill="#FFFFFF"> <path d="M282 485V443C282 354.8 360.2 317 438.4 317H585.6C663.8 317 742 354.8 742 443V485H661.44A150 150 0 0 0 362.56 485Z" fill="#FFFFFF"/> <path d="M282 511H362.56A150 150 0 0 0 661.44 511H742V673A34 34 0 0 1 708 707H316A34 34 0 0 1 282 673Z" fill="#FFFFFF"/> <path fill-rule="evenodd" d="M388 498a124 124 0 1 0 248 0a124 124 0 1 0 -248 0ZM489.1 500.01A37.2 37.2 0 1 1 534.9 500.01L554.2 569.9H469.8Z" fill="#E9B93E"/> </g></svg><span>Moedas Euro: Álbum Tesoro</span></a></div>
+<header>
+<svg class="icone-grande" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><g id="fundo"><rect width="1024" height="1024" fill="#17694A"/></g> <g id="desenho" fill="#FFFFFF"> <path d="M282 485V443C282 354.8 360.2 317 438.4 317H585.6C663.8 317 742 354.8 742 443V485H661.44A150 150 0 0 0 362.56 485Z" fill="#FFFFFF"/> <path d="M282 511H362.56A150 150 0 0 0 661.44 511H742V673A34 34 0 0 1 708 707H316A34 34 0 0 1 282 673Z" fill="#FFFFFF"/> <path fill-rule="evenodd" d="M388 498a124 124 0 1 0 248 0a124 124 0 1 0 -248 0ZM489.1 500.01A37.2 37.2 0 1 1 534.9 500.01L554.2 569.9H469.8Z" fill="#E9B93E"/> </g></svg>
+<h1>Ajuda de Moedas Euro: Álbum Tesoro</h1>
+<p class="lead">O álbum das moedas comemorativas de 2 € e das moedas correntes: marca as que tens, as repetidas e as que te faltam.</p>
+<p class="muted">Moedas Euro: Álbum Tesoro é uma app para iPhone e Android, disponível em Portugal e noutros países do euro, na App Store e no Google Play. No telemóvel chama-se Álbum Tesoro. É publicada por DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA.</p>
+</header>
+
+<main>
+<section aria-labelledby="ayuda">
+<h2 id="ayuda">Contacta-nos</h2>
+<div class="card">
+<p>O nosso e-mail é <a href="mailto:suporte@dakasa.me?subject=%C3%81lbum%20Tesoro">suporte@dakasa.me</a>.</p>
+<p>Na app, toca em <b>Definições</b> e depois em <b>Contactar-nos</b>. Abre-se o teu e-mail com o nosso endereço e a versão da app.</p>
+</div>
+<p>Para te ajudarmos melhor, diz-nos:</p>
+<ul>
+<li>se usas um iPhone ou um telemóvel Android;</li>
+<li>a versão da app, que está no fim das <b>Definições</b>;</li>
+<li>o que estavas a fazer e o que aconteceu;</li>
+<li>se for sobre uma compra, o número de encomenda do recibo da App Store ou do Google Play.</li>
+</ul>
+<p>Falta uma moeda ou há um dado errado? Diz-nos o país, o ano e o que viste. Também podes tocar em <b>Comunicar um erro</b>, em <b>Definições &gt; Sobre o catálogo</b>.</p>
+</section>
+
+<section aria-labelledby="restaurar">
+<h2 id="restaurar">Restaurar as tuas compras</h2>
+<p>A app não tem contas. O Álbum Tesoro Pro e «Remover os anúncios» ficam ligados à conta da App Store ou do Google Play que os comprou. Se reinstalaste a app ou mudaste de telemóvel, entra nessa mesma conta no telemóvel e depois:</p>
+<ol>
+<li>Abre a app e toca em <b>Definições</b>.</li>
+<li>Toca em <b>Restaurar compras</b>.</li>
+</ol>
+<p><b>Restaurar compras</b> também está no ecrã do Álbum Tesoro Pro. As compras não passam de uma loja para a outra: o que foi comprado num iPhone não se pode restaurar num Android, nem ao contrário.</p>
+<p>Se a app disser que não há compras, confirma que o telemóvel tem ligação e que a conta é a da compra. Se continuar igual, escreve-nos com o número de encomenda do recibo.</p>
+</section>
+
+<section aria-labelledby="suscripcion">
+<h2 id="suscripcion">Gerir ou cancelar o Álbum Tesoro Pro</h2>
+<p>A Apple ou a Google cobram e gerem as subscrições. Podes mudar ou cancelar a tua quando quiseres.</p>
+
+<h3>A partir da app</h3>
+<p>Com a subscrição ativa, toca em <b>Definições</b> e depois em <b>Gerir a subscrição</b>. Abrem-se as subscrições da App Store ou do Google Play.</p>
+
+<h3>Num iPhone</h3>
+<ol>
+<li>Abre as <b>Definições</b> do iPhone e toca no teu nome.</li>
+<li>Toca em <b>Assinaturas</b>.</li>
+<li>Toca em Álbum Tesoro Pro e depois em <b>Cancelar assinatura</b>.</li>
+</ol>
+<p>Também podes abrir diretamente <a href="https://apps.apple.com/account/subscriptions">as tuas subscrições da App Store</a>.</p>
+
+<h3>Num Android</h3>
+<ol>
+<li>Abre a <b>Google Play Store</b>.</li>
+<li>Toca no ícone do teu perfil, em <b>Pagamentos e subscrições</b> e em <b>Subscrições</b>.</li>
+<li>Escolhe Álbum Tesoro Pro e toca em <b>Cancelar subscrição</b>.</li>
+</ol>
+<p>Também podes abrir diretamente <a href="https://play.google.com/store/account/subscriptions">as tuas subscrições do Google Play</a>.</p>
+
+<h3>Convém saber</h3>
+<ul>
+<li>Para que o período seguinte não seja cobrado, cancela antes de acabar o atual: na App Store, pelo menos 24 horas antes; no Google Play, em qualquer momento antes da renovação. Com o teste gratuito do plano anual é igual.</li>
+<li>Apagar a app não cancela a subscrição.</li>
+<li>Depois de cancelares, o Pro continua ativo até acabar o período pago ou o teste.</li>
+<li>«Remover os anúncios» é um só pagamento, não uma subscrição: não há nada para cancelar.</li>
+<li>A Apple e a Google gerem os pagamentos, os reembolsos e o direito de livre resolução com as suas próprias regras. Na App Store, pede em <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. No Google Play, vê <a href="https://support.google.com/googleplay/answer/2479637?hl=pt">a ajuda sobre reembolsos</a>. Os <a href="terms-of-use.html#desistimiento">termos de utilização</a> explicam melhor.</li>
+</ul>
+</section>
+
+<section aria-labelledby="planes">
+<h2 id="planes">O que é gratuito e o que o Pro acrescenta</h2>
+<p>Sem pagar, tens o catálogo inteiro, a contagem por país e por ano, a pesquisa e os avisos de moedas novas, e podes marcar sem limite as que tens, as repetidas e as que faltam. A versão gratuita mostra anúncios do Google AdMob.</p>
+<ul>
+<li>O <b>Álbum Tesoro Pro</b> é uma subscrição mensal ou anual. Acrescenta a lista inteira das que te faltam, as repetidas para trocar, partilhar as listas, exportar a coleção e as contas de <b>A minha coleção</b>, e remove os anúncios. O plano anual traz 7 dias grátis para quem subscreve pela primeira vez, se a loja o permitir.</li>
+<li><b>Remover os anúncios</b> é um só pagamento que remove os anúncios e mais nada.</li>
+</ul>
+<p>A App Store ou o Google Play mostram o preço antes de confirmares. Os planos estão em <b>Definições</b>.</p>
+</section>
+
+<section aria-labelledby="preguntas">
+<h2 id="preguntas">Perguntas frequentes</h2>
+<h3>Como marco uma moeda?</h3>
+<p>Na folha de um país, toca no espaço da moeda. Para leres como é, toca no nome. Se te enganares, toca em <b>Anular</b>.</p>
+<h3>Como aponto uma repetida?</h3>
+<p>Abre a moeda e toca em <b>+</b>, ou mantém premido o cartão dela na folha.</p>
+<h3>Porque não há fotos das moedas?</h3>
+<p>Os direitos de cada face nacional são do país que a emite. Por isso, os desenhos são nossos e mostram o que se vê na moeda. Com <b>Ver a foto oficial</b> abre-se o site do Banco Central Europeu.</p>
+<h3>Quanto vale a minha moeda?</h3>
+<p>A app não dá preços nem avalia moedas. Mostra a tiragem, que é um dado público.</p>
+<h3>Como mudo as minhas opções sobre os anúncios?</h3>
+<p>Uma mensagem da Google pergunta-te. Para as mudares, toca em <b>Definições</b> e em <b>Privacidade dos anúncios</b>. No iPhone, os anúncios nunca são personalizados. A <a href="privacy-policy.html#opciones">política de privacidade</a> explica tudo em pormenor.</p>
+</section>
+
+<section aria-labelledby="fuentes">
+<h2 id="fuentes">De onde vêm os dados</h2>
+<p>O catálogo vem dos avisos do <a href="https://eur-lex.europa.eu/oj/direct-access.html?locale=pt">Jornal Oficial da União Europeia</a> e das páginas do <a href="https://www.ecb.europa.eu/euro/coins/comm/html/index.pt.html">Banco Central Europeu</a> e da <a href="https://economy-finance.ec.europa.eu/euro/euro-coins-and-notes/euro-coins/national-sides-euro-coins_en">Comissão Europeia</a>. Os nomes curtos, as descrições e os desenhos são nossos.</p>
+<p><b>Moedas Euro: Álbum Tesoro é uma app independente e não oficial. Não é do Banco Central Europeu, da Comissão Europeia nem de nenhum governo, e nenhum deles a aprovou.</b></p>
+</section>
+
+<section aria-labelledby="datos">
+<h2 id="datos">Os teus dados</h2>
+<ul>
+<li>A tua coleção e as tuas definições ficam guardadas só no teu telemóvel e na cópia de segurança dele. Não podemos vê-las nem recuperá-las.</li>
+<li>O álbum funciona sem ligação. A app usa a internet para os anúncios, para verificar as tuas compras e para abrir ligações.</li>
+<li>A <a href="privacy-policy.html">política de privacidade</a> conta o que recebem a Google e a RevenueCat e como exercer os teus direitos.</li>
+</ul>
+</section>
+
+<section aria-labelledby="editor">
+<h2 id="editor">Editor</h2>
+<address>
+<b>DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</b><br>
+Estr. João Ducim 12, Jardim Jamaica<br>
+Santo André – SP, 09185-000<br>
+Brasil<br>
+E-mail: <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a>
+</address>
+</section>
+</main>
+
+<footer>
+<p><a href="./">Ajuda</a> <a href="privacy-policy.html">Política de privacidade</a> <a href="terms-of-use.html">Termos de utilização</a> <a href="https://dakasa-app-store.github.io/">Site do editor</a></p>
+<p>© 2026 DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</p>
+</footer>
+</body>
+</html>

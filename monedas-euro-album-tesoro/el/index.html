@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Βοήθεια για το Κέρματα Ευρώ: Album Tesoro για iPhone και Android. Επικοινωνία, επαναφορά αγορών, διαχείριση ή ακύρωση του Album Tesoro Pro και από πού προέρχονται τα στοιχεία.">
+<title>Βοήθεια – Κέρματα Ευρώ: Album Tesoro</title>
+<meta name="theme-color" content="#F1F6F3">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDI0IDEwMjQiPjxnIGlkPSJmdW5kbyI+PHJlY3Qgd2lkdGg9IjEwMjQiIGhlaWdodD0iMTAyNCIgcng9IjIyMCIgZmlsbD0iIzE3Njk0QSIvPjwvZz4gPGcgaWQ9ImRlc2VuaG8iIGZpbGw9IiNGRkZGRkYiPiA8cGF0aCBkPSJNMjgyIDQ4NVY0NDNDMjgyIDM1NC44IDM2MC4yIDMxNyA0MzguNCAzMTdINTg1LjZDNjYzLjggMzE3IDc0MiAzNTQuOCA3NDIgNDQzVjQ4NUg2NjEuNDRBMTUwIDE1MCAwIDAgMCAzNjIuNTYgNDg1WiIgZmlsbD0iI0ZGRkZGRiIvPiA8cGF0aCBkPSJNMjgyIDUxMUgzNjIuNTZBMTUwIDE1MCAwIDAgMCA2NjEuNDQgNTExSDc0MlY2NzNBMzQgMzQgMCAwIDEgNzA4IDcwN0gzMTZBMzQgMzQgMCAwIDEgMjgyIDY3M1oiIGZpbGw9IiNGRkZGRkYiLz4gPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMzg4IDQ5OGExMjQgMTI0IDAgMSAwIDI0OCAwYTEyNCAxMjQgMCAxIDAgLTI0OCAwWk00ODkuMSA1MDAuMDFBMzcuMiAzNy4yIDAgMSAxIDUzNC45IDUwMC4wMUw1NTQuMiA1NjkuOUg0NjkuOFoiIGZpbGw9IiNFOUI5M0UiLz4gPC9nPjwvc3ZnPg==">
+<style>
+/* Monedas Euro: Álbum Tesoro: colores del diseño (docs/design, prancheta Sistema): papel, tinta y el verde de la hoja para los enlaces.
+   Contraste sobre --fundo: texto 14,8:1; texto-2 7,4:1; link 6,1:1; marcador 3,7:1. */
+:root {
+  color-scheme: light;
+  --fundo: #F1F6F3;
+  --fundo-marca: #FFFFFF;
+  --cartao: #FFFFFF;
+  --borda: #D7E2DC;
+  --texto: #12241C;
+  --texto-2: #40544A;
+  --link: #17694A;
+  --marcador: #6F8379;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; background: var(--fundo); color: var(--texto); font: 1.0625rem/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; overflow-wrap: break-word; }
+.marca { border-bottom: 1px solid var(--borda); background: var(--fundo-marca); }
+.marca a { display: flex; align-items: center; gap: .75rem; max-width: 44rem; margin: 0 auto; padding: .875rem 1.25rem; color: var(--texto); text-decoration: none; font-weight: 600; letter-spacing: .01em; }
+.marca a:hover span, .marca a:focus-visible span { text-decoration: underline; text-underline-offset: 3px; }
+.icone { display: block; flex: none; width: 40px; height: 40px; border-radius: 9px; box-shadow: 0 0 0 1px var(--borda); }
+.icone-grande { display: block; width: 88px; height: 88px; border-radius: 20px; box-shadow: 0 0 0 1px var(--borda); margin: 2rem 0 0; }
+header, main, footer { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
+main header { padding: 0; }
+h1 { font-size: 1.875rem; line-height: 1.2; margin: 1.75rem 0 .75rem; letter-spacing: -.01em; }
+h2 { font-size: 1.3rem; line-height: 1.3; margin: 2.5rem 0 .75rem; padding-top: 1.25rem; border-top: 1px solid var(--borda); }
+h3 { font-size: 1.05rem; line-height: 1.4; margin: 1.5rem 0 .4rem; }
+p, ul, ol { margin: 0 0 1rem; }
+ul, ol { padding-left: 1.4rem; }
+li { margin: 0 0 .5rem; }
+li::marker { color: var(--marcador); }
+a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 3px; overflow-wrap: anywhere; }
+a:hover, a:focus-visible { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; border-radius: 2px; }
+b, strong { font-weight: 600; color: var(--texto); }
+sup { line-height: 0; }
+.lead { font-size: 1.15rem; }
+.muted, .meta { color: var(--texto-2); }
+.card, nav.toc, address { background: var(--cartao); border: 1px solid var(--borda); border-radius: 12px; padding: 1rem 1.25rem; margin: 0 0 1rem; font-style: normal; }
+.card > :last-child, nav.toc > :last-child, address > :last-child { margin-bottom: 0; }
+nav.toc { margin: 1.5rem 0; }
+nav.toc h2 { margin: 0 0 .5rem; padding: 0; border: 0; font-size: 1rem; }
+nav.toc ol { margin: 0; padding-left: 1.25rem; }
+nav.toc li { margin: 0 0 .25rem; }
+footer { margin-top: 2.5rem; padding-top: 1rem; padding-bottom: 2.5rem; border-top: 1px solid var(--borda); color: var(--texto-2); font-size: .95rem; }
+footer a { margin-right: 1rem; }
+</style>
+</head>
+<body>
+<div class="marca"><a href="index.html"><svg class="icone" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><g id="fundo"><rect width="1024" height="1024" fill="#17694A"/></g> <g id="desenho" fill="#FFFFFF"> <path d="M282 485V443C282 354.8 360.2 317 438.4 317H585.6C663.8 317 742 354.8 742 443V485H661.44A150 150 0 0 0 362.56 485Z" fill="#FFFFFF"/> <path d="M282 511H362.56A150 150 0 0 0 661.44 511H742V673A34 34 0 0 1 708 707H316A34 34 0 0 1 282 673Z" fill="#FFFFFF"/> <path fill-rule="evenodd" d="M388 498a124 124 0 1 0 248 0a124 124 0 1 0 -248 0ZM489.1 500.01A37.2 37.2 0 1 1 534.9 500.01L554.2 569.9H469.8Z" fill="#E9B93E"/> </g></svg><span>Κέρματα Ευρώ: Album Tesoro</span></a></div>
+<header>
+<svg class="icone-grande" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><g id="fundo"><rect width="1024" height="1024" fill="#17694A"/></g> <g id="desenho" fill="#FFFFFF"> <path d="M282 485V443C282 354.8 360.2 317 438.4 317H585.6C663.8 317 742 354.8 742 443V485H661.44A150 150 0 0 0 362.56 485Z" fill="#FFFFFF"/> <path d="M282 511H362.56A150 150 0 0 0 661.44 511H742V673A34 34 0 0 1 708 707H316A34 34 0 0 1 282 673Z" fill="#FFFFFF"/> <path fill-rule="evenodd" d="M388 498a124 124 0 1 0 248 0a124 124 0 1 0 -248 0ZM489.1 500.01A37.2 37.2 0 1 1 534.9 500.01L554.2 569.9H469.8Z" fill="#E9B93E"/> </g></svg>
+<h1>Βοήθεια για το Κέρματα Ευρώ: Album Tesoro</h1>
+<p class="lead">Το άλμπουμ για τα αναμνηστικά κέρματα των 2 € και τα κέρματα κυκλοφορίας: σημείωσε όσα έχεις, τα διπλά και όσα σου λείπουν.</p>
+<p class="muted">Το Κέρματα Ευρώ: Album Tesoro είναι εφαρμογή για iPhone και Android, διαθέσιμη στην Ελλάδα, στην Κύπρο και σε άλλες χώρες του ευρώ, στο App Store και στο Google Play. Στο κινητό λέγεται Album Tesoro. Εκδότης της είναι η DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA.</p>
+</header>
+
+<main>
+<section aria-labelledby="ayuda">
+<h2 id="ayuda">Γράψε μας</h2>
+<div class="card">
+<p>Το email μας είναι <a href="mailto:suporte@dakasa.me?subject=Album%20Tesoro">suporte@dakasa.me</a>.</p>
+<p>Στην εφαρμογή, πάτα <b>Ρυθμίσεις</b> και μετά <b>Γράψε μας</b>. Ανοίγει το email σου με τη διεύθυνσή μας και την έκδοση της εφαρμογής.</p>
+</div>
+<p>Για να σε βοηθήσουμε καλύτερα, πες μας:</p>
+<ul>
+<li>αν έχεις iPhone ή κινητό Android·</li>
+<li>την έκδοση της εφαρμογής, που είναι στο τέλος των <b>Ρυθμίσεων</b>·</li>
+<li>τι έκανες εκείνη την ώρα και τι συνέβη·</li>
+<li>αν πρόκειται για αγορά, τον αριθμό παραγγελίας από την απόδειξη του App Store ή του Google Play.</li>
+</ul>
+<p>Λείπει κάποιο κέρμα ή είναι λάθος κάποιο στοιχείο; Πες μας τη χώρα, το έτος και τι είδες. Μπορείς επίσης να πατήσεις <b>Αναφορά λάθους</b> στις <b>Ρυθμίσεις &gt; Σχετικά με τον κατάλογο</b>.</p>
+</section>
+
+<section aria-labelledby="restaurar">
+<h2 id="restaurar">Επαναφορά αγορών</h2>
+<p>Η εφαρμογή δεν έχει λογαριασμούς. Το Album Tesoro Pro και η «Αφαίρεση διαφημίσεων» ανήκουν στον λογαριασμό του App Store ή του Google Play που τα αγόρασε. Αν εγκατέστησες ξανά την εφαρμογή ή άλλαξες κινητό, συνδέσου στο κινητό με τον ίδιο λογαριασμό και μετά:</p>
+<ol>
+<li>Άνοιξε την εφαρμογή και πάτα <b>Ρυθμίσεις</b>.</li>
+<li>Πάτα <b>Επαναφορά αγορών</b>.</li>
+</ol>
+<p>Η <b>Επαναφορά αγορών</b> υπάρχει και στην οθόνη του Album Tesoro Pro. Οι αγορές δεν περνούν από το ένα κατάστημα στο άλλο: ό,τι αγοράστηκε σε iPhone δεν μπορεί να επανέλθει σε Android, ούτε το αντίστροφο.</p>
+<p>Αν η εφαρμογή λέει ότι δεν υπάρχουν αγορές, έλεγξε ότι το κινητό έχει σύνδεση και ότι ο λογαριασμός είναι αυτός της αγοράς. Αν συνεχίζεται, γράψε μας με τον αριθμό παραγγελίας από την απόδειξη.</p>
+</section>
+
+<section aria-labelledby="suscripcion">
+<h2 id="suscripcion">Διαχείριση ή ακύρωση του Album Tesoro Pro</h2>
+<p>Η Apple ή η Google χρεώνουν και διαχειρίζονται τις συνδρομές. Μπορείς να αλλάξεις ή να ακυρώσεις τη δική σου όποτε θέλεις.</p>
+
+<h3>Από την εφαρμογή</h3>
+<p>Με ενεργή συνδρομή, πάτα <b>Ρυθμίσεις</b> και μετά <b>Διαχείριση συνδρομής</b>. Ανοίγουν οι συνδρομές του App Store ή του Google Play.</p>
+
+<h3>Σε iPhone</h3>
+<ol>
+<li>Άνοιξε τις <b>Ρυθμίσεις</b> του iPhone και πάτα το όνομά σου.</li>
+<li>Πάτα <b>Συνδρομές</b>.</li>
+<li>Πάτα Album Tesoro Pro και μετά <b>Ακύρωση συνδρομής</b>.</li>
+</ol>
+<p>Μπορείς και να ανοίξεις απευθείας <a href="https://apps.apple.com/account/subscriptions">τις συνδρομές σου στο App Store</a>.</p>
+
+<h3>Σε Android</h3>
+<ol>
+<li>Άνοιξε το <b>Google Play Store</b>.</li>
+<li>Πάτα το εικονίδιο του προφίλ σου, <b>Πληρωμές και συνδρομές</b> και <b>Συνδρομές</b>.</li>
+<li>Διάλεξε Album Tesoro Pro και πάτα <b>Ακύρωση συνδρομής</b>.</li>
+</ol>
+<p>Μπορείς και να ανοίξεις απευθείας <a href="https://play.google.com/store/account/subscriptions">τις συνδρομές σου στο Google Play</a>.</p>
+
+<h3>Καλό είναι να ξέρεις</h3>
+<ul>
+<li>Για να μη χρεωθεί η επόμενη περίοδος, ακύρωσε πριν τελειώσει η τρέχουσα: στο App Store, τουλάχιστον 24 ώρες πριν· στο Google Play, οποιαδήποτε στιγμή πριν από την ανανέωση. Το ίδιο ισχύει και για τη δωρεάν δοκιμή του ετήσιου προγράμματος.</li>
+<li>Αν σβήσεις την εφαρμογή, η συνδρομή δεν ακυρώνεται.</li>
+<li>Αφού ακυρώσεις, το Pro μένει ενεργό ώσπου να τελειώσει η πληρωμένη περίοδος ή η δοκιμή.</li>
+<li>Η «Αφαίρεση διαφημίσεων» είναι μία πληρωμή, όχι συνδρομή: δεν υπάρχει κάτι να ακυρώσεις.</li>
+<li>Η Apple και η Google διαχειρίζονται τις πληρωμές, τις επιστροφές χρημάτων και το δικαίωμα υπαναχώρησης με τους δικούς τους κανόνες. Για το App Store, κάνε το αίτημα στο <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. Για το Google Play, δες <a href="https://support.google.com/googleplay/answer/2479637?hl=el">τη βοήθεια για τις επιστροφές χρημάτων</a>. Οι <a href="terms-of-use.html#desistimiento">όροι χρήσης</a> τα εξηγούν καλύτερα.</li>
+</ul>
+</section>
+
+<section aria-labelledby="planes">
+<h2 id="planes">Τι είναι δωρεάν και τι προσθέτει το Pro</h2>
+<p>Δωρεάν έχεις όλο τον κατάλογο, σημειώνεις χωρίς όριο όσα έχεις, τα διπλά και όσα λείπουν, και βλέπεις πόσα έχεις ανά χώρα και ανά έτος. Έχεις επίσης την αναζήτηση και τις ειδοποιήσεις για νέα κέρματα. Η δωρεάν έκδοση δείχνει διαφημίσεις του Google AdMob.</p>
+<ul>
+<li>Το <b>Album Tesoro Pro</b> είναι μηνιαία ή ετήσια συνδρομή. Προσθέτει όλη τη λίστα με όσα σου λείπουν, τα διπλά για ανταλλαγή, την κοινοποίηση των λιστών, την εξαγωγή της συλλογής και τους υπολογισμούς στο <b>Η συλλογή μου</b>, και αφαιρεί τις διαφημίσεις. Το ετήσιο πρόγραμμα έχει 7 ημέρες δωρεάν για όσους γίνονται συνδρομητές για πρώτη φορά, αν το επιτρέπει το κατάστημα.</li>
+<li>Η <b>Αφαίρεση διαφημίσεων</b> είναι μία πληρωμή που αφαιρεί τις διαφημίσεις και τίποτε άλλο.</li>
+</ul>
+<p>Το App Store ή το Google Play δείχνουν την τιμή πριν επιβεβαιώσεις. Τα προγράμματα είναι στις <b>Ρυθμίσεις</b>.</p>
+</section>
+
+<section aria-labelledby="preguntas">
+<h2 id="preguntas">Συχνές ερωτήσεις</h2>
+<h3>Πώς σημειώνω ένα κέρμα;</h3>
+<p>Στη σελίδα μιας χώρας, πάτα τη θέση του κέρματος. Για να διαβάσεις πώς είναι, πάτα το όνομά του. Αν κάνεις λάθος, πάτα <b>Αναίρεση</b>.</p>
+<h3>Πώς σημειώνω ένα διπλό;</h3>
+<p>Άνοιξε το κέρμα και πάτα <b>+</b>, ή κράτα πατημένο το χαρτονάκι του στη σελίδα.</p>
+<h3>Γιατί δεν υπάρχουν φωτογραφίες των κερμάτων;</h3>
+<p>Τα δικαιώματα κάθε εθνικής όψης ανήκουν στη χώρα που εκδίδει το κέρμα. Γι’ αυτό τα σχέδια είναι δικά μας και δείχνουν τι βλέπεις στο κέρμα. Με το <b>Δες την επίσημη φωτογραφία</b> ανοίγει η σελίδα της Ευρωπαϊκής Κεντρικής Τράπεζας.</p>
+<h3>Πόσο αξίζει το κέρμα μου;</h3>
+<p>Η εφαρμογή δεν δίνει τιμές ούτε εκτιμά κέρματα. Δείχνει το τιράζ, που είναι δημόσιο στοιχείο.</p>
+<h3>Πώς αλλάζω τις επιλογές μου για τις διαφημίσεις;</h3>
+<p>Ένα μήνυμα της Google σε ρωτά γι’ αυτές. Για να τις αλλάξεις, πάτα <b>Ρυθμίσεις</b> και <b>Απόρρητο διαφημίσεων</b>. Στο iPhone οι διαφημίσεις δεν είναι ποτέ εξατομικευμένες. Η <a href="privacy-policy.html#opciones">πολιτική απορρήτου</a> το εξηγεί αναλυτικά.</p>
+</section>
+
+<section aria-labelledby="fuentes">
+<h2 id="fuentes">Από πού προέρχονται τα στοιχεία</h2>
+<p>Ο κατάλογος προέρχεται από τις ανακοινώσεις της <a href="https://eur-lex.europa.eu/oj/direct-access.html?locale=el">Επίσημης Εφημερίδας της Ευρωπαϊκής Ένωσης</a> και από τις σελίδες της <a href="https://www.ecb.europa.eu/euro/coins/comm/html/index.el.html">Ευρωπαϊκής Κεντρικής Τράπεζας</a> και της <a href="https://economy-finance.ec.europa.eu/euro/euro-coins-and-notes/euro-coins/national-sides-euro-coins_en">Ευρωπαϊκής Επιτροπής</a>. Τα σύντομα ονόματα, οι περιγραφές και τα σχέδια είναι δικά μας.</p>
+<p><b>Το Κέρματα Ευρώ: Album Tesoro είναι ανεξάρτητη και ανεπίσημη εφαρμογή. Δεν ανήκει στην Ευρωπαϊκή Κεντρική Τράπεζα, στην Ευρωπαϊκή Επιτροπή ούτε σε καμία κυβέρνηση, και κανείς τους δεν την έχει εγκρίνει.</b></p>
+</section>
+
+<section aria-labelledby="datos">
+<h2 id="datos">Τα δεδομένα σου</h2>
+<ul>
+<li>Η συλλογή και οι ρυθμίσεις σου αποθηκεύονται μόνο στο κινητό σου και στο αντίγραφο ασφαλείας του. Δεν μπορούμε να τις δούμε ούτε να τις ανακτήσουμε.</li>
+<li>Το άλμπουμ λειτουργεί χωρίς σύνδεση. Η εφαρμογή χρησιμοποιεί το ίντερνετ για τις διαφημίσεις, για να ελέγχει τις αγορές σου και για να ανοίγει συνδέσμους.</li>
+<li>Η <a href="privacy-policy.html">πολιτική απορρήτου</a> λέει τι λαμβάνουν η Google και η RevenueCat και πώς ασκείς τα δικαιώματά σου.</li>
+</ul>
+</section>
+
+<section aria-labelledby="editor">
+<h2 id="editor">Εκδότης</h2>
+<address>
+<b>DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</b><br>
+Estr. João Ducim 12, Jardim Jamaica<br>
+Santo André – SP, 09185-000<br>
+Βραζιλία<br>
+Email: <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a>
+</address>
+</section>
+</main>
+
+<footer>
+<p><a href="index.html">Βοήθεια</a> <a href="privacy-policy.html">Πολιτική απορρήτου</a> <a href="terms-of-use.html">Όροι χρήσης</a> <a href="https://dakasa-app-store.github.io/">Ιστότοπος του εκδότη</a></p>
+<p>© 2026 DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</p>
+</footer>
+</body>
+</html>

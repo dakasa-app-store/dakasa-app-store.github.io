@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Hulp bij Euro Munten: Album Tesoro voor iPhone en Android. Ons mailen, je aankopen herstellen, Album Tesoro Pro beheren of opzeggen en lezen waar de gegevens vandaan komen.">
+<title>Hulp – Euro Munten: Album Tesoro</title>
+<meta name="theme-color" content="#F1F6F3">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDI0IDEwMjQiPjxnIGlkPSJmdW5kbyI+PHJlY3Qgd2lkdGg9IjEwMjQiIGhlaWdodD0iMTAyNCIgcng9IjIyMCIgZmlsbD0iIzE3Njk0QSIvPjwvZz4gPGcgaWQ9ImRlc2VuaG8iIGZpbGw9IiNGRkZGRkYiPiA8cGF0aCBkPSJNMjgyIDQ4NVY0NDNDMjgyIDM1NC44IDM2MC4yIDMxNyA0MzguNCAzMTdINTg1LjZDNjYzLjggMzE3IDc0MiAzNTQuOCA3NDIgNDQzVjQ4NUg2NjEuNDRBMTUwIDE1MCAwIDAgMCAzNjIuNTYgNDg1WiIgZmlsbD0iI0ZGRkZGRiIvPiA8cGF0aCBkPSJNMjgyIDUxMUgzNjIuNTZBMTUwIDE1MCAwIDAgMCA2NjEuNDQgNTExSDc0MlY2NzNBMzQgMzQgMCAwIDEgNzA4IDcwN0gzMTZBMzQgMzQgMCAwIDEgMjgyIDY3M1oiIGZpbGw9IiNGRkZGRkYiLz4gPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMzg4IDQ5OGExMjQgMTI0IDAgMSAwIDI0OCAwYTEyNCAxMjQgMCAxIDAgLTI0OCAwWk00ODkuMSA1MDAuMDFBMzcuMiAzNy4yIDAgMSAxIDUzNC45IDUwMC4wMUw1NTQuMiA1NjkuOUg0NjkuOFoiIGZpbGw9IiNFOUI5M0UiLz4gPC9nPjwvc3ZnPg==">
+<style>
+/* Monedas Euro: Álbum Tesoro: colores del diseño (docs/design, prancheta Sistema): papel, tinta y el verde de la hoja para los enlaces.
+   Contraste sobre --fundo: texto 14,8:1; texto-2 7,4:1; link 6,1:1; marcador 3,7:1. */
+:root {
+  color-scheme: light;
+  --fundo: #F1F6F3;
+  --fundo-marca: #FFFFFF;
+  --cartao: #FFFFFF;
+  --borda: #D7E2DC;
+  --texto: #12241C;
+  --texto-2: #40544A;
+  --link: #17694A;
+  --marcador: #6F8379;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; background: var(--fundo); color: var(--texto); font: 1.0625rem/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; overflow-wrap: break-word; }
+.marca { border-bottom: 1px solid var(--borda); background: var(--fundo-marca); }
+.marca a { display: flex; align-items: center; gap: .75rem; max-width: 44rem; margin: 0 auto; padding: .875rem 1.25rem; color: var(--texto); text-decoration: none; font-weight: 600; letter-spacing: .01em; }
+.marca a:hover span, .marca a:focus-visible span { text-decoration: underline; text-underline-offset: 3px; }
+.icone { display: block; flex: none; width: 40px; height: 40px; border-radius: 9px; box-shadow: 0 0 0 1px var(--borda); }
+.icone-grande { display: block; width: 88px; height: 88px; border-radius: 20px; box-shadow: 0 0 0 1px var(--borda); margin: 2rem 0 0; }
+header, main, footer { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
+main header { padding: 0; }
+h1 { font-size: 1.875rem; line-height: 1.2; margin: 1.75rem 0 .75rem; letter-spacing: -.01em; }
+h2 { font-size: 1.3rem; line-height: 1.3; margin: 2.5rem 0 .75rem; padding-top: 1.25rem; border-top: 1px solid var(--borda); }
+h3 { font-size: 1.05rem; line-height: 1.4; margin: 1.5rem 0 .4rem; }
+p, ul, ol { margin: 0 0 1rem; }
+ul, ol { padding-left: 1.4rem; }
+li { margin: 0 0 .5rem; }
+li::marker { color: var(--marcador); }
+a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 3px; overflow-wrap: anywhere; }
+a:hover, a:focus-visible { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; border-radius: 2px; }
+b, strong { font-weight: 600; color: var(--texto); }
+sup { line-height: 0; }
+.lead { font-size: 1.15rem; }
+.muted, .meta { color: var(--texto-2); }
+.card, nav.toc, address { background: var(--cartao); border: 1px solid var(--borda); border-radius: 12px; padding: 1rem 1.25rem; margin: 0 0 1rem; font-style: normal; }
+.card > :last-child, nav.toc > :last-child, address > :last-child { margin-bottom: 0; }
+nav.toc { margin: 1.5rem 0; }
+nav.toc h2 { margin: 0 0 .5rem; padding: 0; border: 0; font-size: 1rem; }
+nav.toc ol { margin: 0; padding-left: 1.25rem; }
+nav.toc li { margin: 0 0 .25rem; }
+footer { margin-top: 2.5rem; padding-top: 1rem; padding-bottom: 2.5rem; border-top: 1px solid var(--borda); color: var(--texto-2); font-size: .95rem; }
+footer a { margin-right: 1rem; }
+</style>
+</head>
+<body>
+<div class="marca"><a href="index.html"><svg class="icone" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><g id="fundo"><rect width="1024" height="1024" fill="#17694A"/></g> <g id="desenho" fill="#FFFFFF"> <path d="M282 485V443C282 354.8 360.2 317 438.4 317H585.6C663.8 317 742 354.8 742 443V485H661.44A150 150 0 0 0 362.56 485Z" fill="#FFFFFF"/> <path d="M282 511H362.56A150 150 0 0 0 661.44 511H742V673A34 34 0 0 1 708 707H316A34 34 0 0 1 282 673Z" fill="#FFFFFF"/> <path fill-rule="evenodd" d="M388 498a124 124 0 1 0 248 0a124 124 0 1 0 -248 0ZM489.1 500.01A37.2 37.2 0 1 1 534.9 500.01L554.2 569.9H469.8Z" fill="#E9B93E"/> </g></svg><span>Euro Munten: Album Tesoro</span></a></div>
+<header>
+<svg class="icone-grande" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><g id="fundo"><rect width="1024" height="1024" fill="#17694A"/></g> <g id="desenho" fill="#FFFFFF"> <path d="M282 485V443C282 354.8 360.2 317 438.4 317H585.6C663.8 317 742 354.8 742 443V485H661.44A150 150 0 0 0 362.56 485Z" fill="#FFFFFF"/> <path d="M282 511H362.56A150 150 0 0 0 661.44 511H742V673A34 34 0 0 1 708 707H316A34 34 0 0 1 282 673Z" fill="#FFFFFF"/> <path fill-rule="evenodd" d="M388 498a124 124 0 1 0 248 0a124 124 0 1 0 -248 0ZM489.1 500.01A37.2 37.2 0 1 1 534.9 500.01L554.2 569.9H469.8Z" fill="#E9B93E"/> </g></svg>
+<h1>Hulp bij Euro Munten: Album Tesoro</h1>
+<p class="lead">Het album voor de herdenkingsmunten van 2 € en de gewone euromunten: vink aan wat je hebt, wat je dubbel hebt en wat je nog mist.</p>
+<p class="muted">Euro Munten: Album Tesoro is een app voor iPhone en Android, onder andere in Nederland en België verkrijgbaar in de App Store en op Google Play. Op je telefoon heet de app Album Tesoro. De uitgever is DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA.</p>
+</header>
+
+<main>
+<section aria-labelledby="ayuda">
+<h2 id="ayuda">Mail ons</h2>
+<div class="card">
+<p>Ons mailadres is <a href="mailto:suporte@dakasa.me?subject=Album%20Tesoro">suporte@dakasa.me</a>.</p>
+<p>Tik in de app op <b>Instellingen</b> en daarna op <b>Mail ons</b>. Je mailapp opent met ons adres en de versie van de app.</p>
+</div>
+<p>We kunnen je beter helpen als je dit vertelt:</p>
+<ul>
+<li>of je een iPhone of een Android-telefoon gebruikt;</li>
+<li>de versie van de app, die onder aan <b>Instellingen</b> staat;</li>
+<li>wat je aan het doen was en wat er gebeurde;</li>
+<li>als het om een aankoop gaat: het bestelnummer op het ontvangstbewijs van de App Store of Google Play.</li>
+</ul>
+<p>Ontbreekt er een munt of klopt er iets niet? Laat ons het land, het jaar en wat je hebt gezien weten. Je kunt ook op <b>Een fout melden</b> tikken bij <b>Instellingen &gt; Over de catalogus</b>.</p>
+</section>
+
+<section aria-labelledby="restaurar">
+<h2 id="restaurar">Je aankopen herstellen</h2>
+<p>De app werkt zonder accounts. Album Tesoro Pro en ‘Advertenties verwijderen’ horen bij het account van de App Store of Google Play waarmee je ze hebt gekocht. Heb je de app opnieuw geïnstalleerd of een andere telefoon? Log dan op je telefoon in met datzelfde account en doe daarna dit:</p>
+<ol>
+<li>Open de app en tik op <b>Instellingen</b>.</li>
+<li>Tik op <b>Aankopen herstellen</b>.</li>
+</ol>
+<p><b>Aankopen herstellen</b> staat ook op het scherm van Album Tesoro Pro. Aankopen gaan niet mee van de ene appwinkel naar de andere: wat je op een iPhone hebt gekocht, kun je niet herstellen op een Android-telefoon, en andersom ook niet.</p>
+<p>Zegt de app dat er geen aankopen zijn? Controleer dan of je telefoon verbinding heeft en of je het account van de aankoop gebruikt. Lukt het nog steeds niet, mail ons dan het bestelnummer van je ontvangstbewijs.</p>
+</section>
+
+<section aria-labelledby="suscripcion">
+<h2 id="suscripcion">Album Tesoro Pro beheren of opzeggen</h2>
+<p>Apple of Google schrijft het geld voor abonnementen af en beheert ze. Je kunt je abonnement wijzigen of opzeggen wanneer je wilt.</p>
+
+<h3>Vanuit de app</h3>
+<p>Heb je een lopend abonnement, tik dan op <b>Instellingen</b> en daarna op <b>Abonnement beheren</b>. Je abonnementen in de App Store of op Google Play gaan open.</p>
+
+<h3>Op een iPhone</h3>
+<ol>
+<li>Open <b>Instellingen</b> op je iPhone en tik op je naam.</li>
+<li>Tik op <b>Abonnementen</b>.</li>
+<li>Tik op Album Tesoro Pro en daarna op <b>Annuleer abonnement</b>.</li>
+</ol>
+<p>Je kunt ook meteen <a href="https://apps.apple.com/account/subscriptions">je abonnementen in de App Store</a> openen.</p>
+
+<h3>Op een Android-telefoon</h3>
+<ol>
+<li>Open de <b>Google Play Store</b>.</li>
+<li>Tik op je profielicoon, op <b>Betalingen en abonnementen</b> en op <b>Abonnementen</b>.</li>
+<li>Kies Album Tesoro Pro en tik op <b>Abonnement opzeggen</b>.</li>
+</ol>
+<p>Je kunt ook meteen <a href="https://play.google.com/store/account/subscriptions">je abonnementen op Google Play</a> openen.</p>
+
+<h3>Goed om te weten</h3>
+<ul>
+<li>Wil je niet voor de volgende periode betalen, zeg dan op voordat de huidige afloopt: in de App Store minstens 24 uur van tevoren, op Google Play op elk moment vóór de verlenging. Voor de gratis proefperiode van het jaarabonnement geldt hetzelfde.</li>
+<li>Als je de app verwijdert, loopt je abonnement door.</li>
+<li>Na het opzeggen blijft Pro actief tot het einde van de betaalde periode of de proefperiode.</li>
+<li>‘Advertenties verwijderen’ is een eenmalige betaling en geen abonnement: je hoeft niets op te zeggen.</li>
+<li>Apple en Google regelen betalingen, terugbetalingen en het herroepingsrecht volgens hun eigen regels. Voor de App Store vraag je dit aan op <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. Voor Google Play lees je <a href="https://support.google.com/googleplay/answer/2479637?hl=nl">de hulp over terugbetalingen</a>. In de <a href="terms-of-use.html#desistimiento">gebruiksvoorwaarden</a> staat meer uitleg.</li>
+</ul>
+</section>
+
+<section aria-labelledby="planes">
+<h2 id="planes">Wat gratis is en wat Pro toevoegt</h2>
+<p>Gratis krijg je de hele catalogus. Je kunt onbeperkt aanvinken wat je hebt, wat je dubbel hebt en wat je mist, je ziet de stand per land en per jaar, je kunt zoeken en je krijgt meldingen van nieuwe munten. In de gratis versie staan advertenties van Google AdMob.</p>
+<ul>
+<li><b>Album Tesoro Pro</b> is een maand- of jaarabonnement. Je krijgt er de hele lijst bij van wat je mist en wat je dubbel hebt om te ruilen, je kunt de lijsten delen en je collectie exporteren, je ziet de cijfers van <b>Mijn collectie</b> en de advertenties verdwijnen. Bij het jaarabonnement horen 7 gratis dagen voor wie zich voor het eerst abonneert, als de appwinkel dat toestaat.</li>
+<li><b>Advertenties verwijderen</b> is een eenmalige betaling die alleen de advertenties weghaalt.</li>
+</ul>
+<p>De App Store of Google Play laat de prijs zien voordat je bevestigt. De abonnementen staan bij <b>Instellingen</b>.</p>
+</section>
+
+<section aria-labelledby="preguntas">
+<h2 id="preguntas">Veelgestelde vragen</h2>
+<h3>Hoe vink ik een munt aan?</h3>
+<p>Tik op het blad van een land op het vakje van de munt. Wil je lezen wat erop staat, tik dan op de naam. Heb je je vergist, tik dan op <b>Ongedaan maken</b>.</p>
+<h3>Hoe noteer ik een dubbele?</h3>
+<p>Open de munt en tik op <b>+</b>, of houd de munthouder op het blad ingedrukt.</p>
+<h3>Waarom staan er geen foto’s van de munten in?</h3>
+<p>De rechten op elke nationale zijde zijn van het land dat de munt uitgeeft. Daarom maken we onze eigen tekeningen, die laten zien wat er op de munt staat. Met <b>Officiële foto bekijken</b> open je de site van de Europese Centrale Bank.</p>
+<h3>Wat brengt mijn munt op?</h3>
+<p>De app geeft geen prijzen en taxeert geen munten. Je ziet wel de oplage, want die is openbaar.</p>
+<h3>Hoe wijzig ik mijn keuzes voor advertenties?</h3>
+<p>Een bericht van Google vraagt je ernaar. Wil je ze wijzigen, tik dan op <b>Instellingen</b> en <b>Advertentieprivacy</b>. Op de iPhone zijn de advertenties nooit gepersonaliseerd. In het <a href="privacy-policy.html#opciones">privacybeleid</a> staat dit uitgebreid uitgelegd.</p>
+</section>
+
+<section aria-labelledby="fuentes">
+<h2 id="fuentes">Waar de gegevens vandaan komen</h2>
+<p>De catalogus is gebaseerd op de berichten in het <a href="https://eur-lex.europa.eu/oj/direct-access.html?locale=nl">Publicatieblad van de Europese Unie</a> en op de pagina’s van de <a href="https://www.ecb.europa.eu/euro/coins/comm/html/index.nl.html">Europese Centrale Bank</a> en de <a href="https://economy-finance.ec.europa.eu/euro/euro-coins-and-notes/euro-coins/national-sides-euro-coins_en">Europese Commissie</a>. De korte namen, de beschrijvingen en de tekeningen zijn van ons.</p>
+<p><b>Euro Munten: Album Tesoro is een onafhankelijke, onofficiële app. De app is niet van de Europese Centrale Bank, niet van de Europese Commissie en niet van een overheid, en geen van hen heeft de app goedgekeurd.</b></p>
+</section>
+
+<section aria-labelledby="datos">
+<h2 id="datos">Jouw gegevens</h2>
+<ul>
+<li>Je collectie en je instellingen staan alleen op je telefoon en in de back-up ervan. Wij kunnen ze niet zien en niet terughalen.</li>
+<li>Het album werkt zonder verbinding. De app gebruikt internet voor de advertenties, om je aankopen te controleren en om links te openen.</li>
+<li>In het <a href="privacy-policy.html">privacybeleid</a> lees je wat Google en RevenueCat ontvangen en hoe je je rechten gebruikt.</li>
+</ul>
+</section>
+
+<section aria-labelledby="editor">
+<h2 id="editor">Uitgever</h2>
+<address>
+<b>DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</b><br>
+Estr. João Ducim 12, Jardim Jamaica<br>
+Santo André – SP, 09185-000<br>
+Brazilië<br>
+E-mail: <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a>
+</address>
+</section>
+</main>
+
+<footer>
+<p><a href="index.html">Hulp</a> <a href="privacy-policy.html">Privacybeleid</a> <a href="terms-of-use.html">Gebruiksvoorwaarden</a> <a href="https://dakasa-app-store.github.io/">Site van de uitgever</a></p>
+<p>© 2026 DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</p>
+</footer>
+</body>
+</html>

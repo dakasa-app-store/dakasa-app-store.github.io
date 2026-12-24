@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Eurokolikot: Album Tesoro -sovelluksen käyttöehdot iOS:lle ja Androidille, julkaisija DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA.">
+<title>Käyttöehdot – Eurokolikot: Album Tesoro</title>
+<meta name="theme-color" content="#F1F6F3">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDI0IDEwMjQiPjxnIGlkPSJmdW5kbyI+PHJlY3Qgd2lkdGg9IjEwMjQiIGhlaWdodD0iMTAyNCIgcng9IjIyMCIgZmlsbD0iIzE3Njk0QSIvPjwvZz4gPGcgaWQ9ImRlc2VuaG8iIGZpbGw9IiNGRkZGRkYiPiA8cGF0aCBkPSJNMjgyIDQ4NVY0NDNDMjgyIDM1NC44IDM2MC4yIDMxNyA0MzguNCAzMTdINTg1LjZDNjYzLjggMzE3IDc0MiAzNTQuOCA3NDIgNDQzVjQ4NUg2NjEuNDRBMTUwIDE1MCAwIDAgMCAzNjIuNTYgNDg1WiIgZmlsbD0iI0ZGRkZGRiIvPiA8cGF0aCBkPSJNMjgyIDUxMUgzNjIuNTZBMTUwIDE1MCAwIDAgMCA2NjEuNDQgNTExSDc0MlY2NzNBMzQgMzQgMCAwIDEgNzA4IDcwN0gzMTZBMzQgMzQgMCAwIDEgMjgyIDY3M1oiIGZpbGw9IiNGRkZGRkYiLz4gPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMzg4IDQ5OGExMjQgMTI0IDAgMSAwIDI0OCAwYTEyNCAxMjQgMCAxIDAgLTI0OCAwWk00ODkuMSA1MDAuMDFBMzcuMiAzNy4yIDAgMSAxIDUzNC45IDUwMC4wMUw1NTQuMiA1NjkuOUg0NjkuOFoiIGZpbGw9IiNFOUI5M0UiLz4gPC9nPjwvc3ZnPg==">
+<style>
+/* Eurokolikot: Album Tesoro: colores del diseño (docs/design, prancheta Sistema): papel, tinta y el verde de la hoja para los enlaces.
+   Contraste sobre --fundo: texto 14,8:1; texto-2 7,4:1; link 6,1:1; marcador 3,7:1. */
+:root {
+  color-scheme: light;
+  --fundo: #F1F6F3;
+  --fundo-marca: #FFFFFF;
+  --cartao: #FFFFFF;
+  --borda: #D7E2DC;
+  --texto: #12241C;
+  --texto-2: #40544A;
+  --link: #17694A;
+  --marcador: #6F8379;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; background: var(--fundo); color: var(--texto); font: 1.0625rem/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; overflow-wrap: break-word; }
+.marca { border-bottom: 1px solid var(--borda); background: var(--fundo-marca); }
+.marca a { display: flex; align-items: center; gap: .75rem; max-width: 44rem; margin: 0 auto; padding: .875rem 1.25rem; color: var(--texto); text-decoration: none; font-weight: 600; letter-spacing: .01em; }
+.marca a:hover span, .marca a:focus-visible span { text-decoration: underline; text-underline-offset: 3px; }
+.icone { display: block; flex: none; width: 40px; height: 40px; border-radius: 9px; box-shadow: 0 0 0 1px var(--borda); }
+.icone-grande { display: block; width: 88px; height: 88px; border-radius: 20px; box-shadow: 0 0 0 1px var(--borda); margin: 2rem 0 0; }
+header, main, footer { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
+main header { padding: 0; }
+h1 { font-size: 1.875rem; line-height: 1.2; margin: 1.75rem 0 .75rem; letter-spacing: -.01em; }
+h2 { font-size: 1.3rem; line-height: 1.3; margin: 2.5rem 0 .75rem; padding-top: 1.25rem; border-top: 1px solid var(--borda); }
+h3 { font-size: 1.05rem; line-height: 1.4; margin: 1.5rem 0 .4rem; }
+p, ul, ol { margin: 0 0 1rem; }
+ul, ol { padding-left: 1.4rem; }
+li { margin: 0 0 .5rem; }
+li::marker { color: var(--marcador); }
+a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 3px; overflow-wrap: anywhere; }
+a:hover, a:focus-visible { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; border-radius: 2px; }
+b, strong { font-weight: 600; color: var(--texto); }
+sup { line-height: 0; }
+.lead { font-size: 1.15rem; }
+.muted, .meta { color: var(--texto-2); }
+.card, nav.toc, address { background: var(--cartao); border: 1px solid var(--borda); border-radius: 12px; padding: 1rem 1.25rem; margin: 0 0 1rem; font-style: normal; }
+.card > :last-child, nav.toc > :last-child, address > :last-child { margin-bottom: 0; }
+nav.toc { margin: 1.5rem 0; }
+nav.toc h2 { margin: 0 0 .5rem; padding: 0; border: 0; font-size: 1rem; }
+nav.toc ol { margin: 0; padding-left: 1.25rem; }
+nav.toc li { margin: 0 0 .25rem; }
+footer { margin-top: 2.5rem; padding-top: 1rem; padding-bottom: 2.5rem; border-top: 1px solid var(--borda); color: var(--texto-2); font-size: .95rem; }
+footer a { margin-right: 1rem; }
+</style>
+</head>
+<body>
+<div class="marca"><a href="index.html"><svg class="icone" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><g id="fundo"><rect width="1024" height="1024" fill="#17694A"/></g> <g id="desenho" fill="#FFFFFF"> <path d="M282 485V443C282 354.8 360.2 317 438.4 317H585.6C663.8 317 742 354.8 742 443V485H661.44A150 150 0 0 0 362.56 485Z" fill="#FFFFFF"/> <path d="M282 511H362.56A150 150 0 0 0 661.44 511H742V673A34 34 0 0 1 708 707H316A34 34 0 0 1 282 673Z" fill="#FFFFFF"/> <path fill-rule="evenodd" d="M388 498a124 124 0 1 0 248 0a124 124 0 1 0 -248 0ZM489.1 500.01A37.2 37.2 0 1 1 534.9 500.01L554.2 569.9H469.8Z" fill="#E9B93E"/> </g></svg><span>Eurokolikot: Album Tesoro</span></a></div>
+<main>
+<h1>Eurokolikot: Album Tesoro -sovelluksen käyttöehdot</h1>
+<p class="meta"><strong>Voimassa alkaen:</strong> 24. joulukuuta 2026</p>
+
+<p>Näitä ehtoja sovelletaan Eurokolikot: Album Tesoro -sovellukseen iOS:lle ja Androidille (”sovellus”), jonka nimi puhelimessa on Album Tesoro, sekä Album Tesoro Pro -tilaukseen ja ”Poista mainokset” -ostoon. Sovelluksen julkaisee brasilialainen rajavastuuyhtiö DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA (”me”), ja se on saatavilla Suomessa ja muissa euromaissa App Storesta ja Google Playsta. Käyttämällä sovellusta hyväksyt nämä ehdot.</p>
+<p>Jos olet ladannut sovelluksen App Storesta, siihen sovelletaan myös Applen vakiomuotoista käyttöoikeussopimusta (Licensed Application End User License Agreement, <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">https://www.apple.com/legal/internet-services/itunes/dev/stdeula/</a>), jota nämä ehdot täydentävät. Jos olet ladannut sovelluksen Google Playsta, siihen sovelletaan myös Google Playn ehtoja (<a href="https://play.google.com/about/play-terms/">https://play.google.com/about/play-terms/</a>).</p>
+
+<h2 id="independiente">Riippumaton sovellus</h2>
+<p><strong>Eurokolikot: Album Tesoro on epävirallinen sovellus. Se ei ole Euroopan keskuspankin, Euroopan komission eikä minkään maan hallituksen sovellus, eikä mikään niistä ole hyväksynyt tai sponsoroinut sitä.</strong></p>
+<p><strong>Lähteet.</strong> Kolikoiden tiedot perustuvat Euroopan unionin virallisen lehden ilmoituksiin sekä Euroopan keskuspankin ja Euroopan komission julkisiin sivuihin. Sovellus kertoo, milloin luettelo on tarkistettu.</p>
+<p><strong>Piirrokset.</strong> Piirrokset, lyhyet nimet ja kuvaukset ovat omiamme. Ne eivät jäljennä kansallisia puolia, joiden oikeudet kuuluvat kullekin julkaisijamaalle.</p>
+<p><strong>Ei hintoja eikä arvioita.</strong> Sovellus ei kerro, paljonko kolikosta maksetaan, eikä neuvo ostamaan tai myymään. ”Nimellisarvo” on merkittyihin kolikoihin painettujen lukujen summa. Lyöntimäärä on julkinen tieto, ja se voi muuttua.</p>
+<p><strong>Virheet ovat mahdollisia.</strong> Teemme parhaamme, jotta luettelo on täydellinen ja ajan tasalla, mutta jokin kolikko voi puuttua tai jokin tieto olla väärin. Jos huomaat virheen, kerro siitä meille.</p>
+
+<h2 id="gratis">Mikä on ilmaista, ja mainokset</h2>
+<p>Ilmaiseksi saat koko luettelon, voit merkitä kolikoita rajatta, näet määrät maittain ja vuosittain ja saat käyttöösi haun sekä ilmoitukset uusista kolikoista. Ilmaisversiossa näkyy Google AdMobin mainoksia, kuten <a href="privacy-policy.html">tietosuojakäytännössä</a> kerrotaan.</p>
+
+<h2 id="pro">Album Tesoro Pro -tilaukset</h2>
+<ul>
+<li><strong>Tilausvaihtoehdot.</strong> Album Tesoro Pro on itsestään uusiutuva tilaus, jonka voi ottaa kuukaudeksi tai vuodeksi kerrallaan. Se lisää koko listan puuttuvista, tuplat, listojen jakamisen ja viennin sekä <strong>Oma kokoelma</strong> -näytön luvut ja poistaa mainokset. Kauppa näyttää hinnan ja tilausjakson ennen kuin vahvistat oston.</li>
+<li><strong>Maksu.</strong> Apple tai Google veloittaa maksun tililtäsi, kun vahvistat oston, tai jos aloitat ilmaisen kokeilun, kun kokeilu päättyy.</li>
+<li><strong>Ilmainen kokeilu.</strong> Vuositilaukseen kuuluu 7 päivää ilmaiseksi, kun tilaat ensimmäistä kertaa; Apple tai Google päättää, kuka kokeilun saa. Kuukausitilauksessa ei ole kokeilua. Jos et peru ennen kokeilun päättymistä (App Storessa vähintään 24 tuntia ennen), vuositilaus alkaa ja sen hinta veloitetaan.</li>
+<li><strong>Uusiutuminen.</strong> Tilaus uusiutuu aina samaksi jaksoksi, kunnes perut sen: App Storessa vähintään 24 tuntia ennen jakson päättymistä, Google Playssa milloin tahansa ennen uusiutumista. Jos hinta muuttuu, kauppa ilmoittaa siitä sinulle ja pyytää tarvittaessa suostumuksesi.</li>
+<li><strong>Peruminen.</strong> Voit perua tilauksen milloin haluat App Storen tai Google Playn tililläsi tai kohdassa <strong>Asetukset &gt; Hallinnoi tilausta</strong>. Sovelluksen poistaminen ei peru tilausta. Pro on käytössä maksetun jakson tai kokeilun loppuun.</li>
+</ul>
+
+<h2 id="anuncios">Poista mainokset</h2>
+<p>Tämä on kertamaksu eikä tilaus. Se poistaa sovelluksen mainokset oston tehneeltä tililtä eikä sisällä muita Pro-ominaisuuksia. Kauppa näyttää hinnan ennen kuin vahvistat oston.</p>
+
+<h2 id="restaurar">Ostojen palauttaminen</h2>
+<p>Sovelluksessa ei ole tilejä. Jos haluat saada ostoksesi käyttöön toisessa puhelimessa tai uudelleenasennuksen jälkeen, käytä samaa kaupan tiliä ja napauta <strong>Palauta ostot</strong> kohdassa <strong>Asetukset</strong> tai Pro-näytöllä. Ostot eivät siirry kaupasta toiseen.</p>
+
+<h2 id="desistimiento">Peruuttamisoikeus</h2>
+<p>Ostot tekee ja veloittaa App Store (Apple) tai Google Play (Google), joka soveltaa EU-sääntöjen mukaista peruuttamisoikeutta omien ehtojensa mukaisesti. Album Tesoro Pro ja ”Poista mainokset” otetaan käyttöön heti oston jälkeen, koska pyydät sitä. Kuluttajansuojalain (38/1978) 6 luvun 16 §:n 1 momentin 12 kohdan mukaan 14 päivän peruuttamisoikeutta ei ole, kun digitaalisen sisällön sähköinen toimittaminen on alkanut, olet antanut siihen nimenomaisen ennakkosuostumuksesi ja hyväksynyt, että peruuttamisoikeus puuttuu, ja olet saanut tästä vahvistuksen. Kunkin kaupan ehdoissa kerrotaan, miten peruuttamisoikeutta käytetään.</p>
+
+<h2 id="reembolsos">Rahojen palautus</h2>
+<p>Apple ja Google käsittelevät palautukset omien sääntöjensä mukaan. App Storessa hae palautusta osoitteessa <a href="https://reportaproblem.apple.com">https://reportaproblem.apple.com</a>. Google Playn osalta katso <a href="https://support.google.com/googleplay/answer/2479637?hl=fi">https://support.google.com/googleplay/answer/2479637?hl=fi</a>. Jos tarvitset apua, kirjoita osoitteeseen <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a>. Mikään tässä ei rajoita palautuksia, joihin sinulla on lain mukaan oikeus.</p>
+
+<h2 id="coleccion">Kokoelmasi</h2>
+<p>Kokoelma tallentuu vain puhelimeesi ja sen varmuuskopioon. Emme voi nähdä emmekä palauttaa sitä. Sovelluksen poistaminen poistaa kokoelman, ellei se ole tallessa puhelimen varmuuskopiossa. Jos lopetat Pro-tilauksen, kokoelmasi säilyy kokonaisena ja voit edelleen merkitä kolikoita; vain Pro-tilauksen listat ja luvut poistuvat käytöstä.</p>
+
+<h2 id="uso">Sovelluksen käyttö</h2>
+<p>Annamme sinulle henkilökohtaisen käyttöoikeuden, joka ei ole yksinomainen ja jota et voi siirtää muille: voit käyttää sovellusta omissa laitteissasi kaupan sääntöjen mukaisesti. Sovelluksen piirrokset ja tekstit on suojattu tekijänoikeudella. Et saa kopioida, muokata, purkaa etkä myydä edelleen sovellusta tai sen sisältöä, paitsi jos laki sen sallii. Omasta kokoelmastasi viemiäsi listoja ja taulukoita voit käyttää ja jakaa miten haluat.</p>
+
+<h2 id="responsabilidad">Takuu ja vastuu</h2>
+<p>Teemme parhaamme, jotta sovellus toimii hyvin, mutta emme lupaa sen olevan virheetön. Emme vastaa kolikoiden ostoista, myynneistä tai vaihdoista, joita teet muiden kanssa. Vastuumme määräytyy lain mukaan. Mikään näissä ehdoissa ei sulje pois eikä rajoita vastuuta, jota ei saa rajoittaa, eikä kuluttajan oikeuksiasi, joihin kuuluu myös digitaalisen sisällön ja digitaalisten palvelujen lakisääteinen virhevastuu.</p>
+
+<h2 id="cambios">Ehtojen muutokset</h2>
+<p>Jos muutamme ehtoja, julkaisemme uuden version tällä sivulla ja merkitsemme siihen päivämäärän. Jos muutos vaikuttaa merkittävästi johonkin maksulliseen, kerromme siitä myös sovelluksen päivitystiedoissa, ja voit perua tilauksen kaupan tililläsi.</p>
+
+<h2 id="ley">Sovellettava laki ja valitukset</h2>
+<p>Näihin ehtoihin sovelletaan Brasilian lakia. Se ei vie sinulta asuinmaasi pakottavien säännösten antamaa suojaa, kuten Suomen kuluttajansuojalainsäädäntöä (asetus (EY) N:o 593/2008, ”Rooma I”, 6 artikla).</p>
+<p>Jos sinulla on ongelma, kirjoita ensin osoitteeseen <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a>, niin etsimme ratkaisun. Jos emme löydä sitä, voit kääntyä sen tuomioistuimen puoleen, joka on toimivaltainen kuluttajaa suojaavien sääntöjen mukaan, myös oman kotipaikkasi tuomioistuimen (asetus (EU) N:o 1215/2012, 18 artikla). Toimimme Brasiliassa emmekä ole toistaiseksi sitoutuneet minkään vaihtoehtoisen riidanratkaisuelimen menettelyyn. Tämä ei rajoita oikeuttasi viedä asiaa kuluttajariitalautakunnan käsiteltäväksi lain mukaisesti.</p>
+
+<h2 id="contacto">Yhteystiedot</h2>
+<address>
+DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA<br>
+Estr. João Ducim 12, Jardim Jamaica<br>
+Santo André – SP, 09185-000<br>
+Brasilia<br>
+Sähköposti: <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a>
+</address>
+</main>
+
+<footer>
+<p><a href="index.html">Ohje</a> <a href="privacy-policy.html">Tietosuojakäytäntö</a> <a href="terms-of-use.html">Käyttöehdot</a> <a href="https://dakasa-app-store.github.io/">Julkaisijan verkkosivut</a></p>
+<p>© 2026 DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</p>
+</footer>
+</body>
+</html>
