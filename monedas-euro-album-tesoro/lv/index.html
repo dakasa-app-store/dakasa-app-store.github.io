@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Palīdzība lietotnei Eiro monētas: Album Tesoro iPhone un Android tālruņos. Raksti mums, atjauno pirkumus, pārvaldi vai atcel Album Tesoro Pro un uzzini, no kurienes ir dati.">
+<title>Palīdzība – Eiro monētas: Album Tesoro</title>
+<meta name="theme-color" content="#F1F6F3">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDI0IDEwMjQiPjxnIGlkPSJmdW5kbyI+PHJlY3Qgd2lkdGg9IjEwMjQiIGhlaWdodD0iMTAyNCIgcng9IjIyMCIgZmlsbD0iIzE3Njk0QSIvPjwvZz4gPGcgaWQ9ImRlc2VuaG8iIGZpbGw9IiNGRkZGRkYiPiA8cGF0aCBkPSJNMjgyIDQ4NVY0NDNDMjgyIDM1NC44IDM2MC4yIDMxNyA0MzguNCAzMTdINTg1LjZDNjYzLjggMzE3IDc0MiAzNTQuOCA3NDIgNDQzVjQ4NUg2NjEuNDRBMTUwIDE1MCAwIDAgMCAzNjIuNTYgNDg1WiIgZmlsbD0iI0ZGRkZGRiIvPiA8cGF0aCBkPSJNMjgyIDUxMUgzNjIuNTZBMTUwIDE1MCAwIDAgMCA2NjEuNDQgNTExSDc0MlY2NzNBMzQgMzQgMCAwIDEgNzA4IDcwN0gzMTZBMzQgMzQgMCAwIDEgMjgyIDY3M1oiIGZpbGw9IiNGRkZGRkYiLz4gPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMzg4IDQ5OGExMjQgMTI0IDAgMSAwIDI0OCAwYTEyNCAxMjQgMCAxIDAgLTI0OCAwWk00ODkuMSA1MDAuMDFBMzcuMiAzNy4yIDAgMSAxIDUzNC45IDUwMC4wMUw1NTQuMiA1NjkuOUg0NjkuOFoiIGZpbGw9IiNFOUI5M0UiLz4gPC9nPjwvc3ZnPg==">
+<style>
+/* Monedas Euro: Álbum Tesoro: colores del diseño (docs/design, prancheta Sistema): papel, tinta y el verde de la hoja para los enlaces.
+   Contraste sobre --fundo: texto 14,8:1; texto-2 7,4:1; link 6,1:1; marcador 3,7:1. */
+:root {
+  color-scheme: light;
+  --fundo: #F1F6F3;
+  --fundo-marca: #FFFFFF;
+  --cartao: #FFFFFF;
+  --borda: #D7E2DC;
+  --texto: #12241C;
+  --texto-2: #40544A;
+  --link: #17694A;
+  --marcador: #6F8379;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; background: var(--fundo); color: var(--texto); font: 1.0625rem/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; overflow-wrap: break-word; }
+.marca { border-bottom: 1px solid var(--borda); background: var(--fundo-marca); }
+.marca a { display: flex; align-items: center; gap: .75rem; max-width: 44rem; margin: 0 auto; padding: .875rem 1.25rem; color: var(--texto); text-decoration: none; font-weight: 600; letter-spacing: .01em; }
+.marca a:hover span, .marca a:focus-visible span { text-decoration: underline; text-underline-offset: 3px; }
+.icone { display: block; flex: none; width: 40px; height: 40px; border-radius: 9px; box-shadow: 0 0 0 1px var(--borda); }
+.icone-grande { display: block; width: 88px; height: 88px; border-radius: 20px; box-shadow: 0 0 0 1px var(--borda); margin: 2rem 0 0; }
+header, main, footer { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
+main header { padding: 0; }
+h1 { font-size: 1.875rem; line-height: 1.2; margin: 1.75rem 0 .75rem; letter-spacing: -.01em; }
+h2 { font-size: 1.3rem; line-height: 1.3; margin: 2.5rem 0 .75rem; padding-top: 1.25rem; border-top: 1px solid var(--borda); }
+h3 { font-size: 1.05rem; line-height: 1.4; margin: 1.5rem 0 .4rem; }
+p, ul, ol { margin: 0 0 1rem; }
+ul, ol { padding-left: 1.4rem; }
+li { margin: 0 0 .5rem; }
+li::marker { color: var(--marcador); }
+a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 3px; overflow-wrap: anywhere; }
+a:hover, a:focus-visible { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; border-radius: 2px; }
+b, strong { font-weight: 600; color: var(--texto); }
+sup { line-height: 0; }
+.lead { font-size: 1.15rem; }
+.muted, .meta { color: var(--texto-2); }
+.card, nav.toc, address { background: var(--cartao); border: 1px solid var(--borda); border-radius: 12px; padding: 1rem 1.25rem; margin: 0 0 1rem; font-style: normal; }
+.card > :last-child, nav.toc > :last-child, address > :last-child { margin-bottom: 0; }
+nav.toc { margin: 1.5rem 0; }
+nav.toc h2 { margin: 0 0 .5rem; padding: 0; border: 0; font-size: 1rem; }
+nav.toc ol { margin: 0; padding-left: 1.25rem; }
+nav.toc li { margin: 0 0 .25rem; }
+footer { margin-top: 2.5rem; padding-top: 1rem; padding-bottom: 2.5rem; border-top: 1px solid var(--borda); color: var(--texto-2); font-size: .95rem; }
+footer a { margin-right: 1rem; }
+.linguas b { margin-right: 1rem; }
+</style>
+</head>
+<body>
+<div class="marca"><a href="index.html"><svg class="icone" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><g id="fundo"><rect width="1024" height="1024" fill="#17694A"/></g> <g id="desenho" fill="#FFFFFF"> <path d="M282 485V443C282 354.8 360.2 317 438.4 317H585.6C663.8 317 742 354.8 742 443V485H661.44A150 150 0 0 0 362.56 485Z" fill="#FFFFFF"/> <path d="M282 511H362.56A150 150 0 0 0 661.44 511H742V673A34 34 0 0 1 708 707H316A34 34 0 0 1 282 673Z" fill="#FFFFFF"/> <path fill-rule="evenodd" d="M388 498a124 124 0 1 0 248 0a124 124 0 1 0 -248 0ZM489.1 500.01A37.2 37.2 0 1 1 534.9 500.01L554.2 569.9H469.8Z" fill="#E9B93E"/> </g></svg><span>Eiro monētas: Album Tesoro</span></a></div>
+<header>
+<svg class="icone-grande" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><g id="fundo"><rect width="1024" height="1024" fill="#17694A"/></g> <g id="desenho" fill="#FFFFFF"> <path d="M282 485V443C282 354.8 360.2 317 438.4 317H585.6C663.8 317 742 354.8 742 443V485H661.44A150 150 0 0 0 362.56 485Z" fill="#FFFFFF"/> <path d="M282 511H362.56A150 150 0 0 0 661.44 511H742V673A34 34 0 0 1 708 707H316A34 34 0 0 1 282 673Z" fill="#FFFFFF"/> <path fill-rule="evenodd" d="M388 498a124 124 0 1 0 248 0a124 124 0 1 0 -248 0ZM489.1 500.01A37.2 37.2 0 1 1 534.9 500.01L554.2 569.9H469.8Z" fill="#E9B93E"/> </g></svg>
+<h1>Palīdzība lietotnei Eiro monētas: Album Tesoro</h1>
+<p class="lead">Albums 2 € piemiņas monētām un apgrozības monētām: atzīmē tās, kas tev ir, dublikātus un tās, kuru trūkst.</p>
+<p class="muted">Eiro monētas: Album Tesoro ir lietotne iPhone un Android tālruņiem, kas pieejama veikalos App Store un Google Play valstīs, kurās attiecīgais veikals to piedāvā. Tālrunī tās nosaukums ir Album Tesoro. To izdod DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA.</p>
+</header>
+
+<main>
+<section aria-labelledby="ayuda">
+<h2 id="ayuda">Raksti mums</h2>
+<div class="card">
+<p>Mūsu e-pasta adrese ir <a href="mailto:suporte@dakasa.me?subject=Album%20Tesoro">suporte@dakasa.me</a>.</p>
+<p>Lietotnē pieskaries <b>Iestatījumi</b> un tad <b>Rakstīt mums</b>. Atvērsies tava e-pasta lietotne ar mūsu adresi un lietotnes versiju.</p>
+</div>
+<p>Lai mēs varētu palīdzēt, lūdzu, uzraksti:</p>
+<ul>
+<li>vai tev ir iPhone vai Android tālrunis;</li>
+<li>lietotnes versiju – tā ir sadaļas <b>Iestatījumi</b> apakšā;</li>
+<li>ko tu darīji un kas notika;</li>
+<li>ja jautājums ir par pirkumu, pasūtījuma numuru no App Store vai Google Play čeka.</li>
+</ul>
+<p>Trūkst kādas monētas vai kaut kas nav pareizi? Uzraksti valsti, gadu un to, ko pamanīji. Vari arī pieskarties <b>Ziņot par kļūdu</b> sadaļā <b>Iestatījumi &gt; Par katalogu</b>.</p>
+</section>
+
+<section aria-labelledby="restaurar">
+<h2 id="restaurar">Pirkumu atjaunošana</h2>
+<p>Lietotnē nav kontu. Album Tesoro Pro un „Noņemt reklāmas” pieder tam App Store vai Google Play kontam, ar kuru tie nopirkti. Ja lietotne ir instalēta no jauna vai tev ir cits tālrunis, pieslēdzies tālrunī tam pašam kontam un tad:</p>
+<ol>
+<li>Atver lietotni un pieskaries <b>Iestatījumi</b>.</li>
+<li>Pieskaries <b>Atjaunot pirkumus</b>.</li>
+</ol>
+<p><b>Atjaunot pirkumus</b> ir arī Album Tesoro Pro ekrānā. Pirkumi nepāriet no viena veikala uz otru: iPhone tālrunī nopirkto nevar atjaunot Android tālrunī, un otrādi.</p>
+<p>Ja lietotne raksta, ka pirkumu nav, pārbaudi, vai tālrunim ir internets un vai konts ir tas pats, ar kuru pirki. Ja joprojām neizdodas, uzraksti mums un norādi pasūtījuma numuru no čeka.</p>
+</section>
+
+<section aria-labelledby="suscripcion">
+<h2 id="suscripcion">Album Tesoro Pro pārvaldīšana un atcelšana</h2>
+<p>Maksu par abonementiem iekasē un tos pārvalda Apple vai Google. Savu abonementu vari mainīt vai atcelt, kad vien vēlies.</p>
+
+<h3>No lietotnes</h3>
+<p>Ja abonements ir aktīvs, pieskaries <b>Iestatījumi</b> un tad <b>Pārvaldīt abonementu</b>. Atvērsies tavi App Store vai Google Play abonementi.</p>
+
+<h3>iPhone tālrunī</h3>
+<ol>
+<li>Atver iPhone iestatījumus (<b>Settings</b>) un pieskaries savam vārdam.</li>
+<li>Pieskaries abonementiem (<b>Subscriptions</b>).</li>
+<li>Pieskaries Album Tesoro Pro un tad abonementa atcelšanai (<b>Cancel Subscription</b>).</li>
+</ol>
+<p>Vari arī uzreiz atvērt <a href="https://apps.apple.com/account/subscriptions">savus App Store abonementus</a>.</p>
+
+<h3>Android tālrunī</h3>
+<ol>
+<li>Atver <b>Google Play veikalu</b>.</li>
+<li>Pieskaries sava profila ikonai, <b>Maksājumi un abonementi</b> un <b>Abonementi</b>.</li>
+<li>Izvēlies Album Tesoro Pro un pieskaries <b>Atcelt abonementu</b>.</li>
+</ol>
+<p>Vari arī uzreiz atvērt <a href="https://play.google.com/store/account/subscriptions">savus Google Play abonementus</a>.</p>
+
+<h3>Noderīgi zināt</h3>
+<ul>
+<li>Lai netiktu iekasēta maksa par nākamo periodu, atcel abonementu pirms pašreizējā perioda beigām: App Store – vismaz 24 stundas iepriekš, Google Play – jebkurā brīdī pirms atjaunošanas. Tas pats attiecas uz gada plāna bezmaksas izmēģinājumu.</li>
+<li>Lietotnes izdzēšana abonementu neatceļ.</li>
+<li>Pēc atcelšanas Pro darbojas līdz apmaksātā perioda vai izmēģinājuma beigām.</li>
+<li>„Noņemt reklāmas” ir vienreizējs maksājums, nevis abonements: tur nav ko atcelt.</li>
+<li>Maksājumus, naudas atmaksu un, ja to paredz likums, atteikuma tiesības Apple un Google kārto pēc saviem noteikumiem. App Store pirkumiem raksti vietnē <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. Google Play pirkumiem skaties <a href="https://support.google.com/googleplay/answer/2479637?hl=lv">palīdzības lapu par naudas atmaksu</a>. Sīkāk tas paskaidrots <a href="terms-of-use.html#desistimiento">lietošanas noteikumos</a>.</li>
+</ul>
+</section>
+
+<section aria-labelledby="planes">
+<h2 id="planes">Kas ir bez maksas un ko pievieno Pro</h2>
+<p>Bez maksas tev ir viss katalogs, neierobežota atzīmēšana monētām, kas tev ir, dublikātiem un tām, kuru trūkst, skaits pa valstīm un gadiem, meklēšana un paziņojumi par jaunām monētām. Bezmaksas versija rāda Google AdMob reklāmas.</p>
+<ul>
+<li><b>Album Tesoro Pro</b> ir mēneša vai gada abonements. Tas pievieno pilnu trūkstošo monētu sarakstu, maiņai derīgos dublikātus, sarakstu kopīgošanu, kolekcijas eksportēšanu un <b>Mana kolekcija</b> skaitļus, kā arī noņem reklāmas. Gada plānam ir 7 bezmaksas dienas tiem, kas abonē pirmo reizi, ja veikals to atļauj.</li>
+<li><b>Noņemt reklāmas</b> ir vienreizējs maksājums, kas noņem reklāmas un neko citu.</li>
+</ul>
+<p>App Store vai Google Play parāda cenu, pirms tu apstiprini pirkumu. Plāni ir sadaļā <b>Iestatījumi</b>.</p>
+</section>
+
+<section aria-labelledby="preguntas">
+<h2 id="preguntas">Biežāk uzdotie jautājumi</h2>
+<h3>Kā atzīmēt monētu?</h3>
+<p>Valsts lapā pieskaries monētas vietai. Lai izlasītu par monētu, pieskaries tās nosaukumam. Ja kļūdies, pieskaries <b>Atsaukt</b>.</p>
+<h3>Kā pievienot dublikātu?</h3>
+<p>Atver monētu un pieskaries <b>+</b> vai lapā turi monētu piespiestu.</p>
+<h3>Kāpēc nav monētu fotoattēlu?</h3>
+<p>Tiesības uz katru nacionālo pusi pieder valstij, kas monētu izdod. Tāpēc zīmējumi ir mūsu pašu un parāda to, kas uz monētas redzams. <b>Skatīt oficiālo foto</b> atver Eiropas Centrālās bankas vietni.</p>
+<h3>Cik es varētu dabūt par savu monētu?</h3>
+<p>Lietotne nerāda cenas un monētas nevērtē. Tā parāda tirāžu – tie ir publiski dati.</p>
+<h3>Kā mainīt reklāmu izvēles?</h3>
+<p>Eiropas Ekonomikas zonā, Apvienotajā Karalistē un Šveicē par tām jautā Google ziņojums. Lai izvēles mainītu, pieskaries <b>Iestatījumi</b> un <b>Reklāmu privātums</b> – šī iespēja redzama, ja tavā dzīvesvietā ir, ko izvēlēties. Android tālrunī jebkurā valstī vari arī izdzēst reklamēšanas ID tālruņa iestatījumos. iPhone tālrunī reklāmas nekad nav personalizētas. Sīkāk to skaidro <a href="privacy-policy.html#opciones">privātuma politika</a>.</p>
+</section>
+
+<section aria-labelledby="fuentes">
+<h2 id="fuentes">No kurienes ir dati</h2>
+<p>Katalogs veidots pēc paziņojumiem <a href="https://eur-lex.europa.eu/oj/direct-access.html?locale=lv">Eiropas Savienības Oficiālajā Vēstnesī</a> un pēc <a href="https://www.ecb.europa.eu/euro/coins/comm/html/index.lv.html">Eiropas Centrālās bankas</a> un <a href="https://economy-finance.ec.europa.eu/euro/euro-coins-and-notes/euro-coins/national-sides-euro-coins_en">Eiropas Komisijas</a> vietnēm. Dati par jaunākajām monētām ir no valsts, kas tās izdod. Īsie nosaukumi, apraksti un zīmējumi ir mūsu pašu.</p>
+<p><b>Eiro monētas: Album Tesoro ir neatkarīga un neoficiāla lietotne. Tā nepieder ne Eiropas Centrālajai bankai, ne Eiropas Komisijai, ne kādai valdībai, un neviena no tām to nav apstiprinājusi.</b></p>
+</section>
+
+<section aria-labelledby="datos">
+<h2 id="datos">Tavi dati</h2>
+<ul>
+<li>Tava kolekcija un iestatījumi glabājas tikai tavā tālrunī un tā rezerves kopijā. Mēs tos nevaram ne redzēt, ne atgūt.</li>
+<li>Albums darbojas bez interneta. Internetu lietotne izmanto reklāmām, pirkumu pārbaudei un saišu atvēršanai.</li>
+<li><a href="privacy-policy.html">Privātuma politika</a> skaidro, ko saņem Google un RevenueCat un kā izmantot savas tiesības.</li>
+</ul>
+</section>
+
+<section aria-labelledby="editor">
+<h2 id="editor">Izdevējs</h2>
+<address>
+<b>DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</b><br>
+Estr. João Ducim 12, Jardim Jamaica<br>
+Santo André – SP, 09185-000<br>
+Brazīlija<br>
+E-pasts: <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a>
+</address>
+</section>
+</main>
+
+<footer>
+<nav class="linguas" aria-label="Valoda">
+<p><a href="../index.html" lang="en" hreflang="en">English</a>
+<a href="../da/index.html" lang="da" hreflang="da">Dansk</a>
+<a href="../de/index.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../et/index.html" lang="et" hreflang="et">Eesti</a>
+<a href="../es/index.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/index.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hr/index.html" lang="hr" hreflang="hr">Hrvatski</a>
+<a href="../it/index.html" lang="it" hreflang="it">Italiano</a>
+<b lang="lv">Latviešu</b>
+<a href="../lt/index.html" lang="lt" hreflang="lt">Lietuvių</a>
+<a href="../nl/index.html" lang="nl" hreflang="nl">Nederlands</a>
+<a href="../nb/index.html" lang="nb" hreflang="nb">Norsk</a>
+<a href="../pt/index.html" lang="pt" hreflang="pt">Português</a>
+<a href="../sk/index.html" lang="sk" hreflang="sk">Slovenčina</a>
+<a href="../sl/index.html" lang="sl" hreflang="sl">Slovenščina</a>
+<a href="../fi/index.html" lang="fi" hreflang="fi">Suomi</a>
+<a href="../sv/index.html" lang="sv" hreflang="sv">Svenska</a>
+<a href="../el/index.html" lang="el" hreflang="el">Ελληνικά</a>
+<a href="../bg/index.html" lang="bg" hreflang="bg">Български</a>
+<a href="../ja/index.html" lang="ja" hreflang="ja">日本語</a></p>
+</nav>
+<p><a href="index.html">Palīdzība</a> <a href="privacy-policy.html">Privātuma politika</a> <a href="terms-of-use.html">Lietošanas noteikumi</a> <a href="https://dakasa-app-store.github.io/">Izdevēja vietne</a></p>
+<p>© 2026 DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</p>
+</footer>
+</body>
+</html>

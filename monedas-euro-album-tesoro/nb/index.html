@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Hjelp med Euromynter: Album Tesoro for iPhone og Android. Skriv til oss, gjenopprett kjøp, administrer eller si opp Album Tesoro Pro, og se hvor informasjonen kommer fra.">
+<title>Hjelp – Euromynter: Album Tesoro</title>
+<meta name="theme-color" content="#F1F6F3">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDI0IDEwMjQiPjxnIGlkPSJmdW5kbyI+PHJlY3Qgd2lkdGg9IjEwMjQiIGhlaWdodD0iMTAyNCIgcng9IjIyMCIgZmlsbD0iIzE3Njk0QSIvPjwvZz4gPGcgaWQ9ImRlc2VuaG8iIGZpbGw9IiNGRkZGRkYiPiA8cGF0aCBkPSJNMjgyIDQ4NVY0NDNDMjgyIDM1NC44IDM2MC4yIDMxNyA0MzguNCAzMTdINTg1LjZDNjYzLjggMzE3IDc0MiAzNTQuOCA3NDIgNDQzVjQ4NUg2NjEuNDRBMTUwIDE1MCAwIDAgMCAzNjIuNTYgNDg1WiIgZmlsbD0iI0ZGRkZGRiIvPiA8cGF0aCBkPSJNMjgyIDUxMUgzNjIuNTZBMTUwIDE1MCAwIDAgMCA2NjEuNDQgNTExSDc0MlY2NzNBMzQgMzQgMCAwIDEgNzA4IDcwN0gzMTZBMzQgMzQgMCAwIDEgMjgyIDY3M1oiIGZpbGw9IiNGRkZGRkYiLz4gPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMzg4IDQ5OGExMjQgMTI0IDAgMSAwIDI0OCAwYTEyNCAxMjQgMCAxIDAgLTI0OCAwWk00ODkuMSA1MDAuMDFBMzcuMiAzNy4yIDAgMSAxIDUzNC45IDUwMC4wMUw1NTQuMiA1NjkuOUg0NjkuOFoiIGZpbGw9IiNFOUI5M0UiLz4gPC9nPjwvc3ZnPg==">
+<style>
+/* Euromynter: Album Tesoro: colores del diseño (docs/design, prancheta Sistema): papel, tinta y el verde de la hoja para los enlaces.
+   Contraste sobre --fundo: texto 14,8:1; texto-2 7,4:1; link 6,1:1; marcador 3,7:1. */
+:root {
+  color-scheme: light;
+  --fundo: #F1F6F3;
+  --fundo-marca: #FFFFFF;
+  --cartao: #FFFFFF;
+  --borda: #D7E2DC;
+  --texto: #12241C;
+  --texto-2: #40544A;
+  --link: #17694A;
+  --marcador: #6F8379;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; background: var(--fundo); color: var(--texto); font: 1.0625rem/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; overflow-wrap: break-word; }
+.marca { border-bottom: 1px solid var(--borda); background: var(--fundo-marca); }
+.marca a { display: flex; align-items: center; gap: .75rem; max-width: 44rem; margin: 0 auto; padding: .875rem 1.25rem; color: var(--texto); text-decoration: none; font-weight: 600; letter-spacing: .01em; }
+.marca a:hover span, .marca a:focus-visible span { text-decoration: underline; text-underline-offset: 3px; }
+.icone { display: block; flex: none; width: 40px; height: 40px; border-radius: 9px; box-shadow: 0 0 0 1px var(--borda); }
+.icone-grande { display: block; width: 88px; height: 88px; border-radius: 20px; box-shadow: 0 0 0 1px var(--borda); margin: 2rem 0 0; }
+header, main, footer { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
+main header { padding: 0; }
+h1 { font-size: 1.875rem; line-height: 1.2; margin: 1.75rem 0 .75rem; letter-spacing: -.01em; }
+h2 { font-size: 1.3rem; line-height: 1.3; margin: 2.5rem 0 .75rem; padding-top: 1.25rem; border-top: 1px solid var(--borda); }
+h3 { font-size: 1.05rem; line-height: 1.4; margin: 1.5rem 0 .4rem; }
+p, ul, ol { margin: 0 0 1rem; }
+ul, ol { padding-left: 1.4rem; }
+li { margin: 0 0 .5rem; }
+li::marker { color: var(--marcador); }
+a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 3px; overflow-wrap: anywhere; }
+a:hover, a:focus-visible { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; border-radius: 2px; }
+b, strong { font-weight: 600; color: var(--texto); }
+sup { line-height: 0; }
+.lead { font-size: 1.15rem; }
+.muted, .meta { color: var(--texto-2); }
+.card, nav.toc, address { background: var(--cartao); border: 1px solid var(--borda); border-radius: 12px; padding: 1rem 1.25rem; margin: 0 0 1rem; font-style: normal; }
+.card > :last-child, nav.toc > :last-child, address > :last-child { margin-bottom: 0; }
+nav.toc { margin: 1.5rem 0; }
+nav.toc h2 { margin: 0 0 .5rem; padding: 0; border: 0; font-size: 1rem; }
+nav.toc ol { margin: 0; padding-left: 1.25rem; }
+nav.toc li { margin: 0 0 .25rem; }
+footer { margin-top: 2.5rem; padding-top: 1rem; padding-bottom: 2.5rem; border-top: 1px solid var(--borda); color: var(--texto-2); font-size: .95rem; }
+footer a { margin-right: 1rem; }
+.linguas b { margin-right: 1rem; }
+</style>
+</head>
+<body>
+<div class="marca"><a href="index.html"><svg class="icone" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><g id="fundo"><rect width="1024" height="1024" fill="#17694A"/></g> <g id="desenho" fill="#FFFFFF"> <path d="M282 485V443C282 354.8 360.2 317 438.4 317H585.6C663.8 317 742 354.8 742 443V485H661.44A150 150 0 0 0 362.56 485Z" fill="#FFFFFF"/> <path d="M282 511H362.56A150 150 0 0 0 661.44 511H742V673A34 34 0 0 1 708 707H316A34 34 0 0 1 282 673Z" fill="#FFFFFF"/> <path fill-rule="evenodd" d="M388 498a124 124 0 1 0 248 0a124 124 0 1 0 -248 0ZM489.1 500.01A37.2 37.2 0 1 1 534.9 500.01L554.2 569.9H469.8Z" fill="#E9B93E"/> </g></svg><span>Euromynter: Album Tesoro</span></a></div>
+<header>
+<svg class="icone-grande" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><g id="fundo"><rect width="1024" height="1024" fill="#17694A"/></g> <g id="desenho" fill="#FFFFFF"> <path d="M282 485V443C282 354.8 360.2 317 438.4 317H585.6C663.8 317 742 354.8 742 443V485H661.44A150 150 0 0 0 362.56 485Z" fill="#FFFFFF"/> <path d="M282 511H362.56A150 150 0 0 0 661.44 511H742V673A34 34 0 0 1 708 707H316A34 34 0 0 1 282 673Z" fill="#FFFFFF"/> <path fill-rule="evenodd" d="M388 498a124 124 0 1 0 248 0a124 124 0 1 0 -248 0ZM489.1 500.01A37.2 37.2 0 1 1 534.9 500.01L554.2 569.9H469.8Z" fill="#E9B93E"/> </g></svg>
+<h1>Hjelp med Euromynter: Album Tesoro</h1>
+<p class="lead">Albumet for minnemynter på 2 euro og vanlige euromynter: Merk dem du har, dublettene dine og dem du mangler.</p>
+<p class="muted">Euromynter: Album Tesoro er en app for iPhone og Android. Den er tilgjengelig i App Store og på Google Play, i de landene der butikken tilbyr den. På telefonen heter den Album Tesoro. Den er utgitt av DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA.</p>
+</header>
+
+<main>
+<section aria-labelledby="ayuda">
+<h2 id="ayuda">Skriv til oss</h2>
+<div class="card">
+<p>E-postadressen vår er <a href="mailto:suporte@dakasa.me?subject=Album%20Tesoro">suporte@dakasa.me</a>.</p>
+<p>Trykk på <b>Innstillinger</b> i appen og så på <b>Skriv til oss</b>. E-postappen din åpnes med adressen vår og versjonen av appen.</p>
+</div>
+<p>Fortell oss gjerne dette, så blir det lettere å hjelpe deg:</p>
+<ul>
+<li>om du bruker iPhone eller en Android-telefon</li>
+<li>hvilken versjon av appen du har (den står nederst i <b>Innstillinger</b>)</li>
+<li>hva du gjorde, og hva som skjedde</li>
+<li>ordrenummeret på kvitteringen fra App Store eller Google Play, hvis det gjelder et kjøp</li>
+</ul>
+<p>Mangler det en mynt, eller er noe feil? Skriv hvilket land og år det gjelder, og hva du har sett. Du kan også trykke på <b>Meld fra om en feil</b> under <b>Innstillinger &gt; Om katalogen</b>.</p>
+</section>
+
+<section aria-labelledby="restaurar">
+<h2 id="restaurar">Gjenopprette kjøp</h2>
+<p>Appen har ingen kontoer. Album Tesoro Pro og «Fjern annonser» hører til App Store- eller Google Play-kontoen som kjøpte dem. Har du installert appen på nytt eller byttet telefon, logger du på den samme kontoen på telefonen og gjør dette:</p>
+<ol>
+<li>Åpne appen og trykk på <b>Innstillinger</b>.</li>
+<li>Trykk på <b>Gjenopprett kjøp</b>.</li>
+</ol>
+<p><b>Gjenopprett kjøp</b> finnes også på skjermen for Album Tesoro Pro. Kjøp kan ikke flyttes fra den ene butikken til den andre: Det du har kjøpt på en iPhone, kan ikke gjenopprettes på en Android-telefon, og omvendt.</p>
+<p>Hvis appen sier at det ikke finnes noen kjøp, sjekker du at telefonen er på nett, og at det er kontoen du kjøpte med. Virker det fortsatt ikke, skriver du til oss og oppgir ordrenummeret på kvitteringen.</p>
+</section>
+
+<section aria-labelledby="suscripcion">
+<h2 id="suscripcion">Administrere eller si opp Album Tesoro Pro</h2>
+<p>Apple eller Google tar betalt for abonnementene og administrerer dem. Du kan endre eller si opp ditt når du vil.</p>
+
+<h3>Fra appen</h3>
+<p>Med et aktivt abonnement trykker du på <b>Innstillinger</b> og så på <b>Administrer abonnementet</b>. Da åpnes abonnementene dine i App Store eller på Google Play.</p>
+
+<h3>På iPhone</h3>
+<ol>
+<li>Åpne <b>Innstillinger</b> på iPhone og trykk på navnet ditt.</li>
+<li>Trykk på <b>Abonnementer</b>.</li>
+<li>Trykk på Album Tesoro Pro og så på <b>Avslutt abonnement</b>.</li>
+</ol>
+<p>Du kan også gå rett til <a href="https://apps.apple.com/account/subscriptions">abonnementene dine i App Store</a>.</p>
+
+<h3>På en Android-telefon</h3>
+<ol>
+<li>Åpne <b>Google Play Butikk</b>.</li>
+<li>Trykk på profilikonet, <b>Betalinger og abonnementer</b> og <b>Abonnementer</b>.</li>
+<li>Velg Album Tesoro Pro og trykk på <b>Si opp abonnementet</b>.</li>
+</ol>
+<p>Du kan også gå rett til <a href="https://play.google.com/store/account/subscriptions">abonnementene dine på Google Play</a>.</p>
+
+<h3>Greit å vite</h3>
+<ul>
+<li>Vil du unngå å betale for neste periode, må du si opp før den du er inne i, er over: i App Store minst 24 timer før, på Google Play når som helst før fornyelsen. Det samme gjelder den gratis prøveperioden i årsabonnementet.</li>
+<li>Abonnementet sies ikke opp når du sletter appen.</li>
+<li>Når du har sagt opp, er Pro aktivt til den betalte perioden eller prøveperioden er over.</li>
+<li>«Fjern annonser» er en engangsbetaling, ikke et abonnement: Det er ingenting å si opp.</li>
+<li>Apple og Google behandler betalinger, refusjoner og, der loven gir deg det, angreretten etter sine egne regler. For App Store søker du om refusjon på <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. For Google Play ser du <a href="https://support.google.com/googleplay/answer/2479637?hl=no">hjelpesiden om refusjon</a>. <a href="terms-of-use.html#desistimiento">Bruksvilkårene</a> forklarer dette nærmere.</li>
+</ul>
+</section>
+
+<section aria-labelledby="planes">
+<h2 id="planes">Hva som er gratis, og hva Pro gir deg i tillegg</h2>
+<p>Gratis får du hele katalogen, du kan merke så mange mynter du vil, både dem du har, dublettene og dem du mangler, og du får tellingen per land og per år, søket og varslene om nye mynter. Gratisversjonen viser annonser fra Google AdMob.</p>
+<ul>
+<li><b>Album Tesoro Pro</b> er et måneds- eller årsabonnement. Du får i tillegg hele listen over myntene du mangler, dublettene du kan bytte, deling av listene, eksport av samlingen og tallene i <b>Min samling</b>, og annonsene forsvinner. Årsabonnementet har 7 dager gratis for dem som abonnerer for første gang, hvis butikken tillater det.</li>
+<li><b>Fjern annonser</b> er en engangsbetaling som fjerner annonsene og ikke noe annet.</li>
+</ul>
+<p>App Store eller Google Play viser deg prisen før du bekrefter. Du finner abonnementene i <b>Innstillinger</b>.</p>
+</section>
+
+<section aria-labelledby="preguntas">
+<h2 id="preguntas">Vanlige spørsmål</h2>
+<h3>Hvordan merker jeg en mynt?</h3>
+<p>Trykk på plassen til mynten på siden til landet. Vil du lese om den, trykker du på navnet. Hvis du trykker feil, trykker du på <b>Angre</b>.</p>
+<h3>Hvordan legger jeg til en dublett?</h3>
+<p>Åpne mynten og trykk på <b>+</b>, eller hold fingeren på mynten på siden der den ligger.</p>
+<h3>Hvorfor er det ingen bilder av myntene?</h3>
+<p>Rettighetene til hver nasjonale side tilhører landet som gir ut mynten. Derfor er tegningene våre egne og viser det du kan se på mynten. <b>Se det offisielle bildet</b> åpner nettstedet til Den europeiske sentralbanken.</p>
+<h3>Hvor mye kan jeg få for mynten min?</h3>
+<p>Appen oppgir ingen priser og verdsetter ikke mynter. Den viser opplaget, som er offentlig informasjon.</p>
+<h3>Hvordan endrer jeg annonsevalgene mine?</h3>
+<p>I Norge og resten av Det europeiske økonomiske samarbeidsområdet, i Storbritannia og i Sveits spør en melding fra Google deg om dem. Vil du endre dem, trykker du på <b>Innstillinger</b> og <b>Personvern for annonser</b>, som vises hvis det er noe å velge der du bor. På Android kan du også slette annonserings-ID-en i telefoninnstillingene, uansett land. På iPhone er annonsene aldri tilpasset deg. <a href="privacy-policy.html#opciones">Personvernerklæringen</a> forklarer dette i detalj.</p>
+</section>
+
+<section aria-labelledby="fuentes">
+<h2 id="fuentes">Hvor informasjonen kommer fra</h2>
+<p>Katalogen bygger på kunngjøringene i <a href="https://eur-lex.europa.eu/oj/direct-access.html?locale=en">Den europeiske unions tidende</a> og på nettstedene til <a href="https://www.ecb.europa.eu/euro/coins/comm/html/index.en.html">Den europeiske sentralbanken</a> og <a href="https://economy-finance.ec.europa.eu/euro/euro-coins-and-notes/euro-coins/national-sides-euro-coins_en">Europakommisjonen</a>. Informasjonen om de nyeste myntene kommer fra landet som gir dem ut. De korte navnene, beskrivelsene og tegningene er våre egne.</p>
+<p><b>Euromynter: Album Tesoro er en uavhengig og uoffisiell app. Den tilhører ikke Den europeiske sentralbanken, Europakommisjonen eller noen regjering, og ingen av dem har godkjent den.</b></p>
+</section>
+
+<section aria-labelledby="datos">
+<h2 id="datos">Opplysningene dine</h2>
+<ul>
+<li>Samlingen og innstillingene dine lagres bare på telefonen og i sikkerhetskopien av den. Vi kan verken se dem eller hente dem tilbake.</li>
+<li>Albumet fungerer uten nett. Appen bruker internett til annonsene, til å sjekke kjøpene dine og til å åpne lenker.</li>
+<li><a href="privacy-policy.html">Personvernerklæringen</a> forklarer hva Google og RevenueCat mottar, og hvordan du bruker rettighetene dine.</li>
+</ul>
+</section>
+
+<section aria-labelledby="editor">
+<h2 id="editor">Utgiver</h2>
+<address>
+<b>DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</b><br>
+Estr. João Ducim 12, Jardim Jamaica<br>
+Santo André – SP, 09185-000<br>
+Brasil<br>
+E-post: <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a>
+</address>
+</section>
+</main>
+
+<footer>
+<nav class="linguas" aria-label="Språk">
+<p><a href="../index.html" lang="en" hreflang="en">English</a>
+<a href="../da/index.html" lang="da" hreflang="da">Dansk</a>
+<a href="../de/index.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../et/index.html" lang="et" hreflang="et">Eesti</a>
+<a href="../es/index.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/index.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hr/index.html" lang="hr" hreflang="hr">Hrvatski</a>
+<a href="../it/index.html" lang="it" hreflang="it">Italiano</a>
+<a href="../lv/index.html" lang="lv" hreflang="lv">Latviešu</a>
+<a href="../lt/index.html" lang="lt" hreflang="lt">Lietuvių</a>
+<a href="../nl/index.html" lang="nl" hreflang="nl">Nederlands</a>
+<b lang="nb">Norsk</b>
+<a href="../pt/index.html" lang="pt" hreflang="pt">Português</a>
+<a href="../sk/index.html" lang="sk" hreflang="sk">Slovenčina</a>
+<a href="../sl/index.html" lang="sl" hreflang="sl">Slovenščina</a>
+<a href="../fi/index.html" lang="fi" hreflang="fi">Suomi</a>
+<a href="../sv/index.html" lang="sv" hreflang="sv">Svenska</a>
+<a href="../el/index.html" lang="el" hreflang="el">Ελληνικά</a>
+<a href="../bg/index.html" lang="bg" hreflang="bg">Български</a>
+<a href="../ja/index.html" lang="ja" hreflang="ja">日本語</a></p>
+</nav>
+<p><a href="index.html">Hjelp</a> <a href="privacy-policy.html">Personvernerklæring</a> <a href="terms-of-use.html">Bruksvilkår</a> <a href="https://dakasa-app-store.github.io/">Nettstedet til utgiveren</a></p>
+<p>© 2026 DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</p>
+</footer>
+</body>
+</html>

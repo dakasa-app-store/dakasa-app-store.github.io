@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="„Euro monetos: Album Tesoro“ pagalba „iPhone“ ir „Android“ telefonams. Parašyk mums, atkurk pirkinius, tvarkyk arba atšauk „Album Tesoro Pro“ ir sužinok, iš kur duomenys.">
+<title>Pagalba – Euro monetos: Album Tesoro</title>
+<meta name="theme-color" content="#F1F6F3">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDI0IDEwMjQiPjxnIGlkPSJmdW5kbyI+PHJlY3Qgd2lkdGg9IjEwMjQiIGhlaWdodD0iMTAyNCIgcng9IjIyMCIgZmlsbD0iIzE3Njk0QSIvPjwvZz4gPGcgaWQ9ImRlc2VuaG8iIGZpbGw9IiNGRkZGRkYiPiA8cGF0aCBkPSJNMjgyIDQ4NVY0NDNDMjgyIDM1NC44IDM2MC4yIDMxNyA0MzguNCAzMTdINTg1LjZDNjYzLjggMzE3IDc0MiAzNTQuOCA3NDIgNDQzVjQ4NUg2NjEuNDRBMTUwIDE1MCAwIDAgMCAzNjIuNTYgNDg1WiIgZmlsbD0iI0ZGRkZGRiIvPiA8cGF0aCBkPSJNMjgyIDUxMUgzNjIuNTZBMTUwIDE1MCAwIDAgMCA2NjEuNDQgNTExSDc0MlY2NzNBMzQgMzQgMCAwIDEgNzA4IDcwN0gzMTZBMzQgMzQgMCAwIDEgMjgyIDY3M1oiIGZpbGw9IiNGRkZGRkYiLz4gPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMzg4IDQ5OGExMjQgMTI0IDAgMSAwIDI0OCAwYTEyNCAxMjQgMCAxIDAgLTI0OCAwWk00ODkuMSA1MDAuMDFBMzcuMiAzNy4yIDAgMSAxIDUzNC45IDUwMC4wMUw1NTQuMiA1NjkuOUg0NjkuOFoiIGZpbGw9IiNFOUI5M0UiLz4gPC9nPjwvc3ZnPg==">
+<style>
+/* Euro monetos: Album Tesoro: colores del diseño (docs/design, prancheta Sistema): papel, tinta y el verde de la hoja para los enlaces.
+   Contraste sobre --fundo: texto 14,8:1; texto-2 7,4:1; link 6,1:1; marcador 3,7:1. */
+:root {
+  color-scheme: light;
+  --fundo: #F1F6F3;
+  --fundo-marca: #FFFFFF;
+  --cartao: #FFFFFF;
+  --borda: #D7E2DC;
+  --texto: #12241C;
+  --texto-2: #40544A;
+  --link: #17694A;
+  --marcador: #6F8379;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; background: var(--fundo); color: var(--texto); font: 1.0625rem/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; overflow-wrap: break-word; }
+.marca { border-bottom: 1px solid var(--borda); background: var(--fundo-marca); }
+.marca a { display: flex; align-items: center; gap: .75rem; max-width: 44rem; margin: 0 auto; padding: .875rem 1.25rem; color: var(--texto); text-decoration: none; font-weight: 600; letter-spacing: .01em; }
+.marca a:hover span, .marca a:focus-visible span { text-decoration: underline; text-underline-offset: 3px; }
+.icone { display: block; flex: none; width: 40px; height: 40px; border-radius: 9px; box-shadow: 0 0 0 1px var(--borda); }
+.icone-grande { display: block; width: 88px; height: 88px; border-radius: 20px; box-shadow: 0 0 0 1px var(--borda); margin: 2rem 0 0; }
+header, main, footer { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
+main header { padding: 0; }
+h1 { font-size: 1.875rem; line-height: 1.2; margin: 1.75rem 0 .75rem; letter-spacing: -.01em; }
+h2 { font-size: 1.3rem; line-height: 1.3; margin: 2.5rem 0 .75rem; padding-top: 1.25rem; border-top: 1px solid var(--borda); }
+h3 { font-size: 1.05rem; line-height: 1.4; margin: 1.5rem 0 .4rem; }
+p, ul, ol { margin: 0 0 1rem; }
+ul, ol { padding-left: 1.4rem; }
+li { margin: 0 0 .5rem; }
+li::marker { color: var(--marcador); }
+a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 3px; overflow-wrap: anywhere; }
+a:hover, a:focus-visible { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; border-radius: 2px; }
+b, strong { font-weight: 600; color: var(--texto); }
+sup { line-height: 0; }
+.lead { font-size: 1.15rem; }
+.muted, .meta { color: var(--texto-2); }
+.card, nav.toc, address { background: var(--cartao); border: 1px solid var(--borda); border-radius: 12px; padding: 1rem 1.25rem; margin: 0 0 1rem; font-style: normal; }
+.card > :last-child, nav.toc > :last-child, address > :last-child { margin-bottom: 0; }
+nav.toc { margin: 1.5rem 0; }
+nav.toc h2 { margin: 0 0 .5rem; padding: 0; border: 0; font-size: 1rem; }
+nav.toc ol { margin: 0; padding-left: 1.25rem; }
+nav.toc li { margin: 0 0 .25rem; }
+footer { margin-top: 2.5rem; padding-top: 1rem; padding-bottom: 2.5rem; border-top: 1px solid var(--borda); color: var(--texto-2); font-size: .95rem; }
+footer a { margin-right: 1rem; }
+.linguas b { margin-right: 1rem; }
+</style>
+</head>
+<body>
+<div class="marca"><a href="index.html"><svg class="icone" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><g id="fundo"><rect width="1024" height="1024" fill="#17694A"/></g> <g id="desenho" fill="#FFFFFF"> <path d="M282 485V443C282 354.8 360.2 317 438.4 317H585.6C663.8 317 742 354.8 742 443V485H661.44A150 150 0 0 0 362.56 485Z" fill="#FFFFFF"/> <path d="M282 511H362.56A150 150 0 0 0 661.44 511H742V673A34 34 0 0 1 708 707H316A34 34 0 0 1 282 673Z" fill="#FFFFFF"/> <path fill-rule="evenodd" d="M388 498a124 124 0 1 0 248 0a124 124 0 1 0 -248 0ZM489.1 500.01A37.2 37.2 0 1 1 534.9 500.01L554.2 569.9H469.8Z" fill="#E9B93E"/> </g></svg><span>Euro monetos: Album Tesoro</span></a></div>
+<header>
+<svg class="icone-grande" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><g id="fundo"><rect width="1024" height="1024" fill="#17694A"/></g> <g id="desenho" fill="#FFFFFF"> <path d="M282 485V443C282 354.8 360.2 317 438.4 317H585.6C663.8 317 742 354.8 742 443V485H661.44A150 150 0 0 0 362.56 485Z" fill="#FFFFFF"/> <path d="M282 511H362.56A150 150 0 0 0 661.44 511H742V673A34 34 0 0 1 708 707H316A34 34 0 0 1 282 673Z" fill="#FFFFFF"/> <path fill-rule="evenodd" d="M388 498a124 124 0 1 0 248 0a124 124 0 1 0 -248 0ZM489.1 500.01A37.2 37.2 0 1 1 534.9 500.01L554.2 569.9H469.8Z" fill="#E9B93E"/> </g></svg>
+<h1>Pagalba: „Euro monetos: Album Tesoro“</h1>
+<p class="lead">Proginių 2 € monetų ir apyvartinių monetų albumas: pažymėk, kurias monetas turi, kokių turi dublikatų ir kurių dar trūksta.</p>
+<p class="muted">„Euro monetos: Album Tesoro“ yra „iPhone“ ir „Android“ programėlė, kurią galima atsisiųsti iš „App Store“ ir „Google Play“ tose šalyse, kuriose parduotuvė ją siūlo. Telefone ji vadinasi „Album Tesoro“. Ją leidžia DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA.</p>
+</header>
+
+<main>
+<section aria-labelledby="ayuda">
+<h2 id="ayuda">Parašyk mums</h2>
+<div class="card">
+<p>Mūsų el. pašto adresas – <a href="mailto:suporte@dakasa.me?subject=Album%20Tesoro">suporte@dakasa.me</a>.</p>
+<p>Programėlėje paliesk <b>Nustatymai</b>, tada <b>Parašyti mums</b>. Atsivers tavo el. pašto programėlė su mūsų adresu ir programėlės versija.</p>
+</div>
+<p>Kad galėtume greičiau padėti, parašyk:</p>
+<ul>
+<li>ar naudoji „iPhone“, ar „Android“ telefoną;</li>
+<li>programėlės versiją – ji nurodyta <b>nustatymų</b> apačioje;</li>
+<li>ką darei ir kas nutiko;</li>
+<li>jei klausimas dėl pirkinio – užsakymo numerį iš „App Store“ arba „Google Play“ kvito.</li>
+</ul>
+<p>Trūksta kurios nors monetos arba radai klaidą? Parašyk mums šalį, metus ir ką pastebėjai. Taip pat gali paliesti <b>Pranešti apie klaidą</b> skiltyje <b>Nustatymai &gt; Apie katalogą</b>.</p>
+</section>
+
+<section aria-labelledby="restaurar">
+<h2 id="restaurar">Pirkinių atkūrimas</h2>
+<p>Programėlėje paskyrų nėra. „Album Tesoro Pro“ ir „Pašalinti reklamas“ priklauso tai „App Store“ arba „Google Play“ paskyrai, iš kurios pirkta. Jei iš naujo įdiegei programėlę arba pakeitei telefoną, prisijunk telefone prie tos pačios paskyros ir tada:</p>
+<ol>
+<li>Atverk programėlę ir paliesk <b>Nustatymai</b>.</li>
+<li>Paliesk <b>Atkurti pirkinius</b>.</li>
+</ol>
+<p>Mygtukas <b>Atkurti pirkinius</b> yra ir „Album Tesoro Pro“ ekrane. Iš vienos parduotuvės į kitą pirkiniai nepersikelia: to, ką nusipirkai „iPhone“ telefone, „Android“ telefone atkurti negalima, ir atvirkščiai.</p>
+<p>Jei programėlė rašo, kad pirkinių nėra, patikrink, ar telefonas prisijungęs prie interneto ir ar tai ta pati paskyra, iš kurios pirkai. Jei vis tiek nepavyksta, parašyk mums ir nurodyk užsakymo numerį iš kvito.</p>
+</section>
+
+<section aria-labelledby="suscripcion">
+<h2 id="suscripcion">Kaip tvarkyti arba atšaukti „Album Tesoro Pro“</h2>
+<p>Mokestį už prenumeratą nuskaito ir ją tvarko „Apple“ arba „Google“. Savo prenumeratą gali pakeisti ar atšaukti kada tik nori.</p>
+
+<h3>Programėlėje</h3>
+<p>Jei prenumerata aktyvi, paliesk <b>Nustatymai</b>, tada <b>Tvarkyti prenumeratą</b>. Atsivers tavo „App Store“ arba „Google Play“ prenumeratos.</p>
+
+<h3>„iPhone“ telefone</h3>
+<ol>
+<li>Atverk „iPhone“ nustatymus (<b>Settings</b>) ir paliesk savo vardą.</li>
+<li>Paliesk <b>Subscriptions</b> (prenumeratos).</li>
+<li>Paliesk „Album Tesoro Pro“, tada <b>Cancel Subscription</b> (atšaukti prenumeratą).</li>
+</ol>
+<p>Taip pat gali iškart atverti <a href="https://apps.apple.com/account/subscriptions">savo „App Store“ prenumeratas</a>.</p>
+
+<h3>„Android“ telefone</h3>
+<ol>
+<li>Atverk <b>„Google Play“ parduotuvę</b>.</li>
+<li>Paliesk savo profilio piktogramą, <b>Mokėjimai ir prenumeratos</b>, tada <b>Prenumeratos</b>.</li>
+<li>Pasirink „Album Tesoro Pro“ ir paliesk <b>Atšaukti prenumeratą</b>.</li>
+</ol>
+<p>Taip pat gali iškart atverti <a href="https://play.google.com/store/account/subscriptions">savo „Google Play“ prenumeratas</a>.</p>
+
+<h3>Verta žinoti</h3>
+<ul>
+<li>Kad mokestis už kitą laikotarpį nebūtų nuskaitytas, prenumeratą atšauk nepasibaigus dabartiniam: „App Store“ parduotuvėje – likus bent 24 valandoms, „Google Play“ – bet kada iki atnaujinimo. Tas pats galioja ir nemokamam metinio plano bandymui.</li>
+<li>Ištrynus programėlę prenumerata neatšaukiama.</li>
+<li>Atšaukus prenumeratą, Pro veikia iki apmokėto laikotarpio arba bandymo pabaigos.</li>
+<li>„Pašalinti reklamas“ yra vienkartinis mokėjimas, o ne prenumerata: atšaukti nieko nereikia.</li>
+<li>Mokėjimus, pinigų grąžinimą ir, kai tai numato įstatymai, teisę atsisakyti sutarties „Apple“ ir „Google“ tvarko pagal savo taisykles. Dėl „App Store“ pirkinių kreipkis adresu <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. Dėl „Google Play“ pirkinių žiūrėk <a href="https://support.google.com/googleplay/answer/2479637?hl=lt">pagalbos puslapį apie pinigų grąžinimą</a>. Plačiau apie tai rašoma <a href="terms-of-use.html#desistimiento">naudojimo sąlygose</a>.</li>
+</ul>
+</section>
+
+<section aria-labelledby="planes">
+<h2 id="planes">Kas nemokama ir ką prideda Pro</h2>
+<p>Nemokamai gauni visą katalogą, gali neribotai žymėti turimas monetas, dublikatus ir tas, kurių trūksta, matai, kiek jų surinkai pagal šalis ir metus, naudojiesi paieška ir pranešimais apie naujas monetas. Nemokamoje versijoje rodomos „Google AdMob“ reklamos.</p>
+<ul>
+<li><b>„Album Tesoro Pro“</b> yra mėnesinė arba metinė prenumerata. Ji prideda visą trūkstamų monetų sąrašą, dublikatus mainams, dalijimąsi sąrašais, kolekcijos eksportą ir skilties <b>Mano kolekcija</b> skaičius, taip pat pašalina reklamas. Pirmą kartą prenumeruojantiems metinis planas prasideda 7 nemokamomis dienomis, jei tai leidžia parduotuvė.</li>
+<li><b>Pašalinti reklamas</b> yra vienkartinis mokėjimas, kuris pašalina reklamas ir nieko daugiau.</li>
+</ul>
+<p>Kainą „App Store“ arba „Google Play“ parodo prieš tau patvirtinant pirkinį. Planus rasi skiltyje <b>Nustatymai</b>.</p>
+</section>
+
+<section aria-labelledby="preguntas">
+<h2 id="preguntas">Dažni klausimai</h2>
+<h3>Kaip pažymėti monetą?</h3>
+<p>Šalies lape paliesk monetos vietą. Jei nori apie ją paskaityti, paliesk pavadinimą. Jei suklydai, paliesk <b>Atšaukti</b>.</p>
+<h3>Kaip pridėti dublikatą?</h3>
+<p>Atverk monetą ir paliesk <b>+</b> arba šalies lape paliesk monetą ir palaikyk.</p>
+<h3>Kodėl nėra monetų nuotraukų?</h3>
+<p>Teisės į kiekvieną nacionalinę pusę priklauso ją leidžiančiai šaliai. Todėl piešiniai yra mūsų pačių ir rodo, kas matyti monetoje. Palietus <b>Oficiali nuotrauka</b> atsiveria Europos Centrinio Banko svetainė.</p>
+<h3>Kiek galėčiau gauti už savo monetą?</h3>
+<p>Programėlė nerodo kainų ir monetų nevertina. Joje nurodytas tiražas – tai vieši duomenys.</p>
+<h3>Kaip pakeisti reklamų pasirinkimus?</h3>
+<p>Europos ekonominėje erdvėje, Jungtinėje Karalystėje ir Šveicarijoje apie juos paklausia „Google“ pranešimas. Jei nori juos pakeisti, paliesk <b>Nustatymai</b> ir <b>Reklamų privatumas</b> – ši eilutė rodoma, jei tavo gyvenamojoje vietoje yra ką pasirinkti. „Android“ telefone taip pat gali telefono nustatymuose ištrinti reklamavimo ID, kad ir kurioje šalyje būtum. „iPhone“ telefone reklamos niekada nebūna suasmenintos. Išsamiai tai paaiškinta <a href="privacy-policy.html#opciones">privatumo politikoje</a>.</p>
+</section>
+
+<section aria-labelledby="fuentes">
+<h2 id="fuentes">Iš kur duomenys</h2>
+<p>Katalogas sudarytas pagal pranešimus <a href="https://eur-lex.europa.eu/oj/direct-access.html?locale=lt">Europos Sąjungos oficialiajame leidinyje</a> ir pagal <a href="https://www.ecb.europa.eu/euro/coins/comm/html/index.lt.html">Europos Centrinio Banko</a> bei <a href="https://economy-finance.ec.europa.eu/euro/euro-coins-and-notes/euro-coins/national-sides-euro-coins_en">Europos Komisijos</a> svetaines. Naujausių monetų duomenys gaunami iš jas leidžiančios šalies. Trumpi pavadinimai, aprašymai ir piešiniai yra mūsų pačių.</p>
+<p><b>„Euro monetos: Album Tesoro“ yra nepriklausoma, neoficiali programėlė. Ji nepriklauso nei Europos Centriniam Bankui, nei Europos Komisijai, nei jokiai vyriausybei, ir nė viena iš šių institucijų jos nepatvirtino.</b></p>
+</section>
+
+<section aria-labelledby="datos">
+<h2 id="datos">Tavo duomenys</h2>
+<ul>
+<li>Tavo kolekcija ir nustatymai saugomi tik tavo telefone ir jo atsarginėje kopijoje. Mes jų nematome ir negalime atkurti.</li>
+<li>Albumas veikia ir be interneto. Internetas programėlei reikalingas reklamoms, pirkiniams patikrinti ir nuorodoms atverti.</li>
+<li><a href="privacy-policy.html">Privatumo politikoje</a> paaiškinta, ką gauna „Google“ ir „RevenueCat“ ir kaip pasinaudoti savo teisėmis.</li>
+</ul>
+</section>
+
+<section aria-labelledby="editor">
+<h2 id="editor">Leidėjas</h2>
+<address>
+<b>DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</b><br>
+Estr. João Ducim 12, Jardim Jamaica<br>
+Santo André – SP, 09185-000<br>
+Brazilija<br>
+El. paštas: <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a>
+</address>
+</section>
+</main>
+
+<footer>
+<nav class="linguas" aria-label="Kalba">
+<p><a href="../index.html" lang="en" hreflang="en">English</a>
+<a href="../da/index.html" lang="da" hreflang="da">Dansk</a>
+<a href="../de/index.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../et/index.html" lang="et" hreflang="et">Eesti</a>
+<a href="../es/index.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/index.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hr/index.html" lang="hr" hreflang="hr">Hrvatski</a>
+<a href="../it/index.html" lang="it" hreflang="it">Italiano</a>
+<a href="../lv/index.html" lang="lv" hreflang="lv">Latviešu</a>
+<b lang="lt">Lietuvių</b>
+<a href="../nl/index.html" lang="nl" hreflang="nl">Nederlands</a>
+<a href="../nb/index.html" lang="nb" hreflang="nb">Norsk</a>
+<a href="../pt/index.html" lang="pt" hreflang="pt">Português</a>
+<a href="../sk/index.html" lang="sk" hreflang="sk">Slovenčina</a>
+<a href="../sl/index.html" lang="sl" hreflang="sl">Slovenščina</a>
+<a href="../fi/index.html" lang="fi" hreflang="fi">Suomi</a>
+<a href="../sv/index.html" lang="sv" hreflang="sv">Svenska</a>
+<a href="../el/index.html" lang="el" hreflang="el">Ελληνικά</a>
+<a href="../bg/index.html" lang="bg" hreflang="bg">Български</a>
+<a href="../ja/index.html" lang="ja" hreflang="ja">日本語</a></p>
+</nav>
+<p><a href="index.html">Pagalba</a> <a href="privacy-policy.html">Privatumo politika</a> <a href="terms-of-use.html">Naudojimo sąlygos</a> <a href="https://dakasa-app-store.github.io/">Leidėjo svetainė</a></p>
+<p>© 2026 DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</p>
+</footer>
+</body>
+</html>

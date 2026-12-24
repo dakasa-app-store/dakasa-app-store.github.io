@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Lietotnes Eiro monētas: Album Tesoro privātuma politika iOS un Android ierīcēm. Izdevējs: DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA.">
+<title>Privātuma politika – Eiro monētas: Album Tesoro</title>
+<meta name="theme-color" content="#F1F6F3">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDI0IDEwMjQiPjxnIGlkPSJmdW5kbyI+PHJlY3Qgd2lkdGg9IjEwMjQiIGhlaWdodD0iMTAyNCIgcng9IjIyMCIgZmlsbD0iIzE3Njk0QSIvPjwvZz4gPGcgaWQ9ImRlc2VuaG8iIGZpbGw9IiNGRkZGRkYiPiA8cGF0aCBkPSJNMjgyIDQ4NVY0NDNDMjgyIDM1NC44IDM2MC4yIDMxNyA0MzguNCAzMTdINTg1LjZDNjYzLjggMzE3IDc0MiAzNTQuOCA3NDIgNDQzVjQ4NUg2NjEuNDRBMTUwIDE1MCAwIDAgMCAzNjIuNTYgNDg1WiIgZmlsbD0iI0ZGRkZGRiIvPiA8cGF0aCBkPSJNMjgyIDUxMUgzNjIuNTZBMTUwIDE1MCAwIDAgMCA2NjEuNDQgNTExSDc0MlY2NzNBMzQgMzQgMCAwIDEgNzA4IDcwN0gzMTZBMzQgMzQgMCAwIDEgMjgyIDY3M1oiIGZpbGw9IiNGRkZGRkYiLz4gPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMzg4IDQ5OGExMjQgMTI0IDAgMSAwIDI0OCAwYTEyNCAxMjQgMCAxIDAgLTI0OCAwWk00ODkuMSA1MDAuMDFBMzcuMiAzNy4yIDAgMSAxIDUzNC45IDUwMC4wMUw1NTQuMiA1NjkuOUg0NjkuOFoiIGZpbGw9IiNFOUI5M0UiLz4gPC9nPjwvc3ZnPg==">
+<style>
+/* Monedas Euro: Álbum Tesoro: colores del diseño (docs/design, prancheta Sistema): papel, tinta y el verde de la hoja para los enlaces.
+   Contraste sobre --fundo: texto 14,8:1; texto-2 7,4:1; link 6,1:1; marcador 3,7:1. */
+:root {
+  color-scheme: light;
+  --fundo: #F1F6F3;
+  --fundo-marca: #FFFFFF;
+  --cartao: #FFFFFF;
+  --borda: #D7E2DC;
+  --texto: #12241C;
+  --texto-2: #40544A;
+  --link: #17694A;
+  --marcador: #6F8379;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; background: var(--fundo); color: var(--texto); font: 1.0625rem/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; overflow-wrap: break-word; }
+.marca { border-bottom: 1px solid var(--borda); background: var(--fundo-marca); }
+.marca a { display: flex; align-items: center; gap: .75rem; max-width: 44rem; margin: 0 auto; padding: .875rem 1.25rem; color: var(--texto); text-decoration: none; font-weight: 600; letter-spacing: .01em; }
+.marca a:hover span, .marca a:focus-visible span { text-decoration: underline; text-underline-offset: 3px; }
+.icone { display: block; flex: none; width: 40px; height: 40px; border-radius: 9px; box-shadow: 0 0 0 1px var(--borda); }
+.icone-grande { display: block; width: 88px; height: 88px; border-radius: 20px; box-shadow: 0 0 0 1px var(--borda); margin: 2rem 0 0; }
+header, main, footer { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
+main header { padding: 0; }
+h1 { font-size: 1.875rem; line-height: 1.2; margin: 1.75rem 0 .75rem; letter-spacing: -.01em; }
+h2 { font-size: 1.3rem; line-height: 1.3; margin: 2.5rem 0 .75rem; padding-top: 1.25rem; border-top: 1px solid var(--borda); }
+h3 { font-size: 1.05rem; line-height: 1.4; margin: 1.5rem 0 .4rem; }
+p, ul, ol { margin: 0 0 1rem; }
+ul, ol { padding-left: 1.4rem; }
+li { margin: 0 0 .5rem; }
+li::marker { color: var(--marcador); }
+a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 3px; overflow-wrap: anywhere; }
+a:hover, a:focus-visible { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; border-radius: 2px; }
+b, strong { font-weight: 600; color: var(--texto); }
+sup { line-height: 0; }
+.lead { font-size: 1.15rem; }
+.muted, .meta { color: var(--texto-2); }
+.card, nav.toc, address { background: var(--cartao); border: 1px solid var(--borda); border-radius: 12px; padding: 1rem 1.25rem; margin: 0 0 1rem; font-style: normal; }
+.card > :last-child, nav.toc > :last-child, address > :last-child { margin-bottom: 0; }
+nav.toc { margin: 1.5rem 0; }
+nav.toc h2 { margin: 0 0 .5rem; padding: 0; border: 0; font-size: 1rem; }
+nav.toc ol { margin: 0; padding-left: 1.25rem; }
+nav.toc li { margin: 0 0 .25rem; }
+footer { margin-top: 2.5rem; padding-top: 1rem; padding-bottom: 2.5rem; border-top: 1px solid var(--borda); color: var(--texto-2); font-size: .95rem; }
+footer a { margin-right: 1rem; }
+.linguas b { margin-right: 1rem; }
+</style>
+</head>
+<body>
+<div class="marca"><a href="index.html"><svg class="icone" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><g id="fundo"><rect width="1024" height="1024" fill="#17694A"/></g> <g id="desenho" fill="#FFFFFF"> <path d="M282 485V443C282 354.8 360.2 317 438.4 317H585.6C663.8 317 742 354.8 742 443V485H661.44A150 150 0 0 0 362.56 485Z" fill="#FFFFFF"/> <path d="M282 511H362.56A150 150 0 0 0 661.44 511H742V673A34 34 0 0 1 708 707H316A34 34 0 0 1 282 673Z" fill="#FFFFFF"/> <path fill-rule="evenodd" d="M388 498a124 124 0 1 0 248 0a124 124 0 1 0 -248 0ZM489.1 500.01A37.2 37.2 0 1 1 534.9 500.01L554.2 569.9H469.8Z" fill="#E9B93E"/> </g></svg><span>Eiro monētas: Album Tesoro</span></a></div>
+<main>
+<header>
+<h1>Lietotnes Eiro monētas: Album Tesoro privātuma politika</h1>
+<p class="meta"><strong>Spēkā no:</strong> 2026. gada 24. decembra</p>
+</header>
+
+<p>Šī politika skaidro, kā ar informāciju rīkojas lietotne Eiro monētas: Album Tesoro iOS un Android ierīcēm („lietotne”), kuras nosaukums tālrunī ir Album Tesoro. To veikalos App Store un Google Play valstīs, kurās tā attiecīgajā veikalā ir pieejama, piedāvā DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA, Brazīlijas sabiedrība ar ierobežotu atbildību („mēs”).</p>
+
+<nav class="toc" aria-labelledby="toc">
+<h2 id="toc">Saturs</h2>
+<ol>
+<li><a href="#resumen">Kopsavilkums</a></li>
+<li><a href="#movil">Kas glabājas tavā tālrunī</a></li>
+<li><a href="#recogida">Ko mēs vācam</a></li>
+<li><a href="#admob">Google AdMob reklāmas</a></li>
+<li><a href="#compras">Pirkumi</a></li>
+<li><a href="#opciones">Piekrišana un reklāmu izvēles</a></li>
+<li><a href="#menores">Bērni</a></li>
+<li><a href="#conservacion">Glabāšana un dzēšana</a></li>
+<li><a href="#rgpd">Tavas tiesības un datu aizsardzība</a></li>
+<li><a href="#seguridad">Drošība</a></li>
+<li><a href="#cambios">Izmaiņas šajā politikā</a></li>
+<li><a href="#contacto">Saziņa</a></li>
+</ol>
+</nav>
+
+<section id="resumen">
+<h2>Kopsavilkums</h2>
+<ul>
+<li>Nav ne kontu, ne reģistrācijas. Mums nav lietotnes serveru, un tavu kolekciju mēs nekad nesaņemam.</li>
+<li>Monētas, ko atzīmē, un tavi iestatījumi glabājas tikai tavā tālrunī.</li>
+<li>Paziņojumus par jaunām monētām, ja tos ieslēdz, lietotne ieplāno pašā tālrunī. Nekādu paziņojumu identifikatoru mēs nesaņemam.</li>
+<li>Mēs neizmantojam savus analītikas vai avāriju ziņošanas rīkus.</li>
+<li>Bezmaksas versija rāda Google AdMob reklāmas. Lai tās rādītu un mērītu, Google vāc dažus datus par tavu tālruni un par to, kā lieto lietotni. Eiropas Ekonomikas zonā, Apvienotajā Karalistē un Šveicē Google ziņojums lūdz tavu atļauju personalizētām reklāmām un informācijas glabāšanai tavā tālrunī. iPhone tālrunī lietotne tevi neizseko tādā nozīmē, kādā šo vārdu lieto Apple. Ar Album Tesoro Pro vai „Noņemt reklāmas” lietotne reklāmas vairs nepieprasa.</li>
+<li>Pirkumi notiek caur Apple vai Google. Kad lietotne atveras, tā ar RevenueCat pārbauda, kas ir nopirkts, izmantojot nejaušu identifikatoru, kas nav saistīts ar tavu vārdu vai kontu.</li>
+<li>Tev ir tiesības, ko dod tavas dzīvesvietas likumi, piemēram, Eiropas Ekonomikas zonā – VDAR paredzētās, un tu vari sūdzēties iestādei, kas tur atbild par datu aizsardzību.</li>
+</ul>
+</section>
+
+<section id="movil">
+<h2>Kas glabājas tavā tālrunī</h2>
+<p>Vietā, ko sistēma atvēl katrai lietotnei, lietotne glabā:</p>
+<ul>
+<li><strong>Tavu kolekciju:</strong> kuras monētas ir atzīmētas un cik katras tev ir.</li>
+<li><strong>Tavus iestatījumus:</strong> valodu, tavu valsti, albuma skatu (pa valstīm vai pa gadiem) un, ja ieslēdz paziņojumus, valstis, par kurām tos saņemt. Pirmajā reizē lietotne piedāvā valodu un valsti pēc tālruņa valodas un reģiona; tavu atrašanās vietu tā neizmanto.</li>
+<li><strong>Cik bieži to lieto:</strong> cik reižu un cik dienās lietotne ir atvērta un vai Pro piedāvājums un lūgums atstāt atsauksmi jau ir parādīts, lai tos neatkārtotu.</li>
+<li><strong>Tavu pirkumu stāvokli:</strong> vai Pro vai „Noņemt reklāmas” ir aktīvs, lai lietotne darbotos arī bez interneta. RevenueCat SDK glabā arī tavu nejaušo identifikatoru un tavu pirkumu kopiju.</li>
+</ul>
+<p>Izņemot to, ko RevenueCat SDK nosūta uzņēmumam RevenueCat (skati „<a href="#compras">Pirkumi</a>”), šī informācija tavu tālruni neatstāj: mēs to nevaram ne redzēt, ne atgūt.</p>
+<p>Ja tālrunis veido lietotņu rezerves kopijas (ar iCloud vai tavu Google kontu), šī informācija var būt arī tajās. Tās pēc saviem noteikumiem pārvalda Apple vai Google.</p>
+<p><strong>Kopīgošana un eksportēšana.</strong> Saraksti un izklājlapas tiek veidoti tavā tālrunī un nonāk tikai pie lietotnes vai cilvēka, ko tu izvēlies.</p>
+<p><strong>Paziņojumi.</strong> Tie ir izslēgti, līdz tu tos ieslēdz. Tos rada pats tālrunis, ne vairāk kā vienu mēnesī, un tos var izslēgt lietotnē vai tālruņa iestatījumos.</p>
+<p id="correo"><strong>Ja raksti mums.</strong> Kad sūti mums e-pastu, mēs saņemam tavu adresi un to, ko mums raksti. Mēs to izmantojam tikai, lai tev atbildētu, un glabājam ne ilgāk kā 24 mēnešus.</p>
+</section>
+
+<section id="recogida">
+<h2>Ko mēs vācam</h2>
+<p>Mēs paši no lietotnes nesaņemam un neglabājam personas datus un datus par naudu nepārdodam. Lietotnē ir divi citu uzņēmumu pakalpojumi, kas vāc datus no tava tālruņa: Google AdMob un RevenueCat. Tā kā dati tiek vākti lietotnē, App Store un Google Play lapās tas norādīts kā lietotnes darbība. No AdMob mēs saņemam tikai apkopotus pārskatus, piemēram, skatīto reklāmu skaitu pa valstīm, un tie tevi neidentificē.</p>
+</section>
+
+<section id="admob">
+<h2>Google AdMob reklāmas</h2>
+<p>Lietotne izmanto Google Mobile Ads SDK (AdMob), lai rādītu reklāmas, un Google User Messaging Platform (UMP) SDK piekrišanas ziņojumam, kas atbilst IAB Europe TCF satvaram. Saskaņā ar Google publicēto informāciju, kad lietotne pieprasa vai rāda reklāmu, SDK vāc un nosūta Google:</p>
+<ul>
+<li><strong>tavu IP adresi,</strong> pēc kuras var aptuveni noteikt tavu atrašanās vietu;</li>
+<li><strong>tavu mijiedarbību ar lietotni,</strong> piemēram, palaišanu, pieskārienus un skatītās reklāmas;</li>
+<li><strong>diagnostikas datus,</strong> piemēram, par veiktspēju un avārijām;</li>
+<li><strong>ierīces identifikatorus.</strong> Android ierīcēs – reklamēšanas ID, lietotņu kopas ID un, ja attiecas, citus. iOS ierīcēs – identifikatorus, kas ierobežoti ar vienu lietotni vai vienu izdevēju; reklāmas identifikators (IDFA) tiek nosūtīts tikai tad, ja atļauj izsekošanu, un šī lietotne to nelūdz;</li>
+<li><strong>reklāmu datus,</strong> piemēram, jau redzētās reklāmas.</li>
+</ul>
+<p>Google tos izmanto, lai rādītu un mērītu reklāmas, sniegtu statistiku un novērstu krāpšanu. Android tālrunī atkarībā no tavas dzīvesvietas un izvēles reklāmas var būt personalizētas (balstītas uz tavām darbībām šajā un citās lietotnēs un vietnēs) vai nepersonalizētas (balstītas uz kontekstu, piemēram, šo lietotni un tavu aptuveno atrašanās vietu).</p>
+<p>iPhone tālrunī lietotne nelūdz atļauju tevi izsekot un pieprasa no Google tikai nepersonalizētas reklāmas. Google tās izvēlas pēc konteksta un var izmantot ierīces datus, lai ierobežotu, cik reižu redzi vienu un to pašu reklāmu, lai reklāmas saskaitītu un novērstu krāpšanu. Lai saskaitītu instalācijas, kuras radusi reklāma, Google var izmantot Apple SKAdNetwork, kas tevi neidentificē.</p>
+<p>Vairāk informācijas no Google:</p>
+<ul>
+<li>privātuma politika: <a href="https://policies.google.com/privacy?hl=lv">https://policies.google.com/privacy?hl=lv</a></li>
+<li>kā Google izmanto datus no lietotnēm, kas izmanto tā pakalpojumus: <a href="https://policies.google.com/technologies/partner-sites?hl=lv">https://policies.google.com/technologies/partner-sites?hl=lv</a></li>
+<li>SDK dati Android ierīcēs: <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">https://developers.google.com/admob/android/privacy/play-data-disclosure</a></li>
+<li>SDK dati iOS ierīcēs: <a href="https://developers.google.com/admob/ios/privacy/data-disclosure">https://developers.google.com/admob/ios/privacy/data-disclosure</a></li>
+</ul>
+<p>Google ir vienīgais reklāmu pakalpojums, kas iebūvēts lietotnē. Lai aizpildītu reklāmas vietu, tas var sadarboties ar citiem uzņēmumiem, un reklāma var tikt ielādēta no to serveriem. Vietās, kur tiek rādīts piekrišanas ziņojums, tajā ir to saraksts. Datu izmantošanu, ko veic Google, nosaka tā privātuma politika un līgumi ar izdevējiem, kas prasa vismaz tādu pašu aizsardzību kā šī politika.</p>
+</section>
+
+<section id="compras">
+<h2>Pirkumi</h2>
+<p>Album Tesoro Pro (mēneša vai gada abonements) un „Noņemt reklāmas” (vienreizējs maksājums) tiek pārdoti veikalos App Store un Google Play. Maksājumu apstrādā Apple vai Google; mēs nekad neredzam tavu karti, vārdu vai kontu.</p>
+<p>Lai aktivizētu nopirkto un atjaunotu to citā tālrunī, lietotne izmanto RevenueCat, Inc., kas rīkojas mūsu vārdā kā datu apstrādātājs. Kad atver lietotni, pērc vai atjauno pirkumus, tā SDK nosūta RevenueCat:</p>
+<ul>
+<li><strong>nejaušu identifikatoru,</strong> kas izveidots tavā tālrunī un nav saistīts ar tavu vārdu, e-pastu vai kontu;</li>
+<li><strong>iPhone tālrunī – izdevēja identifikatoru (IDFV),</strong> ko Apple ierīcē piešķir visām viena izdevēja lietotnēm. Tas nav reklāmas identifikators;</li>
+<li><strong>tavu pirkumu vēsturi:</strong> produktu, cenu un valūtu, darījuma identifikatoru un pirkuma, atjaunošanas, izmēģinājuma un atcelšanas datumus. Par izmaiņām to informē arī Apple un Google;</li>
+<li><strong>tehniskus datus,</strong> piemēram, lietotnes un sistēmas versiju, veikala valsti un tavu IP adresi, pēc kuras tas var noteikt tavu valsti.</li>
+</ul>
+<p>Šo informāciju mēs izmantojam tikai, lai dotu tev to, par ko samaksāts, to atjaunotu, atrisinātu jautājumus par maksājumiem un redzētu apkopotus pārdošanas pārskatus. RevenueCat to neizmanto, lai rādītu tev reklāmas, un mūsu līgums prasa informāciju aizsargāt vismaz tikpat labi, kā teikts šajā politikā. Tā privātuma politika: <a href="https://www.revenuecat.com/privacy/">https://www.revenuecat.com/privacy/</a></p>
+<p>Par plāniem, bezmaksas izmēģinājumu, atjaunošanu un atteikuma tiesībām lasi <a href="terms-of-use.html">lietošanas noteikumos</a>.</p>
+</section>
+
+<section id="opciones">
+<h2>Piekrišana un reklāmu izvēles</h2>
+<ul>
+<li><strong>Piekrišanas ziņojums.</strong> Latvijā, tāpat kā citur Eiropas Ekonomikas zonā, kā arī Apvienotajā Karalistē un Šveicē likums vai paša Google noteikumi prasa tavu piekrišanu personalizētām reklāmām un informācijas glabāšanai vai lasīšanai tavā tālrunī reklāmas nolūkā. Lietotne parāda Google ziņojumu pirms pirmās reklāmas un vēlreiz, kad atbilde ir jāatjauno. UMP SDK glabā tavu atbildi tālrunī.</li>
+<li><strong>Citas valstis.</strong> Tur lietotne šo ziņojumu parasti nerāda, un Android tālrunī reklāmas var būt personalizētas bez iepriekšēja jautājuma. To var ierobežot ar reklamēšanas ID un Google iestatījumiem, kas aprakstīti tālāk. ASV štatos, kuros ir patērētāju privātuma likums, Google piedāvātās izvēles par tavu datu pārdošanu vai kopīgošanu, ja tādas ir, atrodas sadaļā <strong>Iestatījumi &gt; Reklāmu privātums</strong>.</li>
+<li><strong>Atbildes maiņa vai atsaukšana.</strong> Pieskaries <strong>Iestatījumi &gt; Reklāmu privātums</strong>. Šī iespēja redzama, kamēr lietotne rāda reklāmas, ja tavā dzīvesvietā ir, ko izvēlēties. Piekrišanas atsaukšana neietekmē to, kas darīts pirms tam.</li>
+<li><strong>Izsekošana iPhone tālrunī.</strong> Lietotne nelūdz atļauju tevi izsekot, un ne lietotne, ne Google nepiekļūst IDFA.</li>
+<li><strong>Reklamēšanas ID Android tālrunī.</strong> To var atiestatīt vai izdzēst tālruņa iestatījumos, sadaļā Konfidencialitāte &gt; Reklāmas vai Google &gt; Reklāmas.</li>
+<li><strong>Google iestatījumi.</strong> Ja tev ir Google konts, personalizēšanu vari pārvaldīt vietnē <a href="https://myadcenter.google.com/">https://myadcenter.google.com/</a>.</li>
+</ul>
+<p>Ja personalizētām reklāmām nepiekrīti, reklāmas joprojām redzēsi, bet tās būs nepersonalizētas vai ierobežotas.</p>
+</section>
+
+<section id="menores">
+<h2>Bērni</h2>
+<p>Lietotne ir piemērota jebkuram vecumam un domāta galvenokārt monētu kolekcionāriem. Tā nav paredzēta bērniem, kas jaunāki par 13 gadiem, un mēs apzināti nevācam viņu personas datus.</p>
+<p>Latvijā bērns pats var piekrist savu datu apstrādei tiešsaistes pakalpojumā no 13 gadu vecuma; jaunākam bērnam vajadzīga vecāka vai likumiskā aizbildņa piekrišana (Fizisko personu datu apstrādes likuma 33. pants un VDAR 8. pants). Pārējās Eiropas Ekonomikas zonas valstīs šis vecums ir no 13 līdz 16 gadiem, Apvienotajā Karalistē – 13 gadi (UK GDPR 8. pants), bet citās valstīs to nosaka tavas dzīvesvietas likums. Ja tev ir mazāk gadu, nekā noteikts tavā dzīvesvietā, nepiekrīti Google ziņojumam bez vecākiem vai aizbildņa: noraidi to vai izlemiet kopā.</p>
+<p>Ja domā, ka bērns mums ir nosūtījis personas datus, piemēram, e-pastā, raksti uz <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a>, un mēs tos izdzēsīsim.</p>
+</section>
+
+<section id="conservacion">
+<h2 id="retention">Glabāšana un dzēšana</h2>
+<ul>
+<li><strong>Tas, kas ir tavā tālrunī,</strong> paliek tur, līdz tu to maini vai atinstalē lietotni. Atinstalējot lietotni, tiek izdzēsta tava kolekcija, iestatījumi un atbilde par reklāmām, ja vien tos nesaglabā tālruņa rezerves kopija. Ja atsakies no Pro, kolekcija paliek tavā tālrunī.</li>
+<li><strong>Mums nav tavas kolekcijas kopijas,</strong> tāpēc mēs to nevaram atgūt.</li>
+<li><strong>RevenueCat dati</strong> tiek glabāti tik ilgi, cik vajadzīgs, lai pārbaudītu, atjaunotu vai dokumentētu pirkumus, bet pirkumu apliecinājumi – tik ilgi, cik prasa nodokļu un grāmatvedības noteikumi. Lai lūgtu tos izdzēst, raksti mums un norādi pasūtījuma numuru no čeka; pēc dzēšanas pirkumu, iespējams, vairs nevarēs atjaunot. Ja tev nekad nav bijis pirkumu, mēs nevaram noteikt, kuri dati ir tavi; atinstalējot lietotni, identifikators no tālruņa tiek izdzēsts.</li>
+<li><strong>Uz datiem, ko Google vāc ar AdMob,</strong> attiecas Google noteikumi: <a href="https://policies.google.com/technologies/retention?hl=lv">https://policies.google.com/technologies/retention?hl=lv</a>.</li>
+<li><strong>E-pasti</strong> tiek glabāti ne ilgāk kā 24 mēnešus vai īsāku laiku, ja to lūdz.</li>
+</ul>
+</section>
+
+<section id="rgpd">
+<h2>Tavas tiesības un datu aizsardzība</h2>
+<p>Eiropas Ekonomikas zonā ir spēkā Regula (ES) 2016/679 (Vispārīgā datu aizsardzības regula, VDAR) un tavas valsts datu aizsardzības likums, Latvijā – Fizisko personu datu apstrādes likums. Citās valstīs ir spēkā tavas dzīvesvietas likums: skati „<a href="#paises">Ārpus Eiropas Ekonomikas zonas</a>”.</p>
+
+<h3 id="responsable">Datu pārzinis</h3>
+<p>DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA, Estr. João Ducim 12, Jardim Jamaica, Santo André – SP, 09185-000, Brazīlija, <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a>. RevenueCat apstrādā pirkumu datus mūsu vārdā. Google ir atsevišķs pārzinis datiem, ko vāc ar savu SDK; mēs atbildam par to, ka esam to iebūvējuši lietotnē, un par tavas piekrišanas lūgšanu tur, kur tā vajadzīga. Par maksājumiem pārziņi ir Apple un Google.</p>
+
+<h3 id="finalidades">Nolūki un juridiskais pamats</h3>
+<ul>
+<li><strong>Personalizētas reklāmas un informācijas glabāšana vai lasīšana tavā tālrunī reklāmas nolūkā:</strong> tava piekrišana Eiropas Ekonomikas zonā, Apvienotajā Karalistē un Šveicē (VDAR 6. panta 1. punkta a) apakšpunkts un valstu normas, ar kurām ievieš Direktīvas 2002/58/EK 5. panta 3. punktu, Latvijā – Informācijas sabiedrības pakalpojumu likuma 7.<sup>1</sup> pants). To vari atsaukt, kad vien vēlies.</li>
+<li><strong>Nepersonalizētas reklāmas, mērīšana un krāpšanas novēršana:</strong> mūsu leģitīmā interese uzturēt bezmaksas versiju un aizsargāt lietotni (VDAR 6. panta 1. punkta f) apakšpunkts).</li>
+<li><strong>Pirkumu pārbaude, aktivizēšana un atjaunošana:</strong> līguma izpilde (VDAR 6. panta 1. punkta b) apakšpunkts), bet pārbaudei, kad lietotne tiek atvērta, – mūsu leģitīmā interese zināt, vai ir, ko aktivizēt (VDAR 6. panta 1. punkta f) apakšpunkts).</li>
+<li><strong>Pirkumu apliecinājumu glabāšana:</strong> mūsu leģitīmā interese ievērot uz mums attiecināmos nodokļu un grāmatvedības noteikumus un aizstāvēt savas tiesības (VDAR 6. panta 1. punkta f) apakšpunkts).</li>
+<li><strong>Atbildes uz taviem e-pastiem:</strong> mūsu leģitīmā interese tev atbildēt (VDAR 6. panta 1. punkta f) apakšpunkts).</li>
+<li><strong>Dati, kas ir tikai tavā tālrunī:</strong> tie pie mums nenonāk, un to glabāšana ir vajadzīga pakalpojumam, ko tu lūdz.</li>
+</ul>
+<p>Apvienotajā Karalistē juridiskais pamats ir tas pats, tajos pašos UK GDPR pantos, un piekrišanu informācijas glabāšanai vai lasīšanai tavā tālrunī prasa akta Privacy and Electronic Communications (EC Directive) Regulations 2003 6. noteikums (regulation 6). Ārpus Eiropas Ekonomikas zonas un Apvienotās Karalistes mēs izmantojam datus šiem pašiem nolūkiem, ciktāl to atļauj tavas dzīvesvietas likums.</p>
+<p>Tev nav pienākuma sniegt mums personas datus: lietotne darbojas bez konta. Mēs nepieņemam automatizētus lēmumus, kas tevi būtiski ietekmētu.</p>
+
+<h3 id="destinatarios">Kas saņem datus</h3>
+<p>Google un reklāmas uzņēmumi, ar kuriem tas sadarbojas (vietās, kur tiek rādīts piekrišanas ziņojums, tajā ir to saraksts); RevenueCat, Inc. (Amerikas Savienotās Valstis); Apple un Google – saistībā ar maksājumiem; un mēs – saistībā ar e-pastiem, ko mums sūti. Tavus datus mēs par naudu nepārdodam un nevienam citam nedodam, ja vien to neprasa likums.</p>
+
+<h3 id="transferencias">Datu nosūtīšana uz citām valstīm</h3>
+<p>Google un RevenueCat var apstrādāt datus Amerikas Savienotajās Valstīs un citās valstīs, kur tiesas un iestādes, iespējams, var tiem piekļūt saskaņā ar saviem likumiem. Saskaņā ar to publicēto informāciju datus no Eiropas Ekonomikas zonas, Apvienotās Karalistes un Šveices tie apstrādā, pamatojoties uz Eiropas Komisijas līguma standartklauzulām, kas pielāgotas Apvienotajai Karalistei un Šveicei, uz ES un ASV datu privātuma regulējumu (EU-US Data Privacy Framework), tā paplašinājumu Apvienotajai Karalistei un Šveices un ASV regulējumu vai uz abām sistēmām. Ja raksti mums, tava vēstule nonāk Brazīlijā, kur mēs atrodamies.</p>
+
+<h3 id="derechos">Tavas tiesības</h3>
+<p>Eiropas Ekonomikas zonā un Apvienotajā Karalistē vari lūgt piekļuvi saviem datiem, to labošanu, dzēšanu, apstrādes ierobežošanu un pārnesamību, iebilst pret apstrādi, kas balstīta uz mūsu leģitīmo interesi, un jebkurā laikā atsaukt piekrišanu, neietekmējot to, kas darīts pirms tam.</p>
+<p>Raksti uz <a href="mailto:suporte@dakasa.me?subject=Datu%20aizsardz%C4%ABba">suporte@dakasa.me</a> ar tematu „Datu aizsardzība” un norādi, kuras tiesības vēlies izmantot. Parasti mums ir tikai tavi e-pasti un dati, ko mūsu vārdā glabā RevenueCat; lai tos atrastu, norādi pasūtījuma numuru no čeka. Palīdzēsim tev arī sazināties ar Google. Mēs atbildam mēneša laikā; ja pieprasījums ir sarežģīts, šo laiku var pagarināt vēl par diviem mēnešiem, un par to paziņosim pirmā mēneša laikā. Ja tavas dzīvesvietas likums nosaka īsākus termiņus, mēs tos ievērojam. Tas ir bez maksas. Ja mums ir pamatotas šaubas par tavu identitāti, varam lūgt papildu informāciju.</p>
+
+<h3 id="paises">Ārpus Eiropas Ekonomikas zonas</h3>
+<ul>
+<li><strong>Apvienotā Karaliste.</strong> Tev ir tikko minētās tiesības saskaņā ar UK GDPR un Data Protection Act 2018.</li>
+<li><strong>Šveice.</strong> Federālais datu aizsardzības likums (FADP) ļauj jautāt, vai mēs apstrādājam datus par tevi un kādus, lūgt tos labot vai dzēst, iebilst pret to apstrādi un likumā noteiktos gadījumos saņemt tos plaši izmantotā elektroniskā formātā.</li>
+<li><strong>Kanāda.</strong> Likums Personal Information Protection and Electronic Documents Act (PIPEDA) vai tavas provinces likums, piemēram, Kvebekas likums par personas informācijas aizsardzību privātajā sektorā, ļauj jautāt, kādu informāciju par tevi glabājam, kā to izmantojam un kam tā ir izpausta, lūgt to labot un atsaukt piekrišanu likumā noteiktajās robežās. Ar personu, kas uzņēmumā DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA atbild par personas informācijas aizsardzību, vari sazināties, rakstot uz <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a>.</li>
+<li><strong>Amerikas Savienotās Valstis.</strong> Ja tavā štatā ir patērētāju privātuma likums, kā Kalifornijā, tev var būt tiesības zināt, kāda personas informācija par tevi tiek vākta, un saņemt tās kopiju, to labot, to dzēst, atteikties no tās pārdošanas vai kopīgošanas un no mērķētas reklāmas, kā arī nesaņemt sliktāku attieksmi šo tiesību izmantošanas dēļ. Mēs nepārdodam personas informāciju par naudu, bet daži no šiem likumiem par „pārdošanu”, „kopīgošanu” vai „mērķētu reklāmu” var uzskatīt to, ka Google saņem tava tālruņa identifikatorus, IP adresi un darbības, lai rādītu un mērītu reklāmas. Sadaļā „<a href="#opciones">Piekrišana un reklāmu izvēles</a>” teikts, kā to ierobežot un kā no tā atteikties, ja Google šādu izvēli piedāvā. Mēs apzināti nepārdodam un nekopīgojam personas informāciju par cilvēkiem, kas jaunāki par 16 gadiem. Lietojot šo likumu terminus, vāktā informācija ir identifikatori, tīkla darbības, aptuvenā atrašanās vieta un, ja kaut ko pērc, komerciālā informācija: sadaļās „<a href="#admob">Google AdMob reklāmas</a>” un „<a href="#compras">Pirkumi</a>” teikts, kam tā vajadzīga un kas to saņem. Ja mēs pieprasījumu noraidām, atbildi uz mūsu vēstuli, un mēs to pārskatīsim.</li>
+<li><strong>Austrālija.</strong> Ja ir piemērojams Privacy Act 1988, vari lūgt piekļuvi personas informācijai, ko par tevi glabājam, un lūgt mūs to labot.</li>
+<li><strong>Japāna.</strong> Saskaņā ar Personas informācijas aizsardzības likumu (APPI) vari jautāt, kādam nolūkam mēs izmantojam personas datus, kas mums par tevi ir, lūgt tos izsniegt, arī ierakstus par to, kas nodots trešajām personām, un lūgt tos labot, papildināt vai dzēst, ja tie nav pareizi. Likumā noteiktajos gadījumos vari arī lūgt, lai mēs pārtrauktu tos izmantot, izdzēstu tos vai pārtrauktu tos nodot trešajām personām. Šie pieprasījumi ir bez maksas.</li>
+</ul>
+<p>Lai izmantotu šīs tiesības, raksti mums, kā paskaidrots sadaļā „<a href="#derechos">Tavas tiesības</a>”. Tavas dzīvesvietas likums var dot tev vēl citas tiesības, un šī politika tās neierobežo.</p>
+<h3 id="aepd">Sūdzības datu aizsardzības iestādei</h3>
+<p>Ja domā, ka ar taviem datiem nerīkojamies pareizi, vari iesniegt sūdzību Datu valsts inspekcijai (<a href="https://www.dvi.gov.lv/lv">www.dvi.gov.lv</a>) vai datu aizsardzības iestādei tajā Eiropas Ekonomikas zonas valstī, kurā dzīvo vai strādā. Eiropas Datu aizsardzības kolēģijas vietnē ir <a href="https://www.edpb.europa.eu/about-edpb/our-members_lv">visu valstu saraksts</a>.</p>
+<p>Ārpus Eiropas Ekonomikas zonas vari sūdzēties šādām iestādēm: Apvienotajā Karalistē – Information Commission (ICO, <a href="https://ico.org.uk/make-a-complaint/">ico.org.uk</a>), Šveicē – federālajam datu aizsardzības un informācijas pilnvarotajam (FDPIC, <a href="https://www.edoeb.admin.ch/en">www.edoeb.admin.ch</a>), Kanādā – Office of the Privacy Commissioner of Canada (<a href="https://www.priv.gc.ca/en/">www.priv.gc.ca</a>) vai Kvebekā – Commission d’accès à l’information (<a href="https://www.cai.gouv.qc.ca/">www.cai.gouv.qc.ca</a>), bet Austrālijā – Office of the Australian Information Commissioner (OAIC, <a href="https://www.oaic.gov.au/">www.oaic.gov.au</a>). Amerikas Savienotajās Valstīs vari vērsties pie sava štata ģenerālprokurora. Japānā vari vērsties Personas informācijas aizsardzības komisijā (PPC, <a href="https://www.ppc.go.jp/en/">www.ppc.go.jp</a>), bet citās valstīs – iestādē, kas tur atbild par datu aizsardzību, ja tāda ir.</p>
+<p>Ja vēlies, vispirms uzraksti mums, lai mēs varētu mēģināt to atrisināt. Austrālijas iestāde lūdz tā darīt.</p>
+</section>
+
+<section id="seguridad">
+<h2>Drošība</h2>
+<p>To, kas glabājas tavā tālrunī, sargā paša tālruņa aizsardzība. Saskaņā ar Google informāciju tā SDK dati pārsūtīšanas laikā ir šifrēti, un RevenueCat SDK izmanto šifrētus savienojumus (HTTPS). Neviena metode nav pilnīgi droša.</p>
+</section>
+
+<section id="cambios">
+<h2>Izmaiņas šajā politikā</h2>
+<p>Ja mēs to mainīsim, jauno versiju ar datumu publicēsim šeit. Ja izmaiņas būs svarīgas, minēsim tās arī lietotnes versijas piezīmēs un, ja to prasa likums, vēlreiz lūgsim tavu piekrišanu.</p>
+</section>
+
+<section id="contacto">
+<h2>Saziņa</h2>
+<address>
+<strong>DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</strong><br>
+Estr. João Ducim 12, Jardim Jamaica<br>
+Santo André – SP, 09185-000<br>
+Brazīlija<br>
+E-pasts: <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a>
+</address>
+</section>
+</main>
+
+<footer>
+<nav class="linguas" aria-label="Valoda">
+<p><a href="../privacy-policy.html" lang="en" hreflang="en">English</a>
+<a href="../da/privacy-policy.html" lang="da" hreflang="da">Dansk</a>
+<a href="../de/privacy-policy.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../et/privacy-policy.html" lang="et" hreflang="et">Eesti</a>
+<a href="../es/privacy-policy.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/privacy-policy.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hr/privacy-policy.html" lang="hr" hreflang="hr">Hrvatski</a>
+<a href="../it/privacy-policy.html" lang="it" hreflang="it">Italiano</a>
+<b lang="lv">Latviešu</b>
+<a href="../lt/privacy-policy.html" lang="lt" hreflang="lt">Lietuvių</a>
+<a href="../nl/privacy-policy.html" lang="nl" hreflang="nl">Nederlands</a>
+<a href="../nb/privacy-policy.html" lang="nb" hreflang="nb">Norsk</a>
+<a href="../pt/privacy-policy.html" lang="pt" hreflang="pt">Português</a>
+<a href="../sk/privacy-policy.html" lang="sk" hreflang="sk">Slovenčina</a>
+<a href="../sl/privacy-policy.html" lang="sl" hreflang="sl">Slovenščina</a>
+<a href="../fi/privacy-policy.html" lang="fi" hreflang="fi">Suomi</a>
+<a href="../sv/privacy-policy.html" lang="sv" hreflang="sv">Svenska</a>
+<a href="../el/privacy-policy.html" lang="el" hreflang="el">Ελληνικά</a>
+<a href="../bg/privacy-policy.html" lang="bg" hreflang="bg">Български</a>
+<a href="../ja/privacy-policy.html" lang="ja" hreflang="ja">日本語</a></p>
+</nav>
+<p><a href="index.html">Palīdzība</a> <a href="privacy-policy.html">Privātuma politika</a> <a href="terms-of-use.html">Lietošanas noteikumi</a> <a href="https://dakasa-app-store.github.io/">Izdevēja vietne</a></p>
+<p>© 2026 DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</p>
+</footer>
+</body>
+</html>

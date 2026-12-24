@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="iPhoneとAndroidのアプリ「ユーロ硬貨・コイン収集: Album Tesoro」のヘルプ。お問い合わせ、購入の復元、Album Tesoro Proの管理と解約、情報の出典について。">
+<title>ヘルプ – ユーロ硬貨・コイン収集: Album Tesoro</title>
+<meta name="theme-color" content="#F1F6F3">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDI0IDEwMjQiPjxnIGlkPSJmdW5kbyI+PHJlY3Qgd2lkdGg9IjEwMjQiIGhlaWdodD0iMTAyNCIgcng9IjIyMCIgZmlsbD0iIzE3Njk0QSIvPjwvZz4gPGcgaWQ9ImRlc2VuaG8iIGZpbGw9IiNGRkZGRkYiPiA8cGF0aCBkPSJNMjgyIDQ4NVY0NDNDMjgyIDM1NC44IDM2MC4yIDMxNyA0MzguNCAzMTdINTg1LjZDNjYzLjggMzE3IDc0MiAzNTQuOCA3NDIgNDQzVjQ4NUg2NjEuNDRBMTUwIDE1MCAwIDAgMCAzNjIuNTYgNDg1WiIgZmlsbD0iI0ZGRkZGRiIvPiA8cGF0aCBkPSJNMjgyIDUxMUgzNjIuNTZBMTUwIDE1MCAwIDAgMCA2NjEuNDQgNTExSDc0MlY2NzNBMzQgMzQgMCAwIDEgNzA4IDcwN0gzMTZBMzQgMzQgMCAwIDEgMjgyIDY3M1oiIGZpbGw9IiNGRkZGRkYiLz4gPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMzg4IDQ5OGExMjQgMTI0IDAgMSAwIDI0OCAwYTEyNCAxMjQgMCAxIDAgLTI0OCAwWk00ODkuMSA1MDAuMDFBMzcuMiAzNy4yIDAgMSAxIDUzNC45IDUwMC4wMUw1NTQuMiA1NjkuOUg0NjkuOFoiIGZpbGw9IiNFOUI5M0UiLz4gPC9nPjwvc3ZnPg==">
+<style>
+/* Monedas Euro: Álbum Tesoro: colores del diseño (docs/design, prancheta Sistema): papel, tinta y el verde de la hoja para los enlaces.
+   Contraste sobre --fundo: texto 14,8:1; texto-2 7,4:1; link 6,1:1; marcador 3,7:1. */
+:root {
+  color-scheme: light;
+  --fundo: #F1F6F3;
+  --fundo-marca: #FFFFFF;
+  --cartao: #FFFFFF;
+  --borda: #D7E2DC;
+  --texto: #12241C;
+  --texto-2: #40544A;
+  --link: #17694A;
+  --marcador: #6F8379;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; background: var(--fundo); color: var(--texto); font: 1.0625rem/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; overflow-wrap: break-word; }
+.marca { border-bottom: 1px solid var(--borda); background: var(--fundo-marca); }
+.marca a { display: flex; align-items: center; gap: .75rem; max-width: 44rem; margin: 0 auto; padding: .875rem 1.25rem; color: var(--texto); text-decoration: none; font-weight: 600; letter-spacing: .01em; }
+.marca a:hover span, .marca a:focus-visible span { text-decoration: underline; text-underline-offset: 3px; }
+.icone { display: block; flex: none; width: 40px; height: 40px; border-radius: 9px; box-shadow: 0 0 0 1px var(--borda); }
+.icone-grande { display: block; width: 88px; height: 88px; border-radius: 20px; box-shadow: 0 0 0 1px var(--borda); margin: 2rem 0 0; }
+header, main, footer { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
+main header { padding: 0; }
+h1 { font-size: 1.875rem; line-height: 1.2; margin: 1.75rem 0 .75rem; letter-spacing: -.01em; }
+h2 { font-size: 1.3rem; line-height: 1.3; margin: 2.5rem 0 .75rem; padding-top: 1.25rem; border-top: 1px solid var(--borda); }
+h3 { font-size: 1.05rem; line-height: 1.4; margin: 1.5rem 0 .4rem; }
+p, ul, ol { margin: 0 0 1rem; }
+ul, ol { padding-left: 1.4rem; }
+li { margin: 0 0 .5rem; }
+li::marker { color: var(--marcador); }
+a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 3px; overflow-wrap: anywhere; }
+a:hover, a:focus-visible { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; border-radius: 2px; }
+b, strong { font-weight: 600; color: var(--texto); }
+sup { line-height: 0; }
+.lead { font-size: 1.15rem; }
+.muted, .meta { color: var(--texto-2); }
+.card, nav.toc, address { background: var(--cartao); border: 1px solid var(--borda); border-radius: 12px; padding: 1rem 1.25rem; margin: 0 0 1rem; font-style: normal; }
+.card > :last-child, nav.toc > :last-child, address > :last-child { margin-bottom: 0; }
+nav.toc { margin: 1.5rem 0; }
+nav.toc h2 { margin: 0 0 .5rem; padding: 0; border: 0; font-size: 1rem; }
+nav.toc ol { margin: 0; padding-left: 1.25rem; }
+nav.toc li { margin: 0 0 .25rem; }
+footer { margin-top: 2.5rem; padding-top: 1rem; padding-bottom: 2.5rem; border-top: 1px solid var(--borda); color: var(--texto-2); font-size: .95rem; }
+footer a { margin-right: 1rem; }
+.linguas b { margin-right: 1rem; }
+</style>
+</head>
+<body>
+<div class="marca"><a href="index.html"><svg class="icone" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><g id="fundo"><rect width="1024" height="1024" fill="#17694A"/></g> <g id="desenho" fill="#FFFFFF"> <path d="M282 485V443C282 354.8 360.2 317 438.4 317H585.6C663.8 317 742 354.8 742 443V485H661.44A150 150 0 0 0 362.56 485Z" fill="#FFFFFF"/> <path d="M282 511H362.56A150 150 0 0 0 661.44 511H742V673A34 34 0 0 1 708 707H316A34 34 0 0 1 282 673Z" fill="#FFFFFF"/> <path fill-rule="evenodd" d="M388 498a124 124 0 1 0 248 0a124 124 0 1 0 -248 0ZM489.1 500.01A37.2 37.2 0 1 1 534.9 500.01L554.2 569.9H469.8Z" fill="#E9B93E"/> </g></svg><span>ユーロ硬貨・コイン収集: Album Tesoro</span></a></div>
+<header>
+<svg class="icone-grande" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><g id="fundo"><rect width="1024" height="1024" fill="#17694A"/></g> <g id="desenho" fill="#FFFFFF"> <path d="M282 485V443C282 354.8 360.2 317 438.4 317H585.6C663.8 317 742 354.8 742 443V485H661.44A150 150 0 0 0 362.56 485Z" fill="#FFFFFF"/> <path d="M282 511H362.56A150 150 0 0 0 661.44 511H742V673A34 34 0 0 1 708 707H316A34 34 0 0 1 282 673Z" fill="#FFFFFF"/> <path fill-rule="evenodd" d="M388 498a124 124 0 1 0 248 0a124 124 0 1 0 -248 0ZM489.1 500.01A37.2 37.2 0 1 1 534.9 500.01L554.2 569.9H469.8Z" fill="#E9B93E"/> </g></svg>
+<h1>「ユーロ硬貨・コイン収集: Album Tesoro」のヘルプ</h1>
+<p class="lead">2ユーロ記念硬貨と通常硬貨のアルバムです。持っているコイン、ダブり、まだ持っていないコインを記録できます。</p>
+<p class="muted">「ユーロ硬貨・コイン収集: Album Tesoro」はiPhoneとAndroidのアプリです。App StoreとGoogle Playで、各ストアが取り扱っている国と地域で提供しています。端末では「Album Tesoro」と表示されます。発行元はDAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDAです。</p>
+</header>
+
+<main>
+<section aria-labelledby="ayuda">
+<h2 id="ayuda">お問い合わせ</h2>
+<div class="card">
+<p>メールアドレスは<a href="mailto:suporte@dakasa.me?subject=Album%20Tesoro">suporte@dakasa.me</a>です。</p>
+<p>アプリでは、<b>設定</b>から<b>お問い合わせ</b>をタップしてください。宛先とアプリのバージョンが入力された状態で、メールアプリが開きます。</p>
+</div>
+<p>スムーズにご案内できるよう、次の内容をお知らせください。</p>
+<ul>
+<li>お使いの端末（iPhoneかAndroidか）</li>
+<li>アプリのバージョン（<b>設定</b>のいちばん下に表示されます）</li>
+<li>何をしているときに、何が起きたか</li>
+<li>購入についてのお問い合わせの場合は、App StoreまたはGoogle Playの領収書にある注文番号</li>
+</ul>
+<p>載っていないコインや間違いを見つけたときは、国、年、お気づきの内容をお知らせください。<b>設定 &gt; カタログについて</b>の<b>間違いを知らせる</b>からも送れます。</p>
+</section>
+
+<section aria-labelledby="restaurar">
+<h2 id="restaurar">購入の復元</h2>
+<p>本アプリにはアカウントがありません。Album Tesoro Proと「広告を削除」は、購入したApp StoreまたはGoogle Playのアカウントにひもづいています。アプリを入れ直したときや機種変更をしたときは、端末で同じアカウントにサインインしてから、次の手順で復元してください。</p>
+<ol>
+<li>アプリを開き、<b>設定</b>をタップします。</li>
+<li><b>購入を復元</b>をタップします。</li>
+</ol>
+<p><b>購入を復元</b>は、Album Tesoro Proの画面にもあります。購入した内容を別のストアに移すことはできません。iPhoneで購入したものをAndroidで復元することも、その逆もできません。</p>
+<p>購入が見つからないと表示されたときは、端末がインターネットにつながっているか、購入したときと同じアカウントかをご確認ください。それでも復元できない場合は、領収書の注文番号を添えてメールでご連絡ください。</p>
+</section>
+
+<section aria-labelledby="suscripcion">
+<h2 id="suscripcion">Album Tesoro Proの管理と解約</h2>
+<p>サブスクリプションの請求と管理は、AppleまたはGoogleが行います。変更や解約はいつでもできます。</p>
+
+<h3>アプリから</h3>
+<p>サブスクリプションが有効なときは、<b>設定</b>から<b>サブスクリプションの管理</b>をタップします。App StoreまたはGoogle Playのサブスクリプションの画面が開きます。</p>
+
+<h3>iPhoneの場合</h3>
+<ol>
+<li>iPhoneの<b>設定</b>を開き、自分の名前をタップします。</li>
+<li><b>サブスクリプション</b>をタップします。</li>
+<li>Album Tesoro Proをタップし、<b>サブスクリプションをキャンセル</b>をタップします。</li>
+</ol>
+<p><a href="https://apps.apple.com/account/subscriptions">App Storeのサブスクリプション</a>を直接開くこともできます。</p>
+
+<h3>Androidの場合</h3>
+<ol>
+<li><b>Google Playストア</b>を開きます。</li>
+<li>プロフィールアイコン、<b>お支払いと定期購入</b>、<b>定期購入</b>の順にタップします。</li>
+<li>Album Tesoro Proを選び、<b>定期購入を解約</b>をタップします。</li>
+</ol>
+<p><a href="https://play.google.com/store/account/subscriptions">Google Playの定期購入</a>を直接開くこともできます。</p>
+
+<h3>知っておきたいこと</h3>
+<ul>
+<li>次の期間の請求を避けるには、今の期間が終わる前に解約してください。App Storeでは終了の24時間前まで、Google Playでは更新の前ならいつでも解約できます。年間プランの無料トライアルも同じです。</li>
+<li>アプリを削除しても、サブスクリプションは解約されません。</li>
+<li>解約しても、支払い済みの期間またはトライアルが終わるまではProを使えます。</li>
+<li>「広告を削除」は1回だけのお支払いで、サブスクリプションではありません。解約の手続きは必要ありません。</li>
+<li>お支払い、返金、また法律に定めがある場合の撤回権（購入の取り消し）は、AppleとGoogleがそれぞれの規則に従って対応します。App Storeの場合は<a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>で申請してください。Google Playの場合は<a href="https://support.google.com/googleplay/answer/2479637?hl=ja">払い戻しについてのヘルプページ</a>をご覧ください。詳しくは<a href="terms-of-use.html#desistimiento">利用規約</a>で説明しています。</li>
+</ul>
+</section>
+
+<section aria-labelledby="planes">
+<h2 id="planes">無料でできることとProでできること</h2>
+<p>カタログ全体の閲覧、持っているコイン、ダブり、未収集のコインの記録（無制限）、国別・年別の集計、検索、新しいコインの通知は、無料で使えます。無料版にはGoogle AdMobの広告が表示されます。</p>
+<ul>
+<li><b>Album Tesoro Pro</b>は、月間または年間のサブスクリプションです。未収集のコインの全リスト、交換用のダブりのリスト、リストの共有、コレクションの書き出し、<b>マイコレクション</b>の集計が加わり、広告が表示されなくなります。年間プランには、初めて登録する方に限り、ストアが認める場合に7日間の無料トライアルが付きます。</li>
+<li><b>広告を削除</b>は、1回だけのお支払いで広告を消すものです。ほかの機能は加わりません。</li>
+</ul>
+<p>価格は、購入を確定する前にApp StoreまたはGoogle Playが表示します。プランは<b>設定</b>にあります。</p>
+</section>
+
+<section aria-labelledby="preguntas">
+<h2 id="preguntas">よくある質問</h2>
+<h3>コインを記録するには？</h3>
+<p>国のページで、そのコインの枠をタップします。説明を読むには、名前をタップします。間違えたときは、<b>元に戻す</b>をタップしてください。</p>
+<h3>ダブりを追加するには？</h3>
+<p>コインを開いて<b>+</b>をタップするか、ページ上のコインを長押しします。</p>
+<h3>コインの写真がないのはなぜですか？</h3>
+<p>各国の面の権利は、発行国にあります。そのため、図柄は当社が独自に描いたもので、コインに見えるものを表しています。<b>公式写真を見る</b>をタップすると、欧州中央銀行のサイトが開きます。</p>
+<h3>持っているコインはいくらになりますか？</h3>
+<p>本アプリは、価格の表示やコインの査定をしません。公開情報である発行枚数を表示します。</p>
+<h3>広告の選択を変えるには？</h3>
+<p>欧州経済領域、英国、スイスでは、Googleのメッセージで選択を確認します。変更するには、<b>設定</b>から<b>広告のプライバシー設定</b>をタップします。この項目は、お住まいの地域に選択肢がある場合に表示されます。Androidでは、どの国でも、端末の設定から広告IDを削除できます。iPhoneでは、広告がパーソナライズされることはありません。詳しくは<a href="privacy-policy.html#opciones">プライバシーポリシー</a>で説明しています。</p>
+</section>
+
+<section aria-labelledby="fuentes">
+<h2 id="fuentes">情報の出典</h2>
+<p>カタログは、<a href="https://eur-lex.europa.eu/oj/direct-access.html?locale=en">欧州連合官報</a>の告示と、<a href="https://www.ecb.europa.eu/euro/coins/comm/html/index.en.html">欧州中央銀行</a>および<a href="https://economy-finance.ec.europa.eu/euro/euro-coins-and-notes/euro-coins/national-sides-euro-coins_en">欧州委員会</a>のサイト（いずれも英語）をもとにしています。最新のコインの情報は、発行国の発表によるものです。短い名前、説明、図柄は当社が独自に作成したものです。</p>
+<p><b>「ユーロ硬貨・コイン収集: Album Tesoro」は、独立した非公式のアプリです。欧州中央銀行、欧州委員会、いずれの政府のものでもなく、その承認も受けていません。</b></p>
+</section>
+
+<section aria-labelledby="datos">
+<h2 id="datos">あなたのデータ</h2>
+<ul>
+<li>コレクションと設定は、お使いの端末とそのバックアップにだけ保存されます。当社が見ることも、復元することもできません。</li>
+<li>アルバムはオフラインで使えます。インターネットは、広告の表示、購入の確認、リンクを開くときに使います。</li>
+<li>GoogleとRevenueCatが受け取る情報と、権利の行使方法は、<a href="privacy-policy.html">プライバシーポリシー</a>で説明しています。</li>
+</ul>
+</section>
+
+<section aria-labelledby="editor">
+<h2 id="editor">発行元</h2>
+<address>
+<b>DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</b><br>
+Estr. João Ducim 12, Jardim Jamaica<br>
+Santo André – SP, 09185-000<br>
+ブラジル<br>
+メール: <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a>
+</address>
+</section>
+</main>
+
+<footer>
+<nav class="linguas" aria-label="言語">
+<p><a href="../index.html" lang="en" hreflang="en">English</a>
+<a href="../da/index.html" lang="da" hreflang="da">Dansk</a>
+<a href="../de/index.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../et/index.html" lang="et" hreflang="et">Eesti</a>
+<a href="../es/index.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/index.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hr/index.html" lang="hr" hreflang="hr">Hrvatski</a>
+<a href="../it/index.html" lang="it" hreflang="it">Italiano</a>
+<a href="../lv/index.html" lang="lv" hreflang="lv">Latviešu</a>
+<a href="../lt/index.html" lang="lt" hreflang="lt">Lietuvių</a>
+<a href="../nl/index.html" lang="nl" hreflang="nl">Nederlands</a>
+<a href="../nb/index.html" lang="nb" hreflang="nb">Norsk</a>
+<a href="../pt/index.html" lang="pt" hreflang="pt">Português</a>
+<a href="../sk/index.html" lang="sk" hreflang="sk">Slovenčina</a>
+<a href="../sl/index.html" lang="sl" hreflang="sl">Slovenščina</a>
+<a href="../fi/index.html" lang="fi" hreflang="fi">Suomi</a>
+<a href="../sv/index.html" lang="sv" hreflang="sv">Svenska</a>
+<a href="../el/index.html" lang="el" hreflang="el">Ελληνικά</a>
+<a href="../bg/index.html" lang="bg" hreflang="bg">Български</a>
+<b lang="ja">日本語</b></p>
+</nav>
+<p><a href="index.html">ヘルプ</a> <a href="privacy-policy.html">プライバシーポリシー</a> <a href="terms-of-use.html">利用規約</a> <a href="https://dakasa-app-store.github.io/">発行元のサイト</a></p>
+<p>© 2026 DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</p>
+</footer>
+</body>
+</html>

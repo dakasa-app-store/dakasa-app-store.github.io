@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Помощ за Евро монети: Album Tesoro за iPhone и Android. Пиши ни, възстанови покупките си, управлявай или прекрати Album Tesoro Pro и виж откъде са данните.">
+<title>Помощ – Евро монети: Album Tesoro</title>
+<meta name="theme-color" content="#F1F6F3">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDI0IDEwMjQiPjxnIGlkPSJmdW5kbyI+PHJlY3Qgd2lkdGg9IjEwMjQiIGhlaWdodD0iMTAyNCIgcng9IjIyMCIgZmlsbD0iIzE3Njk0QSIvPjwvZz4gPGcgaWQ9ImRlc2VuaG8iIGZpbGw9IiNGRkZGRkYiPiA8cGF0aCBkPSJNMjgyIDQ4NVY0NDNDMjgyIDM1NC44IDM2MC4yIDMxNyA0MzguNCAzMTdINTg1LjZDNjYzLjggMzE3IDc0MiAzNTQuOCA3NDIgNDQzVjQ4NUg2NjEuNDRBMTUwIDE1MCAwIDAgMCAzNjIuNTYgNDg1WiIgZmlsbD0iI0ZGRkZGRiIvPiA8cGF0aCBkPSJNMjgyIDUxMUgzNjIuNTZBMTUwIDE1MCAwIDAgMCA2NjEuNDQgNTExSDc0MlY2NzNBMzQgMzQgMCAwIDEgNzA4IDcwN0gzMTZBMzQgMzQgMCAwIDEgMjgyIDY3M1oiIGZpbGw9IiNGRkZGRkYiLz4gPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMzg4IDQ5OGExMjQgMTI0IDAgMSAwIDI0OCAwYTEyNCAxMjQgMCAxIDAgLTI0OCAwWk00ODkuMSA1MDAuMDFBMzcuMiAzNy4yIDAgMSAxIDUzNC45IDUwMC4wMUw1NTQuMiA1NjkuOUg0NjkuOFoiIGZpbGw9IiNFOUI5M0UiLz4gPC9nPjwvc3ZnPg==">
+<style>
+/* Monedas Euro: Álbum Tesoro: colores del diseño (docs/design, prancheta Sistema): papel, tinta y el verde de la hoja para los enlaces.
+   Contraste sobre --fundo: texto 14,8:1; texto-2 7,4:1; link 6,1:1; marcador 3,7:1. */
+:root {
+  color-scheme: light;
+  --fundo: #F1F6F3;
+  --fundo-marca: #FFFFFF;
+  --cartao: #FFFFFF;
+  --borda: #D7E2DC;
+  --texto: #12241C;
+  --texto-2: #40544A;
+  --link: #17694A;
+  --marcador: #6F8379;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; background: var(--fundo); color: var(--texto); font: 1.0625rem/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; overflow-wrap: break-word; }
+.marca { border-bottom: 1px solid var(--borda); background: var(--fundo-marca); }
+.marca a { display: flex; align-items: center; gap: .75rem; max-width: 44rem; margin: 0 auto; padding: .875rem 1.25rem; color: var(--texto); text-decoration: none; font-weight: 600; letter-spacing: .01em; }
+.marca a:hover span, .marca a:focus-visible span { text-decoration: underline; text-underline-offset: 3px; }
+.icone { display: block; flex: none; width: 40px; height: 40px; border-radius: 9px; box-shadow: 0 0 0 1px var(--borda); }
+.icone-grande { display: block; width: 88px; height: 88px; border-radius: 20px; box-shadow: 0 0 0 1px var(--borda); margin: 2rem 0 0; }
+header, main, footer { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
+main header { padding: 0; }
+h1 { font-size: 1.875rem; line-height: 1.2; margin: 1.75rem 0 .75rem; letter-spacing: -.01em; }
+h2 { font-size: 1.3rem; line-height: 1.3; margin: 2.5rem 0 .75rem; padding-top: 1.25rem; border-top: 1px solid var(--borda); }
+h3 { font-size: 1.05rem; line-height: 1.4; margin: 1.5rem 0 .4rem; }
+p, ul, ol { margin: 0 0 1rem; }
+ul, ol { padding-left: 1.4rem; }
+li { margin: 0 0 .5rem; }
+li::marker { color: var(--marcador); }
+a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 3px; overflow-wrap: anywhere; }
+a:hover, a:focus-visible { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; border-radius: 2px; }
+b, strong { font-weight: 600; color: var(--texto); }
+sup { line-height: 0; }
+.lead { font-size: 1.15rem; }
+.muted, .meta { color: var(--texto-2); }
+.card, nav.toc, address { background: var(--cartao); border: 1px solid var(--borda); border-radius: 12px; padding: 1rem 1.25rem; margin: 0 0 1rem; font-style: normal; }
+.card > :last-child, nav.toc > :last-child, address > :last-child { margin-bottom: 0; }
+nav.toc { margin: 1.5rem 0; }
+nav.toc h2 { margin: 0 0 .5rem; padding: 0; border: 0; font-size: 1rem; }
+nav.toc ol { margin: 0; padding-left: 1.25rem; }
+nav.toc li { margin: 0 0 .25rem; }
+footer { margin-top: 2.5rem; padding-top: 1rem; padding-bottom: 2.5rem; border-top: 1px solid var(--borda); color: var(--texto-2); font-size: .95rem; }
+footer a { margin-right: 1rem; }
+.linguas b { margin-right: 1rem; }
+</style>
+</head>
+<body>
+<div class="marca"><a href="index.html"><svg class="icone" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><g id="fundo"><rect width="1024" height="1024" fill="#17694A"/></g> <g id="desenho" fill="#FFFFFF"> <path d="M282 485V443C282 354.8 360.2 317 438.4 317H585.6C663.8 317 742 354.8 742 443V485H661.44A150 150 0 0 0 362.56 485Z" fill="#FFFFFF"/> <path d="M282 511H362.56A150 150 0 0 0 661.44 511H742V673A34 34 0 0 1 708 707H316A34 34 0 0 1 282 673Z" fill="#FFFFFF"/> <path fill-rule="evenodd" d="M388 498a124 124 0 1 0 248 0a124 124 0 1 0 -248 0ZM489.1 500.01A37.2 37.2 0 1 1 534.9 500.01L554.2 569.9H469.8Z" fill="#E9B93E"/> </g></svg><span>Евро монети: Album Tesoro</span></a></div>
+<header>
+<svg class="icone-grande" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><g id="fundo"><rect width="1024" height="1024" fill="#17694A"/></g> <g id="desenho" fill="#FFFFFF"> <path d="M282 485V443C282 354.8 360.2 317 438.4 317H585.6C663.8 317 742 354.8 742 443V485H661.44A150 150 0 0 0 362.56 485Z" fill="#FFFFFF"/> <path d="M282 511H362.56A150 150 0 0 0 661.44 511H742V673A34 34 0 0 1 708 707H316A34 34 0 0 1 282 673Z" fill="#FFFFFF"/> <path fill-rule="evenodd" d="M388 498a124 124 0 1 0 248 0a124 124 0 1 0 -248 0ZM489.1 500.01A37.2 37.2 0 1 1 534.9 500.01L554.2 569.9H469.8Z" fill="#E9B93E"/> </g></svg>
+<h1>Помощ за Евро монети: Album Tesoro</h1>
+<p class="lead">Албумът за възпоменателни монети от 2 € и разменни монети: отбележи тези, които имаш, дубликатите и тези, които ти липсват.</p>
+<p class="muted">Евро монети: Album Tesoro е приложение за iPhone и Android. Предлага се в App Store и Google Play в държавите, в които съответният магазин го предлага. На телефона се казва Album Tesoro. Издава го DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA.</p>
+</header>
+
+<main>
+<section aria-labelledby="ayuda">
+<h2 id="ayuda">Пиши ни</h2>
+<div class="card">
+<p>Имейлът ни е <a href="mailto:suporte@dakasa.me?subject=Album%20Tesoro">suporte@dakasa.me</a>.</p>
+<p>В приложението докосни <b>Настройки</b> и после <b>Пиши ни</b>. Приложението ти за имейл се отваря с нашия адрес и версията на приложението.</p>
+</div>
+<p>За да ти помогнем по-лесно, кажи ни:</p>
+<ul>
+<li>дали телефонът ти е iPhone, или е с Android;</li>
+<li>версията на приложението – тя е най-долу в <b>Настройки</b>;</li>
+<li>какво правеше и какво се случи;</li>
+<li>ако става дума за покупка – номера на поръчката от разписката на App Store или Google Play.</li>
+</ul>
+<p>Липсва монета или нещо не е вярно? Кажи ни държавата, годината и какво виждаш. Можеш и да докоснеш <b>Съобщи за грешка</b> в <b>Настройки &gt; За каталога</b>.</p>
+</section>
+
+<section aria-labelledby="restaurar">
+<h2 id="restaurar">Възстановяване на покупките</h2>
+<p>В приложението няма профили. Album Tesoro Pro и „Премахни рекламите“ принадлежат на профила в App Store или Google Play, с който са купени. Ако инсталираш приложението отново или смениш телефона, влез на телефона със същия профил и после:</p>
+<ol>
+<li>Отвори приложението и докосни <b>Настройки</b>.</li>
+<li>Докосни <b>Възстанови покупките</b>.</li>
+</ol>
+<p>Можеш да го направиш и от екрана на Album Tesoro Pro: там бутонът се казва <b>Възстановяване</b>. Покупките не минават от единия магазин в другия: купеното на iPhone не може да се възстанови на телефон с Android, нито обратното.</p>
+<p>Ако приложението казва, че няма покупки, провери дали телефонът има интернет и дали профилът е този, с който е направена покупката. Ако пак не стане, пиши ни и посочи номера на поръчката от разписката.</p>
+</section>
+
+<section aria-labelledby="suscripcion">
+<h2 id="suscripcion">Управление или прекратяване на Album Tesoro Pro</h2>
+<p>Apple или Google таксуват и управляват абонаментите. Можеш да промениш или да прекратиш своя, когато поискаш.</p>
+
+<h3>От приложението</h3>
+<p>С активен абонамент докосни <b>Настройки</b> и после <b>Управление на абонамента</b>. Отварят се абонаментите ти в App Store или Google Play.</p>
+
+<h3>На iPhone</h3>
+<ol>
+<li>Отвори <b>Settings (Настройки)</b> на iPhone и докосни името си.</li>
+<li>Докосни <b>Subscriptions (Абонаменти)</b>.</li>
+<li>Докосни Album Tesoro Pro и после <b>Cancel Subscription (Отмяна на абонамент)</b>.</li>
+</ol>
+<p>Можеш и да отвориш направо <a href="https://apps.apple.com/account/subscriptions">абонаментите си в App Store</a>.</p>
+
+<h3>На телефон с Android</h3>
+<ol>
+<li>Отвори <b>Google Play Магазин</b>.</li>
+<li>Докосни иконата на профила си, <b>Плащания и абонаменти</b> и <b>Абонаменти</b>.</li>
+<li>Избери Album Tesoro Pro и докосни <b>Анулиране на абонамента</b>.</li>
+</ol>
+<p>Можеш и да отвориш направо <a href="https://play.google.com/store/account/subscriptions">абонаментите си в Google Play</a>.</p>
+
+<h3>Добре е да знаеш</h3>
+<ul>
+<li>За да не платиш за следващия период, прекрати абонамента преди края на текущия: в App Store – поне 24 часа по-рано, в Google Play – по всяко време преди подновяването. Същото важи и за безплатния пробен период на годишния план.</li>
+<li>Изтриването на приложението не прекратява абонамента.</li>
+<li>След като прекратиш абонамента, Pro остава активен до края на платения или пробния период.</li>
+<li>„Премахни рекламите“ се плаща веднъж и не е абонамент: няма какво да прекратяваш.</li>
+<li>Apple и Google се занимават с плащанията, с връщането на пари и, където законът го предвижда, с правото на отказ според своите правила. За App Store подай заявка на <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. За Google Play виж <a href="https://support.google.com/googleplay/answer/2479637?hl=bg">помощната страница за възстановяване на суми</a>. В <a href="terms-of-use.html#desistimiento">условията за ползване</a> това е обяснено по-подробно.</li>
+</ul>
+</section>
+
+<section aria-labelledby="planes">
+<h2 id="planes">Какво е безплатно и какво добавя Pro</h2>
+<p>Безплатно получаваш целия каталог, отбелязване без ограничение на монетите, които имаш, на дубликатите и на тези, които ти липсват, броя по държави и по години, търсенето и известията за нови монети. Безплатната версия показва реклами от Google AdMob.</p>
+<ul>
+<li><b>Album Tesoro Pro</b> е месечен или годишен абонамент. Той добавя целия списък с липсващите монети, дубликатите за размяна, споделянето на списъците, експортирането на колекцията и данните в <b>Моята колекция</b> и премахва рекламите. Годишният план започва със 7 безплатни дни за хора, които се абонират за първи път, ако магазинът го позволява.</li>
+<li><b>Премахни рекламите</b> се плаща веднъж и премахва само рекламите.</li>
+</ul>
+<p>App Store или Google Play ти показва цената, преди да потвърдиш. Плановете са в <b>Настройки</b>.</p>
+</section>
+
+<section aria-labelledby="preguntas">
+<h2 id="preguntas">Често задавани въпроси</h2>
+<h3>Как се отбелязва монета?</h3>
+<p>На страницата на държавата докосни мястото на монетата. За да прочетеш повече за нея, докосни името ѝ. Ако сбъркаш, докосни <b>Отмяна</b>.</p>
+<h3>Как се добавя дубликат?</h3>
+<p>Отвори монетата и докосни <b>+</b> или задръж пръста си върху нея на страницата ѝ.</p>
+<h3>Защо няма снимки на монетите?</h3>
+<p>Правата върху всяка национална страна принадлежат на държавата, която я издава. Затова рисунките са наши и показват какво се вижда на монетата. <b>Виж официалната снимка</b> отваря сайта на Европейската централна банка.</p>
+<h3>Колко мога да взема за моята монета?</h3>
+<p>Приложението не дава цени и не оценява монети. То показва тиража, който е публична информация.</p>
+<h3>Как да променя избора си за рекламите?</h3>
+<p>В Европейското икономическо пространство, Обединеното кралство и Швейцария съобщение от Google те пита какво избираш. За да го промениш, докосни <b>Настройки</b> и <b>Поверителност на рекламите</b>. Опцията се появява, ако там, където живееш, има какво да избереш. На Android можеш и да изтриеш идентификатора за рекламиране от настройките на телефона, във всяка държава. На iPhone рекламите никога не са персонализирани. <a href="privacy-policy.html#opciones">Политиката за поверителност</a> обяснява това подробно.</p>
+</section>
+
+<section aria-labelledby="fuentes">
+<h2 id="fuentes">Откъде са данните</h2>
+<p>Каталогът е съставен от съобщенията в <a href="https://eur-lex.europa.eu/oj/direct-access.html?locale=bg">Официален вестник на Европейския съюз</a> и от сайтовете на <a href="https://www.ecb.europa.eu/euro/coins/comm/html/index.bg.html">Европейската централна банка</a> и <a href="https://economy-finance.ec.europa.eu/euro/euro-coins-and-notes/euro-coins/national-sides-euro-coins_en">Европейската комисия</a>. Данните за най-новите монети са от държавата, която ги издава. Кратките имена, описанията и рисунките са наши.</p>
+<p><b>Евро монети: Album Tesoro е независимо и неофициално приложение. То не е на Европейската централна банка, на Европейската комисия или на което и да е правителство и никое от тях не го е одобрило.</b></p>
+</section>
+
+<section aria-labelledby="datos">
+<h2 id="datos">Твоите данни</h2>
+<ul>
+<li>Колекцията и настройките ти се пазят само на телефона ти и в резервното му копие. Ние не можем нито да ги видим, нито да ги възстановим.</li>
+<li>Албумът работи без интернет. Приложението използва интернет за рекламите, за проверка на покупките и за отваряне на връзки.</li>
+<li><a href="privacy-policy.html">Политиката за поверителност</a> обяснява какво получават Google и RevenueCat и как да упражниш правата си.</li>
+</ul>
+</section>
+
+<section aria-labelledby="editor">
+<h2 id="editor">Издател</h2>
+<address>
+<b>DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</b><br>
+Estr. João Ducim 12, Jardim Jamaica<br>
+Santo André – SP, 09185-000<br>
+Бразилия<br>
+Имейл: <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a>
+</address>
+</section>
+</main>
+
+<footer>
+<nav class="linguas" aria-label="Език">
+<p><a href="../index.html" lang="en" hreflang="en">English</a>
+<a href="../da/index.html" lang="da" hreflang="da">Dansk</a>
+<a href="../de/index.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../et/index.html" lang="et" hreflang="et">Eesti</a>
+<a href="../es/index.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/index.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hr/index.html" lang="hr" hreflang="hr">Hrvatski</a>
+<a href="../it/index.html" lang="it" hreflang="it">Italiano</a>
+<a href="../lv/index.html" lang="lv" hreflang="lv">Latviešu</a>
+<a href="../lt/index.html" lang="lt" hreflang="lt">Lietuvių</a>
+<a href="../nl/index.html" lang="nl" hreflang="nl">Nederlands</a>
+<a href="../nb/index.html" lang="nb" hreflang="nb">Norsk</a>
+<a href="../pt/index.html" lang="pt" hreflang="pt">Português</a>
+<a href="../sk/index.html" lang="sk" hreflang="sk">Slovenčina</a>
+<a href="../sl/index.html" lang="sl" hreflang="sl">Slovenščina</a>
+<a href="../fi/index.html" lang="fi" hreflang="fi">Suomi</a>
+<a href="../sv/index.html" lang="sv" hreflang="sv">Svenska</a>
+<a href="../el/index.html" lang="el" hreflang="el">Ελληνικά</a>
+<b lang="bg">Български</b>
+<a href="../ja/index.html" lang="ja" hreflang="ja">日本語</a></p>
+</nav>
+<p><a href="index.html">Помощ</a> <a href="privacy-policy.html">Политика за поверителност</a> <a href="terms-of-use.html">Условия за ползване</a> <a href="https://dakasa-app-store.github.io/">Сайт на издателя</a></p>
+<p>© 2026 DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</p>
+</footer>
+</body>
+</html>

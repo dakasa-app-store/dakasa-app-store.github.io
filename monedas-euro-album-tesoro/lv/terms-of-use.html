@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Lietotnes Eiro monētas: Album Tesoro lietošanas noteikumi iOS un Android ierīcēm. Izdevējs: DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA.">
+<title>Lietošanas noteikumi – Eiro monētas: Album Tesoro</title>
+<meta name="theme-color" content="#F1F6F3">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDI0IDEwMjQiPjxnIGlkPSJmdW5kbyI+PHJlY3Qgd2lkdGg9IjEwMjQiIGhlaWdodD0iMTAyNCIgcng9IjIyMCIgZmlsbD0iIzE3Njk0QSIvPjwvZz4gPGcgaWQ9ImRlc2VuaG8iIGZpbGw9IiNGRkZGRkYiPiA8cGF0aCBkPSJNMjgyIDQ4NVY0NDNDMjgyIDM1NC44IDM2MC4yIDMxNyA0MzguNCAzMTdINTg1LjZDNjYzLjggMzE3IDc0MiAzNTQuOCA3NDIgNDQzVjQ4NUg2NjEuNDRBMTUwIDE1MCAwIDAgMCAzNjIuNTYgNDg1WiIgZmlsbD0iI0ZGRkZGRiIvPiA8cGF0aCBkPSJNMjgyIDUxMUgzNjIuNTZBMTUwIDE1MCAwIDAgMCA2NjEuNDQgNTExSDc0MlY2NzNBMzQgMzQgMCAwIDEgNzA4IDcwN0gzMTZBMzQgMzQgMCAwIDEgMjgyIDY3M1oiIGZpbGw9IiNGRkZGRkYiLz4gPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMzg4IDQ5OGExMjQgMTI0IDAgMSAwIDI0OCAwYTEyNCAxMjQgMCAxIDAgLTI0OCAwWk00ODkuMSA1MDAuMDFBMzcuMiAzNy4yIDAgMSAxIDUzNC45IDUwMC4wMUw1NTQuMiA1NjkuOUg0NjkuOFoiIGZpbGw9IiNFOUI5M0UiLz4gPC9nPjwvc3ZnPg==">
+<style>
+/* Monedas Euro: Álbum Tesoro: colores del diseño (docs/design, prancheta Sistema): papel, tinta y el verde de la hoja para los enlaces.
+   Contraste sobre --fundo: texto 14,8:1; texto-2 7,4:1; link 6,1:1; marcador 3,7:1. */
+:root {
+  color-scheme: light;
+  --fundo: #F1F6F3;
+  --fundo-marca: #FFFFFF;
+  --cartao: #FFFFFF;
+  --borda: #D7E2DC;
+  --texto: #12241C;
+  --texto-2: #40544A;
+  --link: #17694A;
+  --marcador: #6F8379;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; background: var(--fundo); color: var(--texto); font: 1.0625rem/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; overflow-wrap: break-word; }
+.marca { border-bottom: 1px solid var(--borda); background: var(--fundo-marca); }
+.marca a { display: flex; align-items: center; gap: .75rem; max-width: 44rem; margin: 0 auto; padding: .875rem 1.25rem; color: var(--texto); text-decoration: none; font-weight: 600; letter-spacing: .01em; }
+.marca a:hover span, .marca a:focus-visible span { text-decoration: underline; text-underline-offset: 3px; }
+.icone { display: block; flex: none; width: 40px; height: 40px; border-radius: 9px; box-shadow: 0 0 0 1px var(--borda); }
+.icone-grande { display: block; width: 88px; height: 88px; border-radius: 20px; box-shadow: 0 0 0 1px var(--borda); margin: 2rem 0 0; }
+header, main, footer { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
+main header { padding: 0; }
+h1 { font-size: 1.875rem; line-height: 1.2; margin: 1.75rem 0 .75rem; letter-spacing: -.01em; }
+h2 { font-size: 1.3rem; line-height: 1.3; margin: 2.5rem 0 .75rem; padding-top: 1.25rem; border-top: 1px solid var(--borda); }
+h3 { font-size: 1.05rem; line-height: 1.4; margin: 1.5rem 0 .4rem; }
+p, ul, ol { margin: 0 0 1rem; }
+ul, ol { padding-left: 1.4rem; }
+li { margin: 0 0 .5rem; }
+li::marker { color: var(--marcador); }
+a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 3px; overflow-wrap: anywhere; }
+a:hover, a:focus-visible { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; border-radius: 2px; }
+b, strong { font-weight: 600; color: var(--texto); }
+sup { line-height: 0; }
+.lead { font-size: 1.15rem; }
+.muted, .meta { color: var(--texto-2); }
+.card, nav.toc, address { background: var(--cartao); border: 1px solid var(--borda); border-radius: 12px; padding: 1rem 1.25rem; margin: 0 0 1rem; font-style: normal; }
+.card > :last-child, nav.toc > :last-child, address > :last-child { margin-bottom: 0; }
+nav.toc { margin: 1.5rem 0; }
+nav.toc h2 { margin: 0 0 .5rem; padding: 0; border: 0; font-size: 1rem; }
+nav.toc ol { margin: 0; padding-left: 1.25rem; }
+nav.toc li { margin: 0 0 .25rem; }
+footer { margin-top: 2.5rem; padding-top: 1rem; padding-bottom: 2.5rem; border-top: 1px solid var(--borda); color: var(--texto-2); font-size: .95rem; }
+footer a { margin-right: 1rem; }
+.linguas b { margin-right: 1rem; }
+</style>
+</head>
+<body>
+<div class="marca"><a href="index.html"><svg class="icone" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><g id="fundo"><rect width="1024" height="1024" fill="#17694A"/></g> <g id="desenho" fill="#FFFFFF"> <path d="M282 485V443C282 354.8 360.2 317 438.4 317H585.6C663.8 317 742 354.8 742 443V485H661.44A150 150 0 0 0 362.56 485Z" fill="#FFFFFF"/> <path d="M282 511H362.56A150 150 0 0 0 661.44 511H742V673A34 34 0 0 1 708 707H316A34 34 0 0 1 282 673Z" fill="#FFFFFF"/> <path fill-rule="evenodd" d="M388 498a124 124 0 1 0 248 0a124 124 0 1 0 -248 0ZM489.1 500.01A37.2 37.2 0 1 1 534.9 500.01L554.2 569.9H469.8Z" fill="#E9B93E"/> </g></svg><span>Eiro monētas: Album Tesoro</span></a></div>
+<main>
+<h1>Lietotnes Eiro monētas: Album Tesoro lietošanas noteikumi</h1>
+<p class="meta"><strong>Spēkā no:</strong> 2026. gada 24. decembra</p>
+
+<p>Šie noteikumi attiecas uz lietotni Eiro monētas: Album Tesoro iOS un Android ierīcēm („lietotne”), kuras nosaukums tālrunī ir Album Tesoro, kā arī uz Album Tesoro Pro un „Noņemt reklāmas”. To izdod DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA, Brazīlijas sabiedrība ar ierobežotu atbildību („mēs”), un piedāvā veikalos App Store un Google Play valstīs, kurās tā attiecīgajā veikalā ir pieejama. Lietojot lietotni, tu piekrīti šiem noteikumiem.</p>
+<p>Ja lietotne lejupielādēta no App Store, ir spēkā arī Apple standarta licences līgums (Licensed Application End User License Agreement, <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">https://www.apple.com/legal/internet-services/itunes/dev/stdeula/</a>), un šie noteikumi to papildina. Ja tā lejupielādēta no Google Play, ir spēkā arī Google Play noteikumi (<a href="https://play.google.com/about/play-terms/">https://play.google.com/about/play-terms/</a>).</p>
+
+<h2 id="independiente">Neatkarīga lietotne</h2>
+<p><strong>Eiro monētas: Album Tesoro ir neoficiāla lietotne. Tā nepieder ne Eiropas Centrālajai bankai, ne Eiropas Komisijai, ne kādai valdībai, un neviena no tām to nav apstiprinājusi un neatbalsta.</strong></p>
+<p><strong>Avoti.</strong> Informācija par monētām ir no paziņojumiem Eiropas Savienības Oficiālajā Vēstnesī un no Eiropas Centrālās bankas un Eiropas Komisijas publiskajām vietnēm. Dati par jaunākajām monētām ir no valsts, kas tās izdod. Lietotnē norādīts, kad katalogs pēdējoreiz pārbaudīts.</p>
+<p><strong>Zīmējumi.</strong> Zīmējumi, īsie nosaukumi un apraksti ir mūsu pašu. Tie neatveido nacionālās puses, uz kurām tiesības pieder katrai izdevējvalstij.</p>
+<p><strong>Bez cenām un vērtējumiem.</strong> Lietotne nesaka, cik varētu dabūt par monētu, un neiesaka pirkt vai pārdot. „Nomināls” ir uz tevis atzīmētajām monētām rakstīto summu kopsumma. Tirāža ir publiski dati, un tā var mainīties.</p>
+<p><strong>Var būt kļūdas.</strong> Mēs cenšamies, lai katalogs būtu pilnīgs un atjaunināts, tomēr kādas emisijas var trūkt vai kāda detaļa var būt nepareiza. Ja to pamani, raksti mums.</p>
+
+<h2 id="gratis">Kas ir bez maksas, un reklāmas</h2>
+<p>Bez maksas tev ir viss katalogs, neierobežota atzīmēšana, skaits pa valstīm un gadiem, meklēšana un paziņojumi par jaunām monētām. Bezmaksas versija rāda Google AdMob reklāmas, kā paskaidrots <a href="privacy-policy.html">privātuma politikā</a>.</p>
+
+<h2 id="pro">Album Tesoro Pro abonementi</h2>
+<ul>
+<li><strong>Plāni.</strong> Album Tesoro Pro ir abonements, kas atjaunojas automātiski, ar mēneša un gada plānu. Tas pievieno pilnu trūkstošo monētu sarakstu, dublikātus, sarakstu kopīgošanu un eksportēšanu un <strong>Mana kolekcija</strong> skaitļus, kā arī noņem reklāmas. Cenu un periodu veikals parāda, pirms tu apstiprini pirkumu.</li>
+<li><strong>Maksājums.</strong> Apple vai Google iekasē maksu no tava konta, kad apstiprini pirkumu vai, ja sāc bezmaksas izmēģinājumu, kad tas beidzas.</li>
+<li><strong>Bezmaksas izmēģinājums.</strong> Gada plānam ir 7 bezmaksas dienas tiem, kas abonē pirmo reizi; par to, kam tās pienākas, lemj Apple vai Google. Mēneša plānam izmēģinājuma nav. Ja neatcel pirms izmēģinājuma beigām (App Store – vismaz 24 stundas iepriekš), sākas gada abonements un tiek iekasēta tā cena.</li>
+<li><strong>Atjaunošana.</strong> Abonements atjaunojas uz tādu pašu periodu, līdz to atcel: App Store – vismaz 24 stundas pirms perioda beigām, Google Play – jebkurā brīdī pirms atjaunošanas. Ja cena mainās, veikals par to paziņo un, ja vajadzīgs, lūdz tavu atļauju.</li>
+<li><strong>Atcelšana.</strong> Atcelt vari, kad vien vēlies, savā App Store vai Google Play kontā vai sadaļā <strong>Iestatījumi &gt; Pārvaldīt abonementu</strong>. Lietotnes izdzēšana abonementu neatceļ. Pro darbojas līdz apmaksātā perioda vai izmēģinājuma beigām.</li>
+</ul>
+
+<h2 id="anuncios">Noņemt reklāmas</h2>
+<p>Tas ir vienreizējs maksājums, nevis abonements. Tas noņem reklāmas lietotnē kontam, ar kuru tas nopirkts, un neietver pārējās Pro iespējas. Cenu veikals parāda, pirms tu apstiprini pirkumu.</p>
+
+<h2 id="restaurar">Atjaunot pirkumus</h2>
+<p>Lietotnē nav kontu. Lai atgūtu nopirkto citā tālrunī vai pēc atkārtotas instalēšanas, izmanto to pašu veikala kontu un pieskaries <strong>Atjaunot pirkumus</strong> sadaļā <strong>Iestatījumi</strong> vai Pro ekrānā. Pirkumi nepāriet no viena veikala uz otru.</p>
+
+<h2 id="desistimiento">Atteikuma tiesības</h2>
+<p>Pirkumus noformē un maksu iekasē App Store (Apple) vai Google Play (Google), kas Eiropas Ekonomikas zonā atteikuma tiesības piemēro saskaņā ar Eiropas noteikumiem un saviem nosacījumiem. Album Tesoro Pro un „Noņemt reklāmas” tiek aktivizēti uzreiz pēc pirkuma, jo tu to lūdz. Saskaņā ar Direktīvas 2011/83/ES par patērētāju tiesībām 16. panta m) punktu un to ieviešošajiem valstu tiesību aktiem, Latvijā – Ministru kabineta 2014. gada 20. maija noteikumu Nr. 255 „Noteikumi par distances līgumu” 22.13. apakšpunktu, 14 dienu termiņš neattiecas uz digitālo saturu, kas netiek piegādāts pastāvīgā datu nesējā, ja tā piegāde ir sākta ar tavu iepriekš skaidri paustu piekrišanu un apliecinājumu, ka tu zaudē šīs tiesības, un tev ir nosūtīts apstiprinājums par to. Kā šīs tiesības izmantot, teikts katra veikala noteikumos.</p>
+<p>Arī Apvienotajā Karalistē tev ir 14 dienas, lai atteiktos. Digitālajam saturam šīs tiesības līdzīgos apstākļos beidzas, kad sākas piegāde: to nosaka akta Consumer Contracts (Information, Cancellation and Additional Charges) Regulations 2013 37. noteikums (regulation 37), bet abonementiem, kas noslēgti 2027. gada 1. janvārī vai vēlāk, – akta Consumer Subscription Contracts (Cancellation and Information) Regulations 2026 7. noteikums (regulation 7). Šie abonementi dod arī vēl 14 dienas, lai atteiktos, kad beidzas bezmaksas izmēģinājums un katru reizi, kad atjaunojas gada plāns.</p>
+<p>Citās valstīs to, vai vari atteikties no pirkuma, nosaka tās valsts, štata vai provinces likums, kurā dzīvo. Šis likums dod tev tiesības, ko šie noteikumi neierobežo.</p>
+
+<h2 id="reembolsos">Naudas atmaksa</h2>
+<p>To pēc saviem noteikumiem kārto Apple un Google. App Store pirkumiem raksti vietnē <a href="https://reportaproblem.apple.com">https://reportaproblem.apple.com</a>. Google Play pirkumiem skaties <a href="https://support.google.com/googleplay/answer/2479637?hl=lv">https://support.google.com/googleplay/answer/2479637?hl=lv</a>. Ja vajadzīga palīdzība, raksti mums uz <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a>. Nekas no tā neierobežo atmaksu, kas tev pienākas pēc likuma.</p>
+
+<h2 id="coleccion">Tava kolekcija</h2>
+<p>Tā glabājas tikai tavā tālrunī un tā rezerves kopijā. Mēs to nevaram ne redzēt, ne atgūt. Izdzēšot lietotni, kolekcija tiek izdzēsta, ja vien tā nepaliek tālruņa rezerves kopijā. Ja atsakies no Pro, kolekcija paliek pilnīga un monētas vari atzīmēt arī turpmāk; pazūd tikai Pro saraksti un skaitļi.</p>
+
+<h2 id="uso">Lietotnes lietošana</h2>
+<p>Mēs dodam tev personisku, neekskluzīvu un citiem nenododamu licenci lietot lietotni savās ierīcēs, ievērojot veikala noteikumus. Lietotnes zīmējumus un tekstus aizsargā autortiesības. Lietotni un tās saturu nedrīkst kopēt, pārveidot, dekompilēt vai pārdot tālāk, izņemot gadījumus, kad to atļauj likums. Saraksti un izklājlapas, ko eksportē no savas kolekcijas, ir tavi, un tos vari izmantot un kopīgot, kā vēlies.</p>
+
+<h2 id="responsabilidad">Garantijas un atbildība</h2>
+<p>Mēs cenšamies, lai lietotne darbotos labi, bet nesolām, ka tajā nav kļūdu. Mēs neatbildam par monētu pirkšanu, pārdošanu vai maiņu ar citiem cilvēkiem. Mūsu atbildību nosaka likums. Nekas šajos noteikumos neizslēdz un neierobežo atbildību, ko nedrīkst ierobežot, vai tavas patērētāja tiesības saskaņā ar tavas dzīvesvietas likumu, tostarp Eiropas Savienībā – likumisko atbilstības garantiju digitālajam saturam un digitālajiem pakalpojumiem, bet Austrālijā – patērētāju garantijas.</p>
+
+<h2 id="cambios">Izmaiņas šajos noteikumos</h2>
+<p>Ja mēs tos mainīsim, jauno versiju ar datumu publicēsim šeit. Ja izmaiņas būtiski ietekmēs kaut ko, par ko tu maksā, minēsim tās arī lietotnes versijas piezīmēs, un abonementu varēsi atcelt savā veikala kontā.</p>
+
+<h2 id="ley">Piemērojamie likumi un sūdzības</h2>
+<p>Šiem noteikumiem piemēro Brazīlijas likumus. Tas neatņem aizsardzību, ko dod tavas dzīvesvietas valsts obligātās normas, piemēram, patērētāju aizsardzības likumi (Eiropas Savienībā – saskaņā ar Regulas (EK) Nr. 593/2008 („Roma I”) 6. pantu). Tavas dzīvesvietas valsts likums dod tev tiesības, ko šie noteikumi neierobežo.</p>
+<p>Ja rodas problēma, vispirms raksti mums uz <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a>, un mēs meklēsim risinājumu. Ja to neatradīsim, vari vērsties savas dzīvesvietas valsts tiesā: Eiropas Savienībā – saskaņā ar Regulas (ES) Nr. 1215/2012 18. pantu, bet citās valstīs – kā to paredz to likumi. Mēs atrodamies Brazīlijā. Pagaidām neesam pievienojušies nevienai ārpustiesas strīdu risināšanas iestādei. Tas neierobežo tavas tiesības likumā noteiktajā kārtībā vērsties Patērētāju strīdu risināšanas komisijā.</p>
+
+<h2 id="contacto">Saziņa</h2>
+<address>
+DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA<br>
+Estr. João Ducim 12, Jardim Jamaica<br>
+Santo André – SP, 09185-000<br>
+Brazīlija<br>
+E-pasts: <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a>
+</address>
+</main>
+
+<footer>
+<nav class="linguas" aria-label="Valoda">
+<p><a href="../terms-of-use.html" lang="en" hreflang="en">English</a>
+<a href="../da/terms-of-use.html" lang="da" hreflang="da">Dansk</a>
+<a href="../de/terms-of-use.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../et/terms-of-use.html" lang="et" hreflang="et">Eesti</a>
+<a href="../es/terms-of-use.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/terms-of-use.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hr/terms-of-use.html" lang="hr" hreflang="hr">Hrvatski</a>
+<a href="../it/terms-of-use.html" lang="it" hreflang="it">Italiano</a>
+<b lang="lv">Latviešu</b>
+<a href="../lt/terms-of-use.html" lang="lt" hreflang="lt">Lietuvių</a>
+<a href="../nl/terms-of-use.html" lang="nl" hreflang="nl">Nederlands</a>
+<a href="../nb/terms-of-use.html" lang="nb" hreflang="nb">Norsk</a>
+<a href="../pt/terms-of-use.html" lang="pt" hreflang="pt">Português</a>
+<a href="../sk/terms-of-use.html" lang="sk" hreflang="sk">Slovenčina</a>
+<a href="../sl/terms-of-use.html" lang="sl" hreflang="sl">Slovenščina</a>
+<a href="../fi/terms-of-use.html" lang="fi" hreflang="fi">Suomi</a>
+<a href="../sv/terms-of-use.html" lang="sv" hreflang="sv">Svenska</a>
+<a href="../el/terms-of-use.html" lang="el" hreflang="el">Ελληνικά</a>
+<a href="../bg/terms-of-use.html" lang="bg" hreflang="bg">Български</a>
+<a href="../ja/terms-of-use.html" lang="ja" hreflang="ja">日本語</a></p>
+</nav>
+<p><a href="index.html">Palīdzība</a> <a href="privacy-policy.html">Privātuma politika</a> <a href="terms-of-use.html">Lietošanas noteikumi</a> <a href="https://dakasa-app-store.github.io/">Izdevēja vietne</a></p>
+<p>© 2026 DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</p>
+</footer>
+</body>
+</html>

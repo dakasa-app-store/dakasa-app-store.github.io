@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="iOSおよびAndroid向けアプリ「ユーロ硬貨・コイン収集: Album Tesoro」のプライバシーポリシー。発行元はDAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA。">
+<title>プライバシーポリシー – ユーロ硬貨・コイン収集: Album Tesoro</title>
+<meta name="theme-color" content="#F1F6F3">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDI0IDEwMjQiPjxnIGlkPSJmdW5kbyI+PHJlY3Qgd2lkdGg9IjEwMjQiIGhlaWdodD0iMTAyNCIgcng9IjIyMCIgZmlsbD0iIzE3Njk0QSIvPjwvZz4gPGcgaWQ9ImRlc2VuaG8iIGZpbGw9IiNGRkZGRkYiPiA8cGF0aCBkPSJNMjgyIDQ4NVY0NDNDMjgyIDM1NC44IDM2MC4yIDMxNyA0MzguNCAzMTdINTg1LjZDNjYzLjggMzE3IDc0MiAzNTQuOCA3NDIgNDQzVjQ4NUg2NjEuNDRBMTUwIDE1MCAwIDAgMCAzNjIuNTYgNDg1WiIgZmlsbD0iI0ZGRkZGRiIvPiA8cGF0aCBkPSJNMjgyIDUxMUgzNjIuNTZBMTUwIDE1MCAwIDAgMCA2NjEuNDQgNTExSDc0MlY2NzNBMzQgMzQgMCAwIDEgNzA4IDcwN0gzMTZBMzQgMzQgMCAwIDEgMjgyIDY3M1oiIGZpbGw9IiNGRkZGRkYiLz4gPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMzg4IDQ5OGExMjQgMTI0IDAgMSAwIDI0OCAwYTEyNCAxMjQgMCAxIDAgLTI0OCAwWk00ODkuMSA1MDAuMDFBMzcuMiAzNy4yIDAgMSAxIDUzNC45IDUwMC4wMUw1NTQuMiA1NjkuOUg0NjkuOFoiIGZpbGw9IiNFOUI5M0UiLz4gPC9nPjwvc3ZnPg==">
+<style>
+/* Monedas Euro: Álbum Tesoro: colores del diseño (docs/design, prancheta Sistema): papel, tinta y el verde de la hoja para los enlaces.
+   Contraste sobre --fundo: texto 14,8:1; texto-2 7,4:1; link 6,1:1; marcador 3,7:1. */
+:root {
+  color-scheme: light;
+  --fundo: #F1F6F3;
+  --fundo-marca: #FFFFFF;
+  --cartao: #FFFFFF;
+  --borda: #D7E2DC;
+  --texto: #12241C;
+  --texto-2: #40544A;
+  --link: #17694A;
+  --marcador: #6F8379;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; background: var(--fundo); color: var(--texto); font: 1.0625rem/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; overflow-wrap: break-word; }
+.marca { border-bottom: 1px solid var(--borda); background: var(--fundo-marca); }
+.marca a { display: flex; align-items: center; gap: .75rem; max-width: 44rem; margin: 0 auto; padding: .875rem 1.25rem; color: var(--texto); text-decoration: none; font-weight: 600; letter-spacing: .01em; }
+.marca a:hover span, .marca a:focus-visible span { text-decoration: underline; text-underline-offset: 3px; }
+.icone { display: block; flex: none; width: 40px; height: 40px; border-radius: 9px; box-shadow: 0 0 0 1px var(--borda); }
+.icone-grande { display: block; width: 88px; height: 88px; border-radius: 20px; box-shadow: 0 0 0 1px var(--borda); margin: 2rem 0 0; }
+header, main, footer { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
+main header { padding: 0; }
+h1 { font-size: 1.875rem; line-height: 1.2; margin: 1.75rem 0 .75rem; letter-spacing: -.01em; }
+h2 { font-size: 1.3rem; line-height: 1.3; margin: 2.5rem 0 .75rem; padding-top: 1.25rem; border-top: 1px solid var(--borda); }
+h3 { font-size: 1.05rem; line-height: 1.4; margin: 1.5rem 0 .4rem; }
+p, ul, ol { margin: 0 0 1rem; }
+ul, ol { padding-left: 1.4rem; }
+li { margin: 0 0 .5rem; }
+li::marker { color: var(--marcador); }
+a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 3px; overflow-wrap: anywhere; }
+a:hover, a:focus-visible { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; border-radius: 2px; }
+b, strong { font-weight: 600; color: var(--texto); }
+sup { line-height: 0; }
+.lead { font-size: 1.15rem; }
+.muted, .meta { color: var(--texto-2); }
+.card, nav.toc, address { background: var(--cartao); border: 1px solid var(--borda); border-radius: 12px; padding: 1rem 1.25rem; margin: 0 0 1rem; font-style: normal; }
+.card > :last-child, nav.toc > :last-child, address > :last-child { margin-bottom: 0; }
+nav.toc { margin: 1.5rem 0; }
+nav.toc h2 { margin: 0 0 .5rem; padding: 0; border: 0; font-size: 1rem; }
+nav.toc ol { margin: 0; padding-left: 1.25rem; }
+nav.toc li { margin: 0 0 .25rem; }
+footer { margin-top: 2.5rem; padding-top: 1rem; padding-bottom: 2.5rem; border-top: 1px solid var(--borda); color: var(--texto-2); font-size: .95rem; }
+footer a { margin-right: 1rem; }
+.linguas b { margin-right: 1rem; }
+</style>
+</head>
+<body>
+<div class="marca"><a href="index.html"><svg class="icone" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><g id="fundo"><rect width="1024" height="1024" fill="#17694A"/></g> <g id="desenho" fill="#FFFFFF"> <path d="M282 485V443C282 354.8 360.2 317 438.4 317H585.6C663.8 317 742 354.8 742 443V485H661.44A150 150 0 0 0 362.56 485Z" fill="#FFFFFF"/> <path d="M282 511H362.56A150 150 0 0 0 661.44 511H742V673A34 34 0 0 1 708 707H316A34 34 0 0 1 282 673Z" fill="#FFFFFF"/> <path fill-rule="evenodd" d="M388 498a124 124 0 1 0 248 0a124 124 0 1 0 -248 0ZM489.1 500.01A37.2 37.2 0 1 1 534.9 500.01L554.2 569.9H469.8Z" fill="#E9B93E"/> </g></svg><span>ユーロ硬貨・コイン収集: Album Tesoro</span></a></div>
+<main>
+<header>
+<h1>「ユーロ硬貨・コイン収集: Album Tesoro」プライバシーポリシー</h1>
+<p class="meta"><strong>施行日:</strong> 2026年12月24日</p>
+</header>
+
+<p>本ポリシーは、iOSおよびAndroid向けアプリ「ユーロ硬貨・コイン収集: Album Tesoro」（以下「本アプリ」。端末では「Album Tesoro」と表示されます）での情報の取り扱いを説明するものです。本アプリは、ブラジルの有限責任会社DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA（以下「当社」）が、App StoreとGoogle Playで、各ストアが取り扱っている国と地域において提供しています。</p>
+
+<nav class="toc" aria-labelledby="toc">
+<h2 id="toc">目次</h2>
+<ol>
+<li><a href="#resumen">概要</a></li>
+<li><a href="#movil">端末に保存される情報</a></li>
+<li><a href="#recogida">収集する情報</a></li>
+<li><a href="#admob">Google AdMobの広告</a></li>
+<li><a href="#compras">購入</a></li>
+<li><a href="#opciones">同意と広告の選択</a></li>
+<li><a href="#menores">お子様について</a></li>
+<li><a href="#conservacion">保存期間と削除</a></li>
+<li><a href="#rgpd">あなたの権利とデータ保護</a></li>
+<li><a href="#seguridad">セキュリティ</a></li>
+<li><a href="#cambios">本ポリシーの変更</a></li>
+<li><a href="#contacto">お問い合わせ</a></li>
+</ol>
+</nav>
+
+<section id="resumen">
+<h2>概要</h2>
+<ul>
+<li>アカウントも会員登録もありません。本アプリ用のサーバーはなく、当社があなたのコレクションを受け取ることはありません。</li>
+<li>記録したコインと設定は、お使いの端末にだけ保存されます。</li>
+<li>新しいコインの通知は、オンにした場合に、アプリが端末上で予約します。当社が通知の識別子を受け取ることはありません。</li>
+<li>当社独自の分析ツールやクラッシュ報告ツールは使っていません。</li>
+<li>無料版にはGoogle AdMobの広告が表示されます。Googleは、広告の表示と測定のために、端末とアプリの利用状況に関するデータを収集します。欧州経済領域、英国、スイスでは、パーソナライズ広告と端末への情報の保存について、Googleのメッセージで許可を求めます。iPhoneでは、本アプリは、Appleが定義する意味での「トラッキング」を行いません。Album Tesoro Proまたは「広告を削除」を購入すると、本アプリは広告のリクエストをやめます。</li>
+<li>購入の手続きは、AppleまたはGoogleが行います。本アプリは起動時に、名前やアカウントとはひもづかないランダムな識別子を使って、購入内容をRevenueCatに確認します。</li>
+<li>あなたには、欧州経済領域のGDPRなど、お住まいの地域の法律が定める権利があります。また、その地域のデータ保護を担当する機関に苦情を申し立てることができます。</li>
+</ul>
+</section>
+
+<section id="movil">
+<h2>端末に保存される情報</h2>
+<p>本アプリは、システムがアプリごとに用意する領域に、次の情報を保存します。</p>
+<ul>
+<li><strong>コレクション:</strong> 記録したコインと、それぞれの枚数。</li>
+<li><strong>設定:</strong> 言語、最初に開く国、目次の表示方法、通知をオンにした場合はその対象の国。初回は、端末の言語と地域をもとに、言語と国を提案します。位置情報は使いません。</li>
+<li><strong>利用の頻度:</strong> アプリを開いた回数と日数、Proの案内とレビューのお願いをすでに表示したかどうか。同じ案内を繰り返さないために使います。</li>
+<li><strong>購入の状態:</strong> Proまたは「広告を削除」が有効かどうか。オフラインでも使えるようにするためです。RevenueCatのSDKも、ランダムな識別子と購入情報の写しを保存します。</li>
+</ul>
+<p>RevenueCatのSDKがRevenueCatに送る情報（「<a href="#compras">購入</a>」をご覧ください）を除き、これらの情報が端末の外に出ることはありません。当社が見ることも、復元することもできません。</p>
+<p>端末がアプリのバックアップを（iCloudまたはGoogleアカウントで）作成している場合、そのバックアップにこれらの情報が含まれることがあります。バックアップは、AppleまたはGoogleがそれぞれの規約に従って管理します。</p>
+<p><strong>共有と書き出し。</strong>リストと表計算ファイルは端末上で作成され、あなたが選んだアプリや相手にだけ送られます。</p>
+<p><strong>通知。</strong>オンにするまでは届きません。通知は端末自体が出すもので、多くても月に1回です。アプリまたは端末の設定でオフにできます。</p>
+<p id="correo"><strong>メールでのお問い合わせ。</strong>メールをいただくと、当社はあなたのメールアドレスと、書かれた内容を受け取ります。返信のためだけに使い、最長で24か月保存します。</p>
+</section>
+
+<section id="recogida">
+<h2>収集する情報</h2>
+<p>当社自身が、本アプリから個人データを受け取ったり保存したりすることはありません。データを金銭と引き換えに販売することもありません。本アプリには、端末からデータを収集する他社のサービスが2つ組み込まれています。Google AdMobとRevenueCatです。収集がアプリの中で行われるため、App StoreとGoogle Playの掲載情報では、アプリが収集するものとして表示されます。AdMobから当社が受け取るのは、国ごとの広告の表示回数など、個人を特定しない集計レポートだけです。</p>
+</section>
+
+<section id="admob">
+<h2>Google AdMobの広告</h2>
+<p>本アプリは、広告の表示にGoogle Mobile Ads SDK（AdMob）を、同意のメッセージにGoogleのUser Messaging Platform（UMP）SDKを使います。このメッセージは、IAB EuropeのTCFの枠組みに沿ったものです。Googleが公開している情報によると、本アプリが広告をリクエストまたは表示するとき、SDKは次のデータを収集してGoogleに送ります。</p>
+<ul>
+<li><strong>IPアドレス。</strong>おおよその位置の推定に使われることがあります。</li>
+<li><strong>アプリの操作。</strong>起動、タップ、広告の表示など。</li>
+<li><strong>診断データ。</strong>パフォーマンスやクラッシュなど。</li>
+<li><strong>端末の識別子。</strong>Androidでは、広告ID、アプリセットIDなど（該当する場合）。iOSでは、1つのアプリまたは1つの発行元に限られた識別子です。広告識別子（IDFA）が送られるのは、トラッキングを許可した場合だけで、本アプリはその許可を求めません。</li>
+<li><strong>広告に関するデータ。</strong>表示された広告など。</li>
+</ul>
+<p>Googleはこれらを、広告の表示、測定、統計の提供、不正行為の防止に使います。Androidでは、お住まいの地域とあなたの選択によって、パーソナライズ広告（本アプリやほかのアプリ、サイトでの行動に基づくもの）が表示される場合と、パーソナライズされていない広告（本アプリやおおよその位置などの状況に基づくもの）が表示される場合があります。</p>
+<p>iPhoneでは、本アプリはトラッキングの許可を求めず、パーソナライズされていない広告だけをGoogleにリクエストします。Googleは状況に基づいて広告を選びます。また、同じ広告の表示回数の制限、広告の集計、不正行為の防止のために、端末のデータを使うことがあります。広告経由のインストールの集計には、個人を特定しないAppleのSKAdNetworkを使うことがあります。</p>
+<p>Googleの詳しい情報:</p>
+<ul>
+<li>プライバシーポリシー: <a href="https://policies.google.com/privacy?hl=ja">https://policies.google.com/privacy?hl=ja</a></li>
+<li>Googleのサービスを使うアプリのデータの利用方法: <a href="https://policies.google.com/technologies/partner-sites?hl=ja">https://policies.google.com/technologies/partner-sites?hl=ja</a></li>
+<li>AndroidでのSDKのデータ（英語）: <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">https://developers.google.com/admob/android/privacy/play-data-disclosure</a></li>
+<li>iOSでのSDKのデータ（英語）: <a href="https://developers.google.com/admob/ios/privacy/data-disclosure">https://developers.google.com/admob/ios/privacy/data-disclosure</a></li>
+</ul>
+<p>本アプリに組み込まれている広告サービスは、Googleだけです。Googleは広告枠を埋めるために他社と連携することがあり、広告がその会社のサーバーから読み込まれることもあります。同意のメッセージが表示される地域では、そこに会社の一覧があります。Googleによるデータの利用には、Googleのプライバシーポリシーと、発行元との契約が適用されます。この契約は、本ポリシーと同等以上の保護を求めています。</p>
+</section>
+
+<section id="compras">
+<h2>購入</h2>
+<p>Album Tesoro Pro（月間または年間のサブスクリプション）と「広告を削除」（1回だけのお支払い）は、App StoreとGoogle Playで販売しています。お支払いはAppleまたはGoogleが処理します。当社がカード情報、名前、アカウントを見ることはありません。</p>
+<p>購入したものを有効にし、別の端末で復元するために、本アプリはRevenueCat, Inc.を使います。同社は、データ処理者として当社に代わって処理を行います。アプリを開いたとき、購入したとき、復元したときに、SDKは次の情報をRevenueCatに送ります。</p>
+<ul>
+<li><strong>ランダムな識別子。</strong>端末上で作成され、名前、メールアドレス、アカウントとはひもづきません。</li>
+<li><strong>iPhoneでは、ベンダー識別子（IDFV）。</strong>1台の端末にある同じ発行元のすべてのアプリに、Appleが割り当てるものです。広告識別子ではありません。</li>
+<li><strong>購入履歴。</strong>商品、価格と通貨、取引の識別子、購入・更新・トライアル・解約の日付。変更があったときは、AppleとGoogleからもRevenueCatに通知されます。</li>
+<li><strong>技術的なデータ。</strong>アプリとシステムのバージョン、ストアの国、IPアドレスなど。IPアドレスからは国を推定できます。</li>
+</ul>
+<p>当社はこの情報を、お支払いいただいたものの提供、購入の復元、請求に関する問題の解決、売上の集計レポートの確認のためだけに使います。RevenueCatが広告の表示に使うことはありません。当社との契約により、同社は、少なくとも本ポリシーと同じ水準で情報を保護する義務を負います。同社のプライバシーポリシー: <a href="https://www.revenuecat.com/privacy/">https://www.revenuecat.com/privacy/</a></p>
+<p>プラン、無料トライアル、更新、撤回権については、<a href="terms-of-use.html">利用規約</a>で説明しています。</p>
+</section>
+
+<section id="opciones">
+<h2>同意と広告の選択</h2>
+<ul>
+<li><strong>同意のメッセージ。</strong>欧州経済領域、英国、スイスでは、パーソナライズ広告と、広告目的での端末への情報の保存または読み取りについて、法律またはGoogleの規則により、あなたの同意が必要です。本アプリは、最初の広告の前と、回答の更新が必要になったときに、Googleのメッセージを表示します。UMP SDKは、あなたの回答を端末に保存します。</li>
+<li><strong>日本を含むその他の国。</strong>これらの国では通常、このメッセージは表示されません。Androidでは、事前の確認なしに広告がパーソナライズされることがあります。以下で説明する広告IDとGoogleの設定で制限できます。消費者のプライバシーに関する法律がある米国の州で、データの販売や共有についてGoogleが選択肢を提供している場合は、<strong>設定 &gt; 広告のプライバシー設定</strong>にあります。</li>
+<li><strong>回答の変更と撤回。</strong><strong>設定 &gt; 広告のプライバシー設定</strong>をタップします。この項目は、お住まいの地域に選択肢がある場合に、アプリが広告を表示しているあいだ表示されます。同意を撤回しても、それ以前に行われた処理には影響しません。</li>
+<li><strong>iPhoneでのトラッキング。</strong>本アプリはトラッキングの許可を求めません。本アプリもGoogleも、IDFAにアクセスしません。</li>
+<li><strong>Androidの広告ID。</strong>端末の設定の「プライバシー &gt; 広告」または「Google &gt; 広告」で、リセットまたは削除できます。</li>
+<li><strong>Googleの設定。</strong>Googleアカウントをお持ちの場合は、<a href="https://myadcenter.google.com/">https://myadcenter.google.com/</a>でパーソナライズを管理できます。</li>
+</ul>
+<p>パーソナライズ広告に同意しない場合も広告は表示されますが、パーソナライズされていない広告、または制限付きの広告になります。</p>
+</section>
+
+<section id="menores">
+<h2>お子様について</h2>
+<p>本アプリは、どの年齢の方でも使える内容で、主にコインを集める方を対象としています。13歳未満のお子様に向けたものではなく、当社がお子様の個人データを、それと知りながら収集することはありません。</p>
+<p>欧州経済領域では、子どもが自分のデータの処理に自分だけで同意できる年齢を、各国が13歳から16歳のあいだで定めています。アイルランドでは16歳です（2018年データ保護法第31条）。英国では13歳です（UK GDPR第8条）。その他の国では、お住まいの地域の法律によります。その年齢に満たない場合は、親権者または後見人の同意が必要です。お住まいの地域で定められた年齢に満たない方は、Googleのメッセージに一人で同意しないでください。拒否するか、保護者の方と一緒に決めてください。</p>
+<p>お子様がメールなどで当社に個人データを送ったと思われる場合は、<a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a>までご連絡ください。削除します。</p>
+</section>
+
+<section id="conservacion">
+<h2 id="retention">保存期間と削除</h2>
+<ul>
+<li><strong>端末にある情報</strong>は、変更するかアプリをアンインストールするまで端末に残ります。アンインストールすると、端末のバックアップに残っている場合を除き、コレクション、設定、広告についての回答が削除されます。Proをやめても、コレクションは端末に残ります。</li>
+<li><strong>当社はコレクションの写しを持っていません。</strong>そのため、復元することはできません。</li>
+<li><strong>RevenueCatのデータ</strong>は、購入の確認、復元、記録に必要な期間、保存されます。購入の証明は、税務と会計の規則が求める期間、保存されます。削除を希望する場合は、領収書の注文番号を添えてメールでご連絡ください。削除すると、購入を復元できなくなることがあります。一度も購入していない場合、当社にはどのデータがあなたのものか分かりません。アプリをアンインストールすると、端末から識別子が削除されます。</li>
+<li><strong>GoogleがAdMobで収集するデータ</strong>には、Googleの規則が適用されます: <a href="https://policies.google.com/technologies/retention?hl=ja">https://policies.google.com/technologies/retention?hl=ja</a></li>
+<li><strong>メール</strong>は、最長で24か月保存します。ご希望があれば、より早く削除します。</li>
+</ul>
+</section>
+
+<section id="rgpd">
+<h2>あなたの権利とデータ保護</h2>
+<p>欧州経済領域では、規則(EU) 2016/679（GDPR）と、お住まいの国のデータ保護法（たとえばアイルランドでは2018年データ保護法）が適用されます。その他の国では、お住まいの地域の法律が適用されます。「<a href="#paises">欧州経済領域以外の国</a>」をご覧ください。</p>
+
+<h3 id="responsable">データ管理者</h3>
+<p>DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA、Estr. João Ducim 12, Jardim Jamaica, Santo André – SP, 09185-000, ブラジル、<a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a>。RevenueCatは、当社に代わって購入データを処理します。Googleは、自社のSDKで収集するデータについて独立した管理者です。当社は、そのSDKをアプリに組み込んだことと、必要な場合に同意を求めることについて責任を負います。お支払いについては、AppleとGoogleが管理者です。</p>
+
+<h3 id="finalidades">利用目的と法的根拠</h3>
+<ul>
+<li><strong>パーソナライズ広告、および広告のための端末への情報の保存または読み取り:</strong> 欧州経済領域、英国、スイスでは、あなたの同意（GDPR第6条第1項(a)、および指令2002/58/EC第5条第3項を国内法化した各国の規則。アイルランドではePrivacy規則（S.I. No. 336/2011）第5規則など）。同意はいつでも撤回できます。</li>
+<li><strong>パーソナライズされていない広告、測定、不正行為の防止:</strong> 無料版を支え、アプリを保護するという当社の正当な利益（GDPR第6条第1項(f)）。</li>
+<li><strong>購入の確認、有効化、復元:</strong> 契約の履行（GDPR第6条第1項(b)）。アプリの起動時の確認については、有効にすべきものがあるかを知るという当社の正当な利益（GDPR第6条第1項(f)）。</li>
+<li><strong>購入の証明の保存:</strong> 当社に適用される税務と会計の規則を守り、当社の権利を守るという正当な利益（GDPR第6条第1項(f)）。</li>
+<li><strong>メールへの返信:</strong> お問い合わせに答えるという当社の正当な利益（GDPR第6条第1項(f)）。</li>
+<li><strong>端末にだけあるデータ:</strong> 当社には届きません。その保存は、あなたが求めるサービスに必要なものです。</li>
+</ul>
+<p>英国では、法的根拠は同じで、UK GDPRの同じ条項によります。端末への情報の保存または読み取りへの同意は、2003年プライバシーおよび電子通信（EC指令）規則の第6規則により必要です。欧州経済領域と英国以外では、お住まいの地域の法律が認める範囲で、同じ目的のためにデータを使います。</p>
+<p>個人データを当社に提供する義務はありません。本アプリはアカウントなしで使えます。当社は、あなたに重大な影響を与える自動化された決定を行いません。</p>
+
+<h3 id="destinatarios">データを受け取る相手</h3>
+<p>Googleと、Googleが連携する広告会社（同意のメッセージが表示される地域では、そこに一覧があります）、RevenueCat, Inc.（米国）、お支払いについてはAppleとGoogle、そしてあなたが送るメールについては当社です。当社は、データを金銭と引き換えに販売しません。法律で求められる場合を除き、ほかの誰にも渡しません。</p>
+
+<h3 id="transferencias">他国への移転</h3>
+<p>GoogleとRevenueCatは、米国やその他の国でデータを処理することがあります。それらの国では、裁判所や当局が、自国の法律に基づいてデータにアクセスできる場合があります。両社の公開情報によると、欧州経済領域、英国、スイスのデータについては、欧州委員会の標準契約条項（英国とスイス向けに調整したもの）、EU・米国データプライバシーフレームワークとその英国向け拡張およびスイス・米国の枠組み、またはその両方に基づいて処理しています。当社にメールを送ると、その内容は、当社の所在地であるブラジルに届きます。</p>
+
+<h3 id="derechos">あなたの権利</h3>
+<p>欧州経済領域と英国では、自分のデータへのアクセス、訂正、消去、処理の制限、データポータビリティを求めること、当社の正当な利益に基づく処理に異議を申し立てること、いつでも同意を撤回することができます。撤回しても、それ以前に行われた処理には影響しません。</p>
+<p>件名を「データ保護」として<a href="mailto:suporte@dakasa.me?subject=%E3%83%87%E3%83%BC%E3%82%BF%E4%BF%9D%E8%AD%B7">suporte@dakasa.me</a>にメールを送り、行使したい権利をお知らせください。当社にあるのは通常、あなたからのメールと、RevenueCatが当社に代わって保存しているデータだけです。データを探すため、領収書の注文番号をお知らせください。Googleへの連絡もお手伝いします。当社は1か月以内に回答します。複雑なご請求の場合は、さらに2か月延長することがあり、そのときは最初の1か月以内にお知らせします。お住まいの地域の法律がより短い期限を定めている場合は、それに従います。費用はかかりません。ご本人かどうかについて合理的な疑いがある場合は、追加の情報をお願いすることがあります。</p>
+
+<h3 id="paises">欧州経済領域以外の国</h3>
+<ul>
+<li><strong>日本。</strong>個人情報の保護に関する法律（個人情報保護法、APPI）に基づき、当社が保有するあなたの個人データについて、利用目的の通知、開示（第三者に提供した記録の開示を含みます）、内容が事実でない場合の訂正、追加または削除を請求できます。法律が定める場合には、利用の停止や消去、第三者への提供の停止も請求できます。これらの請求に手数料はかかりません。</li>
+<li><strong>英国。</strong>UK GDPRと2018年データ保護法に基づき、上に挙げた権利があります。</li>
+<li><strong>スイス。</strong>連邦データ保護法（FADP）に基づき、当社があなたのデータを処理しているかどうかとその内容を問い合わせること、訂正または削除を求めること、処理に異議を申し立てること、法律が定める場合には一般的な電子形式でデータを受け取ることができます。</li>
+<li><strong>カナダ。</strong>個人情報保護および電子文書法（PIPEDA）、またはお住まいの州の法律（ケベック州の民間部門における個人情報の保護に関する法律など）に基づき、法律の範囲内で、当社が保有するあなたの情報、その利用方法、開示先を問い合わせること、訂正を求めること、同意を撤回することができます。DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDAの個人情報保護の責任者には、<a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a>で連絡できます。</li>
+<li><strong>米国。</strong>カリフォルニア州のように、消費者のプライバシーに関する法律がある州にお住まいの場合は、収集される個人情報を知り、その写しを受け取る権利、訂正する権利、削除する権利、販売や共有、ターゲティング広告を拒否する権利、これらの権利を行使したことで不利な扱いを受けない権利を持つことがあります。当社は個人情報を金銭と引き換えに販売しません。ただし、広告の表示と測定のためにGoogleが端末の識別子、IPアドレス、行動の情報を受け取ることを、「販売」「共有」「ターゲティング広告」とみなす法律もあります。これを制限する方法と、Googleが選択肢を提供している地域で拒否する方法は、「<a href="#opciones">同意と広告の選択</a>」で説明しています。当社は、16歳未満の方の個人情報を、それと知りながら販売または共有することはありません。これらの法律の用語でいうと、収集される情報は、識別子、ネットワーク上の行動、おおよその位置、また購入した場合は取引情報です。その用途と受け取る相手は、「<a href="#admob">Google AdMobの広告</a>」と「<a href="#compras">購入</a>」に記載しています。当社がご請求に応じられなかった場合は、当社のメールに返信してください。再検討します。</li>
+<li><strong>オーストラリア。</strong>1988年プライバシー法が適用される場合、当社が保有するあなたの個人情報へのアクセスと訂正を求めることができます。</li>
+</ul>
+<p>これらの権利を行使するには、「<a href="#derechos">あなたの権利</a>」の説明に沿ってメールでご連絡ください。お住まいの地域の法律が、ほかの権利を定めている場合もあります。本ポリシーは、それらを制限しません。</p>
+<h3 id="aepd">データ保護機関への苦情</h3>
+<p>当社のデータの取り扱いが適切でないと思われる場合は、お住まいの国または勤務先のある国が欧州経済領域の国であれば、その国のデータ保護機関に苦情を申し立てることができます。アイルランドではデータ保護委員会（<a href="https://www.dataprotection.ie/">www.dataprotection.ie</a>）です。<a href="https://www.edpb.europa.eu/about-edpb/our-members_en">すべての国の一覧</a>は、欧州データ保護会議のサイトにあります。</p>
+<p>欧州経済領域以外では、次の機関に苦情を申し立てたり、相談したりすることができます。日本では個人情報保護委員会（<a href="https://www.ppc.go.jp/">www.ppc.go.jp</a>）で、相談窓口として<a href="https://www.ppc.go.jp/personalinfo/pipldial/">個人情報保護法相談ダイヤル</a>があります。英国では情報委員会（ICO、<a href="https://ico.org.uk/make-a-complaint/">ico.org.uk</a>）、スイスでは連邦データ保護・情報コミッショナー（FDPIC、<a href="https://www.edoeb.admin.ch/en">www.edoeb.admin.ch</a>）、カナダではプライバシーコミッショナー事務局（<a href="https://www.priv.gc.ca/en/">www.priv.gc.ca</a>）、ケベック州では情報アクセス委員会（<a href="https://www.cai.gouv.qc.ca/">www.cai.gouv.qc.ca</a>）、オーストラリアでは情報コミッショナー事務局（OAIC、<a href="https://www.oaic.gov.au/">www.oaic.gov.au</a>）です。米国では、お住まいの州の司法長官に連絡できます。その他の国では、データ保護を担当する機関がある場合は、その機関にご連絡ください。</p>
+<p>よろしければ、解決に努めますので、まず当社にご連絡ください。オーストラリアの機関は、先に当社へ連絡することを求めています。</p>
+</section>
+
+<section id="seguridad">
+<h2>セキュリティ</h2>
+<p>端末に保存される情報は、端末自体のセキュリティで保護されます。Googleによると、同社のSDKのデータは転送時に暗号化されます。RevenueCatのSDKは、暗号化された接続（HTTPS）を使います。完全に安全な方法はありません。</p>
+</section>
+
+<section id="cambios">
+<h2>本ポリシーの変更</h2>
+<p>本ポリシーを変更するときは、新しい版を日付とともにこのページに掲載します。重要な変更の場合は、アプリのリリースノートでもお知らせし、法律で求められるときは、改めて同意をお願いします。</p>
+</section>
+
+<section id="contacto">
+<h2>お問い合わせ</h2>
+<address>
+<strong>DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</strong><br>
+Estr. João Ducim 12, Jardim Jamaica<br>
+Santo André – SP, 09185-000<br>
+ブラジル<br>
+メール: <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a>
+</address>
+</section>
+</main>
+
+<footer>
+<nav class="linguas" aria-label="言語">
+<p><a href="../privacy-policy.html" lang="en" hreflang="en">English</a>
+<a href="../da/privacy-policy.html" lang="da" hreflang="da">Dansk</a>
+<a href="../de/privacy-policy.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../et/privacy-policy.html" lang="et" hreflang="et">Eesti</a>
+<a href="../es/privacy-policy.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/privacy-policy.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hr/privacy-policy.html" lang="hr" hreflang="hr">Hrvatski</a>
+<a href="../it/privacy-policy.html" lang="it" hreflang="it">Italiano</a>
+<a href="../lv/privacy-policy.html" lang="lv" hreflang="lv">Latviešu</a>
+<a href="../lt/privacy-policy.html" lang="lt" hreflang="lt">Lietuvių</a>
+<a href="../nl/privacy-policy.html" lang="nl" hreflang="nl">Nederlands</a>
+<a href="../nb/privacy-policy.html" lang="nb" hreflang="nb">Norsk</a>
+<a href="../pt/privacy-policy.html" lang="pt" hreflang="pt">Português</a>
+<a href="../sk/privacy-policy.html" lang="sk" hreflang="sk">Slovenčina</a>
+<a href="../sl/privacy-policy.html" lang="sl" hreflang="sl">Slovenščina</a>
+<a href="../fi/privacy-policy.html" lang="fi" hreflang="fi">Suomi</a>
+<a href="../sv/privacy-policy.html" lang="sv" hreflang="sv">Svenska</a>
+<a href="../el/privacy-policy.html" lang="el" hreflang="el">Ελληνικά</a>
+<a href="../bg/privacy-policy.html" lang="bg" hreflang="bg">Български</a>
+<b lang="ja">日本語</b></p>
+</nav>
+<p><a href="index.html">ヘルプ</a> <a href="privacy-policy.html">プライバシーポリシー</a> <a href="terms-of-use.html">利用規約</a> <a href="https://dakasa-app-store.github.io/">発行元のサイト</a></p>
+<p>© 2026 DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</p>
+</footer>
+</body>
+</html>

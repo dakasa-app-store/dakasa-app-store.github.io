@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Zásady ochrany súkromia aplikácie Euromince: Album Tesoro pre iOS a Android od DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA.">
+<title>Zásady ochrany súkromia – Euromince: Album Tesoro</title>
+<meta name="theme-color" content="#F1F6F3">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDI0IDEwMjQiPjxnIGlkPSJmdW5kbyI+PHJlY3Qgd2lkdGg9IjEwMjQiIGhlaWdodD0iMTAyNCIgcng9IjIyMCIgZmlsbD0iIzE3Njk0QSIvPjwvZz4gPGcgaWQ9ImRlc2VuaG8iIGZpbGw9IiNGRkZGRkYiPiA8cGF0aCBkPSJNMjgyIDQ4NVY0NDNDMjgyIDM1NC44IDM2MC4yIDMxNyA0MzguNCAzMTdINTg1LjZDNjYzLjggMzE3IDc0MiAzNTQuOCA3NDIgNDQzVjQ4NUg2NjEuNDRBMTUwIDE1MCAwIDAgMCAzNjIuNTYgNDg1WiIgZmlsbD0iI0ZGRkZGRiIvPiA8cGF0aCBkPSJNMjgyIDUxMUgzNjIuNTZBMTUwIDE1MCAwIDAgMCA2NjEuNDQgNTExSDc0MlY2NzNBMzQgMzQgMCAwIDEgNzA4IDcwN0gzMTZBMzQgMzQgMCAwIDEgMjgyIDY3M1oiIGZpbGw9IiNGRkZGRkYiLz4gPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMzg4IDQ5OGExMjQgMTI0IDAgMSAwIDI0OCAwYTEyNCAxMjQgMCAxIDAgLTI0OCAwWk00ODkuMSA1MDAuMDFBMzcuMiAzNy4yIDAgMSAxIDUzNC45IDUwMC4wMUw1NTQuMiA1NjkuOUg0NjkuOFoiIGZpbGw9IiNFOUI5M0UiLz4gPC9nPjwvc3ZnPg==">
+<style>
+/* Monedas Euro: Álbum Tesoro: colores del diseño (docs/design, prancheta Sistema): papel, tinta y el verde de la hoja para los enlaces.
+   Contraste sobre --fundo: texto 14,8:1; texto-2 7,4:1; link 6,1:1; marcador 3,7:1. */
+:root {
+  color-scheme: light;
+  --fundo: #F1F6F3;
+  --fundo-marca: #FFFFFF;
+  --cartao: #FFFFFF;
+  --borda: #D7E2DC;
+  --texto: #12241C;
+  --texto-2: #40544A;
+  --link: #17694A;
+  --marcador: #6F8379;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; background: var(--fundo); color: var(--texto); font: 1.0625rem/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; overflow-wrap: break-word; }
+.marca { border-bottom: 1px solid var(--borda); background: var(--fundo-marca); }
+.marca a { display: flex; align-items: center; gap: .75rem; max-width: 44rem; margin: 0 auto; padding: .875rem 1.25rem; color: var(--texto); text-decoration: none; font-weight: 600; letter-spacing: .01em; }
+.marca a:hover span, .marca a:focus-visible span { text-decoration: underline; text-underline-offset: 3px; }
+.icone { display: block; flex: none; width: 40px; height: 40px; border-radius: 9px; box-shadow: 0 0 0 1px var(--borda); }
+.icone-grande { display: block; width: 88px; height: 88px; border-radius: 20px; box-shadow: 0 0 0 1px var(--borda); margin: 2rem 0 0; }
+header, main, footer { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
+main header { padding: 0; }
+h1 { font-size: 1.875rem; line-height: 1.2; margin: 1.75rem 0 .75rem; letter-spacing: -.01em; }
+h2 { font-size: 1.3rem; line-height: 1.3; margin: 2.5rem 0 .75rem; padding-top: 1.25rem; border-top: 1px solid var(--borda); }
+h3 { font-size: 1.05rem; line-height: 1.4; margin: 1.5rem 0 .4rem; }
+p, ul, ol { margin: 0 0 1rem; }
+ul, ol { padding-left: 1.4rem; }
+li { margin: 0 0 .5rem; }
+li::marker { color: var(--marcador); }
+a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 3px; overflow-wrap: anywhere; }
+a:hover, a:focus-visible { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; border-radius: 2px; }
+b, strong { font-weight: 600; color: var(--texto); }
+sup { line-height: 0; }
+.lead { font-size: 1.15rem; }
+.muted, .meta { color: var(--texto-2); }
+.card, nav.toc, address { background: var(--cartao); border: 1px solid var(--borda); border-radius: 12px; padding: 1rem 1.25rem; margin: 0 0 1rem; font-style: normal; }
+.card > :last-child, nav.toc > :last-child, address > :last-child { margin-bottom: 0; }
+nav.toc { margin: 1.5rem 0; }
+nav.toc h2 { margin: 0 0 .5rem; padding: 0; border: 0; font-size: 1rem; }
+nav.toc ol { margin: 0; padding-left: 1.25rem; }
+nav.toc li { margin: 0 0 .25rem; }
+footer { margin-top: 2.5rem; padding-top: 1rem; padding-bottom: 2.5rem; border-top: 1px solid var(--borda); color: var(--texto-2); font-size: .95rem; }
+footer a { margin-right: 1rem; }
+.linguas b { margin-right: 1rem; }
+</style>
+</head>
+<body>
+<div class="marca"><a href="index.html"><svg class="icone" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><g id="fundo"><rect width="1024" height="1024" fill="#17694A"/></g> <g id="desenho" fill="#FFFFFF"> <path d="M282 485V443C282 354.8 360.2 317 438.4 317H585.6C663.8 317 742 354.8 742 443V485H661.44A150 150 0 0 0 362.56 485Z" fill="#FFFFFF"/> <path d="M282 511H362.56A150 150 0 0 0 661.44 511H742V673A34 34 0 0 1 708 707H316A34 34 0 0 1 282 673Z" fill="#FFFFFF"/> <path fill-rule="evenodd" d="M388 498a124 124 0 1 0 248 0a124 124 0 1 0 -248 0ZM489.1 500.01A37.2 37.2 0 1 1 534.9 500.01L554.2 569.9H469.8Z" fill="#E9B93E"/> </g></svg><span>Euromince: Album Tesoro</span></a></div>
+<main>
+<header>
+<h1>Zásady ochrany súkromia aplikácie Euromince: Album Tesoro</h1>
+<p class="meta"><strong>Účinné od:</strong> 24. decembra 2026</p>
+</header>
+
+<p>Tieto zásady vysvetľujú, ako aplikácia Euromince: Album Tesoro pre iOS a Android (ďalej len „aplikácia“), ktorá sa v telefóne volá Album Tesoro, zaobchádza s informáciami. V App Store a Google Play ju v krajinách, kde je v danom obchode dostupná, ponúka DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA, brazílska spoločnosť s ručením obmedzeným (ďalej len „my“).</p>
+
+<nav class="toc" aria-labelledby="toc">
+<h2 id="toc">Obsah</h2>
+<ol>
+<li><a href="#resumen">Zhrnutie</a></li>
+<li><a href="#movil">Čo sa ukladá vo vašom telefóne</a></li>
+<li><a href="#recogida">Čo zhromažďujeme</a></li>
+<li><a href="#admob">Reklamy Google AdMob</a></li>
+<li><a href="#compras">Nákupy</a></li>
+<li><a href="#opciones">Súhlas a voľby pri reklamách</a></li>
+<li><a href="#menores">Deti</a></li>
+<li><a href="#conservacion">Uchovávanie a vymazanie</a></li>
+<li><a href="#rgpd">Vaše práva a ochrana údajov</a></li>
+<li><a href="#seguridad">Bezpečnosť</a></li>
+<li><a href="#cambios">Zmeny týchto zásad</a></li>
+<li><a href="#contacto">Kontakt</a></li>
+</ol>
+</nav>
+
+<section id="resumen">
+<h2>Zhrnutie</h2>
+<ul>
+<li>Neexistujú žiadne účty ani registrácia. Pre aplikáciu nemáme žiadne servery a vašu zbierku nikdy nedostaneme.</li>
+<li>Mince, ktoré označíte, a vaše nastavenia sú uložené iba vo vašom telefóne.</li>
+<li>Upozornenia na nové mince, ak ich zapnete, plánuje aplikácia vo vašom telefóne. Nedostávame žiadny identifikátor upozornení.</li>
+<li>Nepoužívame žiadne vlastné nástroje na analýzu používania ani na hlásenie pádov.</li>
+<li>V bezplatnej verzii sa zobrazujú reklamy Google AdMob. Google zhromažďuje niektoré údaje o vašom telefóne a o tom, ako aplikáciu používate, aby mohol reklamy zobrazovať a merať. V Európskom hospodárskom priestore, Spojenom kráľovstve a Švajčiarsku vás správa od spoločnosti Google požiada o povolenie na prispôsobené reklamy a na ukladanie informácií vo vašom telefóne. Na iPhone vás aplikácia nesleduje v tom zmysle, aký tomuto slovu dáva Apple. S Album Tesoro Pro alebo s „Odstrániť reklamy“ aplikácia prestane o reklamy žiadať.</li>
+<li>Nákupy prebiehajú cez Apple alebo Google. Pri otvorení si aplikácia cez RevenueCat overí, čo ste kúpili, pomocou náhodného identifikátora, ktorý nie je spojený s vaším menom ani s vaším účtom.</li>
+<li>Máte práva, ktoré vám dáva právo miesta, kde žijete, napríklad v Európskom hospodárskom priestore práva podľa GDPR, a môžete podať sťažnosť orgánu, ktorý tam zodpovedá za ochranu údajov: na Slovensku Úradu na ochranu osobných údajov.</li>
+</ul>
+</section>
+
+<section id="movil">
+<h2>Čo sa ukladá vo vašom telefóne</h2>
+<p>Aplikácia používa priestor, ktorý systém vyhradzuje každej aplikácii, a ukladá doň:</p>
+<ul>
+<li><strong>Vašu zbierku:</strong> ktoré mince ste označili a koľko kusov z každej máte.</li>
+<li><strong>Vaše nastavenia:</strong> jazyk, vašu krajinu, zobrazenie albumu a, ak si ich zapnete, krajiny pre upozornenia. Pri prvom spustení aplikácia navrhne jazyk a krajinu podľa jazyka a oblasti telefónu; vašu polohu nepoužíva.</li>
+<li><strong>Ako často ju používate:</strong> koľkokrát a v koľkých dňoch ste aplikáciu otvorili a či sa už zobrazila ponuka Pro a žiadosť o hodnotenie, aby sa neopakovali.</li>
+<li><strong>Stav vašich nákupov:</strong> či je aktívne Pro alebo „Odstrániť reklamy“, aby aplikácia fungovala aj bez internetu. SDK RevenueCat ukladá aj váš náhodný identifikátor a kópiu vašich nákupov.</li>
+</ul>
+<p>Okrem toho, čo SDK RevenueCat posiela spoločnosti RevenueCat (pozrite „<a href="#compras">Nákupy</a>“), tieto informácie neopúšťajú váš telefón: my ich nevidíme a nevieme ich obnoviť.</p>
+<p>Ak váš telefón zálohuje aplikácie (cez iCloud alebo váš účet Google), tieto zálohy ich môžu obsahovať. Spravuje ich Apple alebo Google podľa vlastných podmienok.</p>
+<p><strong>Zdieľanie a export.</strong> Zoznamy a tabuľky vznikajú vo vašom telefóne a dostanú sa iba do aplikácie alebo k osobe, ktorú si vyberiete.</p>
+<p><strong>Upozornenia.</strong> Sú vypnuté, kým ich nezapnete. Prichádzajú zo samotného telefónu, najviac jedno za mesiac, a vypnúť ich môžete v aplikácii alebo v nastaveniach telefónu.</p>
+<p id="correo"><strong>Keď nám napíšete.</strong> Ak nám pošlete e-mail, dostaneme vašu adresu a to, čo nám napíšete. Použijeme to iba na odpoveď a uchovávame to najviac 24 mesiacov.</p>
+</section>
+
+<section id="recogida">
+<h2>Čo zhromažďujeme</h2>
+<p>My sami z aplikácie nedostávame ani neuchovávame osobné údaje a údaje nepredávame za peniaze. Aplikácia obsahuje dve služby iných spoločností, ktoré zhromažďujú údaje z vášho telefónu: Google AdMob a RevenueCat. Keďže sa tak deje vnútri aplikácie, App Store a Google Play to na svojich stránkach uvádzajú ako zhromažďovanie, ktoré vykonáva aplikácia. Z AdMob dostávame iba súhrnné prehľady, napríklad počet zobrazených reklám podľa krajín, ktoré vás neidentifikujú.</p>
+</section>
+
+<section id="admob">
+<h2>Reklamy Google AdMob</h2>
+<p>Aplikácia používa Google Mobile Ads SDK (AdMob) na zobrazovanie reklám a SDK User Messaging Platform (UMP) od spoločnosti Google na správu so žiadosťou o súhlas, ktorá sa riadi rámcom TCF organizácie IAB Europe. Podľa informácií, ktoré Google zverejňuje, SDK pri vyžiadaní alebo zobrazení reklamy zhromažďuje a posiela spoločnosti Google:</p>
+<ul>
+<li><strong>vašu IP adresu,</strong> podľa ktorej sa dá odhadnúť vaša približná poloha;</li>
+<li><strong>vaše interakcie s aplikáciou,</strong> napríklad spustenia, klepnutia a zobrazené reklamy;</li>
+<li><strong>diagnostické údaje,</strong> napríklad o výkone a pádoch;</li>
+<li><strong>identifikátory zariadenia.</strong> V Androide reklamný identifikátor, identifikátor skupiny aplikácií (app set ID) a prípadne ďalšie. V iOS identifikátory obmedzené na jednu aplikáciu alebo jedného vydavateľa; reklamný identifikátor (IDFA) sa posiela iba vtedy, ak povolíte sledovanie, a táto aplikácia o to nežiada;</li>
+<li><strong>údaje o reklamách,</strong> napríklad ktoré reklamy ste videli.</li>
+</ul>
+<p>Google ich používa na zobrazovanie a meranie reklám, na štatistiky a na predchádzanie podvodom. V Androide môžu byť reklamy podľa toho, kde žijete a čo si vyberiete, prispôsobené (podľa vašej aktivity v tejto a v iných aplikáciách a na weboch) alebo neprispôsobené (podľa kontextu, napríklad tejto aplikácie a vašej približnej polohy).</p>
+<p>Na iPhone aplikácia nežiada o povolenie sledovať vás a od spoločnosti Google si pýta iba neprispôsobené reklamy. Google ich vyberá podľa kontextu a môže použiť údaje zo zariadenia, aby obmedzil, koľkokrát uvidíte tú istú reklamu, aby reklamy spočítal a aby predchádzal podvodom. Na počítanie inštalácií, ktoré priniesla reklama, môže Google použiť SKAdNetwork od spoločnosti Apple, ktorý vás neidentifikuje.</p>
+<p>Viac informácií od spoločnosti Google:</p>
+<ul>
+<li>pravidlá ochrany súkromia: <a href="https://policies.google.com/privacy?hl=sk">https://policies.google.com/privacy?hl=sk</a></li>
+<li>ako používa údaje z aplikácií, ktoré využívajú jeho služby: <a href="https://policies.google.com/technologies/partner-sites?hl=sk">https://policies.google.com/technologies/partner-sites?hl=sk</a></li>
+<li>údaje SDK v Androide: <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">https://developers.google.com/admob/android/privacy/play-data-disclosure</a></li>
+<li>údaje SDK v iOS: <a href="https://developers.google.com/admob/ios/privacy/data-disclosure">https://developers.google.com/admob/ios/privacy/data-disclosure</a></li>
+</ul>
+<p>Google je jediná reklamná služba zabudovaná v aplikácii. Pri výbere reklamy môže spolupracovať s inými spoločnosťami a reklama sa môže načítať z ich serverov. Ak sa zobrazí správa so žiadosťou o súhlas, nájdete v nej ich zoznam. Používanie údajov spoločnosťou Google sa riadi jej pravidlami ochrany súkromia a jej zmluvami s vydavateľmi, ktoré vyžadujú ochranu prinajmenšom rovnocennú ochrane podľa týchto zásad.</p>
+</section>
+
+<section id="compras">
+<h2>Nákupy</h2>
+<p>Album Tesoro Pro (mesačné alebo ročné predplatné) a „Odstrániť reklamy“ (jednorazová platba) sa predávajú v App Store a Google Play. Platbu spracúva Apple alebo Google; vašu kartu, meno ani účet nikdy nevidíme.</p>
+<p>Na aktiváciu toho, čo kúpite, a na obnovenie v inom telefóne používa aplikácia službu spoločnosti RevenueCat, Inc., ktorá koná v našom mene ako sprostredkovateľ. Keď aplikáciu otvoríte, niečo kúpite alebo obnovíte nákupy, jej SDK posiela spoločnosti RevenueCat:</p>
+<ul>
+<li><strong>náhodný identifikátor</strong> vytvorený vo vašom telefóne, ktorý nie je spojený s vaším menom, e-mailom ani účtom;</li>
+<li><strong>na iPhone identifikátor pre vydavateľa (IDFV),</strong> ktorý Apple prideľuje všetkým aplikáciám toho istého vydavateľa v jednom zariadení. Nie je to reklamný identifikátor;</li>
+<li><strong>históriu vašich nákupov:</strong> produkt, cenu a menu, identifikátor transakcie a dátumy nákupu, obnovenia, skúšobného obdobia a zrušenia. O zmenách ju informujú aj Apple a Google;</li>
+<li><strong>technické údaje,</strong> napríklad verziu aplikácie a systému, krajinu obchodu a vašu IP adresu, z ktorej môže odvodiť vašu krajinu.</li>
+</ul>
+<p>Tieto informácie používame iba na to, aby sme vám dali, za čo ste zaplatili, obnovili to, vyriešili otázky k platbám a videli súhrnné prehľady predaja. RevenueCat ich nepoužíva na zobrazovanie reklám a naša zmluva s ňou vyžaduje, aby informácie chránila prinajmenšom tak dobre, ako hovoria tieto zásady. Jej zásady ochrany súkromia: <a href="https://www.revenuecat.com/privacy/">https://www.revenuecat.com/privacy/</a></p>
+<p>Predplatné, bezplatnú skúšobnú verziu, obnovovanie a právo na odstúpenie od zmluvy opisujú <a href="terms-of-use.html">podmienky používania</a>.</p>
+</section>
+
+<section id="opciones">
+<h2>Súhlas a voľby pri reklamách</h2>
+<ul>
+<li><strong>Správa so žiadosťou o súhlas.</strong> Na Slovensku a v celom Európskom hospodárskom priestore, v Spojenom kráľovstve a vo Švajčiarsku zákon alebo pravidlá samotnej spoločnosti Google vyžadujú váš súhlas s prispôsobenými reklamami a s ukladaním alebo čítaním informácií vo vašom telefóne na reklamné účely. Aplikácia zobrazí správu od spoločnosti Google pred prvou reklamou a znova, keď treba vašu odpoveď obnoviť. SDK UMP uloží vašu odpoveď vo vašom telefóne.</li>
+<li><strong>Ostatné krajiny.</strong> Tam aplikácia túto správu zvyčajne nezobrazuje a v Androide môžu byť reklamy prispôsobené bez toho, aby sa vás niekto vopred opýtal. Obmedziť to môžete reklamným identifikátorom a nastaveniami Google, ktoré opisujeme nižšie. V štátoch USA, ktoré majú zákon o ochrane súkromia spotrebiteľov, nájdete voľby o predaji alebo zdieľaní vašich údajov, ak ich Google ponúka, v časti <strong>Nastavenia &gt; Súkromie pri reklamách</strong>.</li>
+<li><strong>Zmena alebo odvolanie odpovede.</strong> Klepnite na <strong>Nastavenia &gt; Súkromie pri reklamách</strong>. Možnosť sa zobrazuje, kým aplikácia ukazuje reklamy, ak je v mieste, kde žijete, z čoho vyberať. Odvolanie súhlasu nemá vplyv na to, čo sa udialo predtým.</li>
+<li><strong>Sledovanie na iPhone.</strong> Aplikácia nežiada o povolenie sledovať vás a k IDFA nepristupuje aplikácia ani Google.</li>
+<li><strong>Reklamný identifikátor v Androide.</strong> Resetovať alebo odstrániť ho môžete v nastaveniach telefónu, v časti Súkromie &gt; Reklamy alebo Google &gt; Reklamy.</li>
+<li><strong>Nastavenia Google.</strong> Ak máte účet Google, prispôsobenie môžete spravovať na stránke <a href="https://myadcenter.google.com/">https://myadcenter.google.com/</a>.</li>
+</ul>
+<p>Ak prispôsobené reklamy neprijmete, reklamy uvidíte aj naďalej, budú však neprispôsobené alebo obmedzené.</p>
+</section>
+
+<section id="menores">
+<h2>Deti</h2>
+<p>Aplikácia je vhodná pre každý vek a je určená najmä ľuďom, ktorí zbierajú mince. Nie je zameraná na deti do 13 rokov a vedome od nich nezhromažďujeme osobné údaje.</p>
+<p>V Európskom hospodárskom priestore si každá krajina určuje vek od 13 do 16 rokov, od ktorého môže dieťa samo súhlasiť so spracúvaním svojich údajov. Na Slovensku je to 16 rokov (§ 15 ods. 1 zákona č. 18/2018 Z. z. o ochrane osobných údajov). V Spojenom kráľovstve je to 13 rokov (článok 8 UK GDPR) a v ostatných krajinách rozhoduje právo miesta, kde žijete. Pod touto hranicou je potrebný súhlas rodiča alebo iného zákonného zástupcu. Ak ste ešte nedosiahli vek určený tam, kde žijete, neprijímajte správu od spoločnosti Google sami: odmietnite ju alebo sa rozhodnite spoločne.</p>
+<p>Ak si myslíte, že nám osobné údaje poslalo dieťa, napríklad v e-maile, napíšte nám na <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a> a my ich vymažeme.</p>
+</section>
+
+<section id="conservacion">
+<h2 id="retention">Uchovávanie a vymazanie</h2>
+<ul>
+<li><strong>To, čo je vo vašom telefóne,</strong> v ňom zostane, kým to nezmeníte alebo aplikáciu neodinštalujete. Odinštalovaním aplikácie sa vymaže vaša zbierka, nastavenia a odpoveď o reklamách, pokiaľ ich neuchová záloha telefónu. Ak Pro ukončíte, zbierka vám v telefóne zostane.</li>
+<li><strong>Nemáme žiadnu kópiu</strong> vašej zbierky, preto ju nevieme obnoviť.</li>
+<li><strong>Údaje v RevenueCat</strong> sa uchovávajú tak dlho, ako je potrebné na overenie, obnovenie alebo doloženie nákupov, a doklady o nákupe tak dlho, ako vyžadujú daňové a účtovné predpisy. Ak chcete požiadať o ich vymazanie, napíšte nám a uveďte číslo objednávky z potvrdenia; po vymazaní sa možno nákup nebude dať obnoviť. Ak ste nikdy nič nekúpili, nevieme určiť, ktoré údaje sú vaše; odinštalovaním aplikácie sa identifikátor z telefónu vymaže.</li>
+<li><strong>Údaje, ktoré Google zhromažďuje cez AdMob,</strong> sa riadia jeho vlastnými pravidlami: <a href="https://policies.google.com/technologies/retention?hl=sk">https://policies.google.com/technologies/retention?hl=sk</a>.</li>
+<li><strong>E-maily</strong> uchovávame najviac 24 mesiacov, a ak nás o to požiadate, aj kratšie.</li>
+</ul>
+</section>
+
+<section id="rgpd">
+<h2>Vaše práva a ochrana údajov</h2>
+<p>V Európskom hospodárskom priestore platí nariadenie (EÚ) 2016/679 (GDPR) spolu so zákonom o ochrane údajov vašej krajiny: na Slovensku je to zákon č. 18/2018 Z. z. o ochrane osobných údajov. V ostatných krajinách platí právo miesta, kde žijete: pozrite „<a href="#paises">Mimo Európskeho hospodárskeho priestoru</a>“.</p>
+
+<h3 id="responsable">Prevádzkovateľ</h3>
+<p>DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA, Estr. João Ducim 12, Jardim Jamaica, Santo André – SP, 09185-000, Brazília, <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a>. RevenueCat spracúva údaje o nákupoch v našom mene. Google je samostatným prevádzkovateľom údajov, ktoré zhromažďuje svojím SDK; my zodpovedáme za to, že sme ho do aplikácie zabudovali, a za to, že vás požiadame o súhlas tam, kde je potrebný. Prevádzkovateľmi pri platbách sú Apple a Google.</p>
+
+<h3 id="finalidades">Účely a právne základy</h3>
+<ul>
+<li><strong>Prispôsobené reklamy a ukladanie alebo čítanie informácií vo vašom telefóne na reklamné účely:</strong> váš súhlas v Európskom hospodárskom priestore, Spojenom kráľovstve a Švajčiarsku (čl. 6 ods. 1 písm. a) GDPR a vnútroštátne predpisy, ktorými sa vykonáva čl. 5 ods. 3 smernice 2002/58/ES, na Slovensku § 109 ods. 8 zákona č. 452/2021 Z. z. o elektronických komunikáciách). Odvolať ho môžete kedykoľvek.</li>
+<li><strong>Neprispôsobené reklamy, meranie a predchádzanie podvodom:</strong> náš oprávnený záujem financovať bezplatnú verziu a chrániť aplikáciu (čl. 6 ods. 1 písm. f) GDPR).</li>
+<li><strong>Overenie, aktivácia a obnovenie nákupov:</strong> plnenie zmluvy (čl. 6 ods. 1 písm. b) GDPR) a pri overení po otvorení aplikácie náš oprávnený záujem vedieť, či je čo aktivovať (čl. 6 ods. 1 písm. f) GDPR).</li>
+<li><strong>Uchovávanie dokladov o nákupe:</strong> náš oprávnený záujem dodržiavať daňové a účtovné predpisy, ktoré sa na nás vzťahujú, a obhajovať svoje práva (čl. 6 ods. 1 písm. f) GDPR).</li>
+<li><strong>Odpovede na vaše e-maily:</strong> náš oprávnený záujem odpovedať vám (čl. 6 ods. 1 písm. f) GDPR).</li>
+<li><strong>Údaje, ktoré sú iba vo vašom telefóne:</strong> k nám sa nedostanú a ich uloženie je nevyhnutné na službu, o ktorú žiadate.</li>
+</ul>
+<p>V Spojenom kráľovstve sú právne základy rovnaké, v tých istých článkoch UK GDPR, a súhlas s ukladaním alebo čítaním informácií vo vašom telefóne vyžaduje článok 6 predpisu Privacy and Electronic Communications (EC Directive) Regulations 2003. Mimo Európskeho hospodárskeho priestoru a Spojeného kráľovstva používame údaje na tie isté účely v medziach, ktoré dovoľuje právo miesta, kde žijete.</p>
+<p>Osobné údaje nám nemusíte poskytnúť: aplikácia funguje bez účtu. Neprijímame automatizované rozhodnutia, ktoré by vás významne ovplyvňovali.</p>
+
+<h3 id="destinatarios">Kto údaje dostáva</h3>
+<p>Google a reklamné spoločnosti, s ktorými spolupracuje (ak sa zobrazí správa so žiadosťou o súhlas, uvádza ich); RevenueCat, Inc. (Spojené štáty); Apple a Google pri platbách; a my pri e-mailoch, ktoré nám pošlete. Vaše údaje nepredávame za peniaze ani ich nedávame nikomu inému, pokiaľ to nevyžaduje zákon.</p>
+
+<h3 id="transferencias">Prenosy do iných krajín</h3>
+<p>Google a RevenueCat môžu údaje spracúvať v Spojených štátoch a v ďalších krajinách, kde k nim môžu mať podľa tamojších zákonov prístup súdy a úrady. Podľa toho, čo zverejňujú, to pri údajoch z Európskeho hospodárskeho priestoru, Spojeného kráľovstva a Švajčiarska robia na základe štandardných zmluvných doložiek Európskej komisie upravených pre Spojené kráľovstvo a Švajčiarsko; na základe rámca ochrany osobných údajov medzi EÚ a USA (Data Privacy Framework), jeho rozšírenia pre Spojené kráľovstvo a rámca medzi Švajčiarskom a USA; alebo na základe oboch systémov. Ak nám napíšete, vaša správa príde k nám do Brazílie, kde sídlime.</p>
+
+<h3 id="derechos">Vaše práva</h3>
+<p>V Európskom hospodárskom priestore a v Spojenom kráľovstve môžete požiadať o prístup k svojim údajom, o ich opravu, vymazanie, obmedzenie spracúvania a prenosnosť, namietať proti spracúvaniu založenému na našom oprávnenom záujme a kedykoľvek odvolať svoj súhlas bez toho, aby to malo vplyv na to, čo sa udialo predtým.</p>
+<p>Napíšte na <a href="mailto:suporte@dakasa.me?subject=Ochrana%20%C3%BAdajov">suporte@dakasa.me</a> s predmetom „Ochrana údajov“ a uveďte, ktoré právo si chcete uplatniť. Máme zvyčajne iba vaše e-maily a údaje, ktoré v našom mene uchováva RevenueCat; aby sme ich našli, uveďte číslo objednávky z potvrdenia. Pomôžeme vám aj obrátiť sa na Google. Odpovieme do jedného mesiaca; ak je žiadosť zložitá, lehota sa môže predĺžiť o ďalšie dva, čo by sme vám oznámili ešte v prvom mesiaci. Ak právo miesta, kde žijete, stanovuje kratšie lehoty, dodržíme ich. Je to bezplatné. Ak máme odôvodnené pochybnosti o vašej totožnosti, môžeme vás požiadať o ďalšie informácie.</p>
+
+<h3 id="paises">Mimo Európskeho hospodárskeho priestoru</h3>
+<ul>
+<li><strong>Spojené kráľovstvo.</strong> Máte práva, ktoré sme práve uviedli, podľa UK GDPR a zákona Data Protection Act 2018.</li>
+<li><strong>Švajčiarsko.</strong> Spolkový zákon o ochrane údajov (FADP) vám umožňuje opýtať sa, či o vás spracúvame údaje a ktoré, dať ich opraviť alebo vymazať, namietať proti ich spracúvaniu a v prípadoch stanovených zákonom ich dostať v bežne používanom elektronickom formáte.</li>
+<li><strong>Kanada.</strong> Zákon Personal Information Protection and Electronic Documents Act (PIPEDA) alebo zákon vašej provincie, napríklad quebecký zákon o ochrane osobných informácií v súkromnom sektore, vám umožňuje opýtať sa, aké informácie o vás máme, ako ich používame a komu boli sprístupnené, dať ich opraviť a odvolať svoj súhlas v medziach zákona. Osobu zodpovednú za ochranu osobných informácií v spoločnosti DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA zastihnete na <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a>.</li>
+<li><strong>Spojené štáty.</strong> Ak má váš štát zákon o ochrane súkromia spotrebiteľov, ako napríklad Kalifornia, môžete mať právo vedieť, aké osobné informácie sa o vás zhromažďujú, a dostať ich kópiu, opraviť ich, vymazať ich, odmietnuť ich predaj alebo zdieľanie a cielenú reklamu a nebyť za uplatnenie týchto práv znevýhodnení. Osobné informácie nepredávame za peniaze, niektoré z týchto zákonov však môžu považovať za „predaj“, „zdieľanie“ alebo „cielenú reklamu“ to, že Google dostáva identifikátory vášho telefónu, vašu IP adresu a vašu aktivitu, aby mohol reklamy zobrazovať a merať. Časť „<a href="#opciones">Súhlas a voľby pri reklamách</a>“ hovorí, ako to obmedziť a ako to odmietnuť tam, kde Google túto voľbu ponúka. Osobné informácie nikoho mladšieho ako 16 rokov vedome nepredávame ani nezdieľame. V pojmoch týchto zákonov sa zhromažďujú identifikátory, sieťová aktivita, približná poloha a, ak niečo kúpite, obchodné informácie: časti „<a href="#admob">Reklamy Google AdMob</a>“ a „<a href="#compras">Nákupy</a>“ hovoria, na čo slúžia a kto ich dostáva. Ak žiadosť zamietneme, odpovedzte na našu správu a my ju preskúmame znova.</li>
+<li><strong>Austrália.</strong> Tam, kde platí zákon Privacy Act 1988, môžete požiadať o prístup k osobným informáciám, ktoré o vás máme, a o ich opravu.</li>
+<li><strong>Japonsko.</strong> Podľa zákona o ochrane osobných informácií (APPI) sa nás môžete opýtať, na čo používame osobné údaje, ktoré o vás máme, požiadať o ich sprístupnenie vrátane záznamov o tom, čo sa poskytlo tretím stranám, a požiadať o ich opravu, doplnenie alebo vymazanie, ak nie sú správne. V prípadoch, ktoré určuje zákon, môžete tiež žiadať, aby sme ich prestali používať, odstránili ich alebo ich prestali poskytovať tretím stranám. Tieto žiadosti sú bezplatné.</li>
+</ul>
+<p>Ak si chcete tieto práva uplatniť, napíšte nám tak, ako vysvetľuje časť „<a href="#derechos">Vaše práva</a>“. Právo miesta, kde žijete, vám môže dávať ďalšie a tieto zásady ich neobmedzujú.</p>
+<h3 id="aepd">Sťažnosti orgánu na ochranu údajov</h3>
+<p>Ak si myslíte, že s vašimi údajmi nezaobchádzame správne, môžete podať sťažnosť orgánu na ochranu údajov tej krajiny Európskeho hospodárskeho priestoru, kde žijete alebo pracujete. Na Slovensku je to Úrad na ochranu osobných údajov Slovenskej republiky (<a href="https://dataprotection.gov.sk/">dataprotection.gov.sk</a>). Európsky výbor pre ochranu údajov má <a href="https://www.edpb.europa.eu/about-edpb/our-members_sk">zoznam pre všetky krajiny</a>.</p>
+<p>Mimo Európskeho hospodárskeho priestoru môžete podať sťažnosť v Spojenom kráľovstve úradu Information Commission (ICO, <a href="https://ico.org.uk/make-a-complaint/">ico.org.uk</a>), vo Švajčiarsku spolkovému povereníkovi pre ochranu údajov a informácie (FDPIC, <a href="https://www.edoeb.admin.ch/en">www.edoeb.admin.ch</a>), v Kanade úradu Office of the Privacy Commissioner of Canada (<a href="https://www.priv.gc.ca/en/">www.priv.gc.ca</a>) alebo v Quebecu komisii Commission d’accès à l’information (<a href="https://www.cai.gouv.qc.ca/">www.cai.gouv.qc.ca</a>) a v Austrálii úradu Office of the Australian Information Commissioner (OAIC, <a href="https://www.oaic.gov.au/">www.oaic.gov.au</a>). V Spojených štátoch sa môžete obrátiť na generálneho prokurátora svojho štátu. V Japonsku sa môžete obrátiť na Komisiu na ochranu osobných informácií (PPC, <a href="https://www.ppc.go.jp/en/">www.ppc.go.jp</a>) a v ostatných krajinách na orgán, ktorý tam zodpovedá za ochranu údajov, ak taký existuje.</p>
+<p>Ak chcete, napíšte najprv nám, aby sme to mohli skúsiť vyriešiť. Austrálsky úrad to od vás vyžaduje.</p>
+</section>
+
+<section id="seguridad">
+<h2>Bezpečnosť</h2>
+<p>To, čo je uložené vo vašom telefóne, chráni zabezpečenie samotného telefónu. Podľa spoločnosti Google sa údaje z jej SDK pri prenose šifrujú a SDK RevenueCat používa šifrované pripojenie (HTTPS). Žiadny spôsob nie je úplne bezpečný.</p>
+</section>
+
+<section id="cambios">
+<h2>Zmeny týchto zásad</h2>
+<p>Ak ich zmeníme, novú verziu s dátumom zverejníme tu. Ak pôjde o dôležitú zmenu, spomenieme ju aj v poznámkach k verzii aplikácie a tam, kde to vyžaduje zákon, vás znova požiadame o súhlas.</p>
+</section>
+
+<section id="contacto">
+<h2>Kontakt</h2>
+<address>
+<strong>DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</strong><br>
+Estr. João Ducim 12, Jardim Jamaica<br>
+Santo André – SP, 09185-000<br>
+Brazília<br>
+E-mail: <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a>
+</address>
+</section>
+</main>
+
+<footer>
+<nav class="linguas" aria-label="Jazyk">
+<p><a href="../privacy-policy.html" lang="en" hreflang="en">English</a>
+<a href="../da/privacy-policy.html" lang="da" hreflang="da">Dansk</a>
+<a href="../de/privacy-policy.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../et/privacy-policy.html" lang="et" hreflang="et">Eesti</a>
+<a href="../es/privacy-policy.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/privacy-policy.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hr/privacy-policy.html" lang="hr" hreflang="hr">Hrvatski</a>
+<a href="../it/privacy-policy.html" lang="it" hreflang="it">Italiano</a>
+<a href="../lv/privacy-policy.html" lang="lv" hreflang="lv">Latviešu</a>
+<a href="../lt/privacy-policy.html" lang="lt" hreflang="lt">Lietuvių</a>
+<a href="../nl/privacy-policy.html" lang="nl" hreflang="nl">Nederlands</a>
+<a href="../nb/privacy-policy.html" lang="nb" hreflang="nb">Norsk</a>
+<a href="../pt/privacy-policy.html" lang="pt" hreflang="pt">Português</a>
+<b lang="sk">Slovenčina</b>
+<a href="../sl/privacy-policy.html" lang="sl" hreflang="sl">Slovenščina</a>
+<a href="../fi/privacy-policy.html" lang="fi" hreflang="fi">Suomi</a>
+<a href="../sv/privacy-policy.html" lang="sv" hreflang="sv">Svenska</a>
+<a href="../el/privacy-policy.html" lang="el" hreflang="el">Ελληνικά</a>
+<a href="../bg/privacy-policy.html" lang="bg" hreflang="bg">Български</a>
+<a href="../ja/privacy-policy.html" lang="ja" hreflang="ja">日本語</a></p>
+</nav>
+<p><a href="index.html">Pomoc</a> <a href="privacy-policy.html">Zásady ochrany súkromia</a> <a href="terms-of-use.html">Podmienky používania</a> <a href="https://dakasa-app-store.github.io/">Web vydavateľa</a></p>
+<p>© 2026 DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</p>
+</footer>
+</body>
+</html>
