@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="iOS 및 Android용 양궁 점수 기록: Featherow의 개인정보 처리방침. 게시자: DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA.">
+<title>개인정보 처리방침 – 양궁 점수 기록: Featherow</title>
+<meta name="theme-color" content="#F1F3F6">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDI0IDEwMjQiPjxyZWN0IHdpZHRoPSIxMDI0IiBoZWlnaHQ9IjEwMjQiIHJ4PSIyMjAiIGZpbGw9IiMxNjE4MUQiLz48cGF0aCBkPSJNNDc5LjE1IDUyNC42NEw1NDQuODUgNDU4LjkzTDI5Mi4xNCAzOTUuNzVMMjI2LjQ0IDQ2MS40NloiIGZpbGw9IiNGRkM2MjkiLz48cGF0aCBkPSJNNDk5LjM2IDU0NC44NUw1NjUuMDcgNDc5LjE1TDYyOC4yNSA3MzEuODZMNTYyLjU0IDc5Ny41NloiIGZpbGw9IiNGRkM2MjkiLz48cGF0aCBkPSJNNTYwLjAxIDQ0My43N0w2MjUuNzIgMzc4LjA2TDQyNy42IDMyOC41M0wzNjEuODkgMzk0LjI0WiIgZmlsbD0iI0RCMzEyNyIvPjxwYXRoIGQ9Ik01ODAuMjMgNDYzLjk5TDY0NS45NCAzOTguMjhMNjk1LjQ3IDU5Ni40TDYyOS43NiA2NjIuMTFaIiBmaWxsPSIjREIzMTI3Ii8+PHBhdGggZD0iTTY0MC44OCAzNjIuOUw3MDYuNTkgMjk3LjJMNTY3LjA5IDI2Mi4zMkw1MDEuMzkgMzI4LjAzWiIgZmlsbD0iIzQ1QjRFRSIvPjxwYXRoIGQ9Ik02NjEuMSAzODMuMTJMNzI2LjggMzE3LjQxTDc2MS42OCA0NTYuOTFMNjk1Ljk3IDUyMi42MVoiIGZpbGw9IiM0NUI0RUUiLz48L3N2Zz4=">
+<style>
+/* Archery Score Log: Featherow: colors of the design (src/cores.ts): paper, carbon and a darker blue for links. */
+:root {
+  color-scheme: light;
+  --fundo: #F1F3F6;
+  --fundo-marca: #FFFFFF;
+  --cartao: #FFFFFF;
+  --borda: #DCE0E6;
+  --texto: #16181D;
+  --texto-2: #4E5561;
+  --link: #1B5FA8;
+  --marcador: #7C8491;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; background: var(--fundo); color: var(--texto); font: 1.0625rem/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; overflow-wrap: break-word; }
+.marca { border-bottom: 1px solid var(--borda); background: var(--fundo-marca); }
+.marca a { display: flex; align-items: center; gap: .75rem; max-width: 44rem; margin: 0 auto; padding: .875rem 1.25rem; color: var(--texto); text-decoration: none; font-weight: 600; letter-spacing: .01em; }
+.marca a:hover span, .marca a:focus-visible span { text-decoration: underline; text-underline-offset: 3px; }
+.icone { display: block; flex: none; width: 40px; height: 40px; border-radius: 9px; box-shadow: 0 0 0 1px var(--borda); }
+.icone-grande { display: block; width: 88px; height: 88px; border-radius: 20px; box-shadow: 0 0 0 1px var(--borda); margin: 2rem 0 0; }
+header, main, footer { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
+main header { padding: 0; }
+h1 { font-size: 1.875rem; line-height: 1.2; margin: 1.75rem 0 .75rem; letter-spacing: -.01em; }
+h2 { font-size: 1.3rem; line-height: 1.3; margin: 2.5rem 0 .75rem; padding-top: 1.25rem; border-top: 1px solid var(--borda); }
+h3 { font-size: 1.05rem; line-height: 1.4; margin: 1.5rem 0 .4rem; }
+p, ul, ol { margin: 0 0 1rem; }
+ul, ol { padding-left: 1.4rem; }
+li { margin: 0 0 .5rem; }
+li::marker { color: var(--marcador); }
+a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 3px; overflow-wrap: anywhere; }
+a:hover, a:focus-visible { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; border-radius: 2px; }
+b, strong { font-weight: 600; color: var(--texto); }
+sup { line-height: 0; }
+.lead { font-size: 1.15rem; }
+.muted, .meta { color: var(--texto-2); }
+.card, nav.toc, address { background: var(--cartao); border: 1px solid var(--borda); border-radius: 12px; padding: 1rem 1.25rem; margin: 0 0 1rem; font-style: normal; }
+.card > :last-child, nav.toc > :last-child, address > :last-child { margin-bottom: 0; }
+nav.toc { margin: 1.5rem 0; }
+nav.toc h2 { margin: 0 0 .5rem; padding: 0; border: 0; font-size: 1rem; }
+nav.toc ol { margin: 0; padding-left: 1.25rem; }
+nav.toc li { margin: 0 0 .25rem; }
+footer { margin-top: 2.5rem; padding-top: 1rem; padding-bottom: 2.5rem; border-top: 1px solid var(--borda); color: var(--texto-2); font-size: .95rem; }
+footer a { margin-right: 1rem; }
+.linguas b { margin-right: 1rem; }
+</style>
+</head>
+<body>
+<div class="marca"><a href="index.html"><svg class="icone" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><rect width="1024" height="1024" fill="#16181D"/><path d="M479.15 524.64L544.85 458.93L292.14 395.75L226.44 461.46Z" fill="#FFC629"/><path d="M499.36 544.85L565.07 479.15L628.25 731.86L562.54 797.56Z" fill="#FFC629"/><path d="M560.01 443.77L625.72 378.06L427.6 328.53L361.89 394.24Z" fill="#DB3127"/><path d="M580.23 463.99L645.94 398.28L695.47 596.4L629.76 662.11Z" fill="#DB3127"/><path d="M640.88 362.9L706.59 297.2L567.09 262.32L501.39 328.03Z" fill="#45B4EE"/><path d="M661.1 383.12L726.8 317.41L761.68 456.91L695.97 522.61Z" fill="#45B4EE"/></svg><span>양궁 점수 기록: Featherow</span></a></div>
+<main>
+<header>
+<h1>양궁 점수 기록: Featherow 개인정보 처리방침</h1>
+<p class="meta"><strong>시행일:</strong> 2026년 12월 25일</p>
+</header>
+
+<p>본 처리방침은 iOS 및 Android용 앱 양궁 점수 기록: Featherow(이하 “앱”, 휴대폰에는 Featherow로 표시)가 정보를 어떻게 다루는지 설명합니다. 앱은 각 스토어에서 제공되는 국가의 App Store와 Google Play에서 브라질의 유한책임회사인 DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA(이하 “당사”)가 제공합니다.</p>
+
+<nav class="toc" aria-labelledby="toc">
+<h2 id="toc">목차</h2>
+<ol>
+<li><a href="#summary">요약</a></li>
+<li><a href="#phone">휴대폰에 저장되는 정보</a></li>
+<li><a href="#collection">당사가 수집하는 정보</a></li>
+<li><a href="#admob">Google AdMob 광고</a></li>
+<li><a href="#purchases">구매</a></li>
+<li><a href="#choices">동의와 광고 선택</a></li>
+<li><a href="#children">아동</a></li>
+<li><a href="#keeping">보유와 삭제</a></li>
+<li><a href="#gdpr">이용자의 권리와 개인정보 보호</a></li>
+<li><a href="#security">보안</a></li>
+<li><a href="#changes">처리방침의 변경</a></li>
+<li><a href="#contact">연락처</a></li>
+</ol>
+</nav>
+
+<section id="summary">
+<h2>요약</h2>
+<ul>
+<li>계정도 가입 절차도 없습니다. 당사는 앱을 위한 서버를 두지 않으며 이용자의 라운드를 받지 않습니다.</li>
+<li>라운드, 활, 사이트 마크, 설정은 휴대폰에만 저장됩니다.</li>
+<li>연습 알림을 켜면 앱이 휴대폰 안에서 예약합니다. 당사는 어떠한 알림 식별자도 받지 않습니다.</li>
+<li>당사는 자체 분석 도구나 비정상 종료 보고 도구를 사용하지 않습니다.</li>
+<li>무료 버전에는 Google AdMob 광고가 표시됩니다. Google은 광고를 표시하고 측정하기 위해 휴대폰과 앱 사용에 관한 일부 데이터를 수집합니다. 유럽경제지역, 영국, 스위스에서는 Google 메시지가 개인 맞춤 광고와 휴대폰에 정보를 저장하는 것에 대한 동의를 요청합니다. iPhone에서 앱은 Apple이 정의하는 의미의 추적을 하지 않습니다. Featherow Pro 또는 “광고 제거”를 이용하면 앱은 광고를 더 이상 요청하지 않습니다.</li>
+<li>구매는 Apple 또는 Google을 통해 이루어집니다. 앱은 열릴 때 이름이나 계정과 연결되지 않은 임의의 식별자를 사용해 RevenueCat에서 구매 내역을 확인합니다.</li>
+<li>이용자는 유럽경제지역의 GDPR이 정한 권리 등 거주지 법률이 부여하는 권리를 가지며, 그곳의 개인정보 보호 담당 기관에 불만을 제기할 수 있습니다.</li>
+</ul>
+</section>
+
+<section id="phone">
+<h2>휴대폰에 저장되는 정보</h2>
+<p>앱은 시스템이 앱마다 따로 마련한 공간에 다음 정보를 저장합니다.</p>
+<ul>
+<li><strong>기록:</strong> 라운드(화살마다의 점수와 위치, 날짜, 활, 메모 포함), 활, 사이트 마크, 목표.</li>
+<li><strong>설정:</strong> 언어, 단위, 선호하는 점수 입력 방식, 그리고 알림을 켠 경우 알림 요일과 시간. 처음 실행할 때 앱은 휴대폰의 언어와 지역을 바탕으로 언어와 단위를 제안하며, 위치 정보는 사용하지 않습니다.</li>
+<li><strong>사용 빈도:</strong> 앱을 연 날의 수, 그리고 Pro 안내와 리뷰 요청을 이미 표시했는지 여부. 같은 안내를 반복하지 않기 위한 정보입니다.</li>
+<li><strong>구매 상태:</strong> 앱이 인터넷 없이도 작동하도록 저장하는 Pro 또는 “광고 제거”의 활성화 여부. RevenueCat SDK도 이용자의 임의 식별자와 구매 내역 사본을 저장합니다.</li>
+</ul>
+<p>RevenueCat SDK가 RevenueCat에 보내는 정보(“<a href="#purchases">구매</a>” 참고)를 제외하면 이 정보는 휴대폰 밖으로 나가지 않으며, 당사는 이를 볼 수도 복구할 수도 없습니다.</p>
+<p>휴대폰이 iCloud나 Google 계정으로 앱을 백업하는 경우 그 백업에 이 정보가 포함될 수 있습니다. 백업은 Apple 또는 Google이 각자의 약관에 따라 관리합니다.</p>
+<p><strong>PDF 기록지.</strong> 휴대폰에서 만들어지며 이용자가 선택한 앱, 프린터 또는 사람에게만 전달됩니다.</p>
+<p><strong>알림.</strong> 이용자가 켤 때까지 꺼져 있습니다. 휴대폰 자체에서 일주일에 최대 두 번 울리며, 앱이나 휴대폰 설정에서 끌 수 있습니다.</p>
+<p id="email"><strong>문의.</strong> 이메일을 보내면 당사는 이용자의 이메일 주소와 이용자가 적은 내용을 받습니다. 답변에만 사용하며 최대 24개월간 보관합니다.</p>
+</section>
+
+<section id="collection">
+<h2>당사가 수집하는 정보</h2>
+<p>당사는 앱에서 개인정보를 직접 받거나 저장하지 않으며, 금전을 받고 데이터를 판매하지 않습니다. 앱에는 휴대폰에서 데이터를 수집하는 다른 회사의 서비스 두 가지, 즉 Google AdMob과 RevenueCat이 포함되어 있습니다. 수집이 앱 안에서 이루어지기 때문에 App Store와 Google Play의 앱 정보에는 앱이 수집하는 것으로 표시됩니다. 당사가 AdMob에서 받는 것은 국가별 광고 조회수처럼 이용자를 식별하지 않는 집계 보고서뿐입니다.</p>
+</section>
+
+<section id="admob">
+<h2>Google AdMob 광고</h2>
+<p>앱은 광고를 표시하기 위해 Google 모바일 광고 SDK(AdMob)를, 동의 메시지를 위해 IAB Europe의 TCF 프레임워크를 따르는 Google User Messaging Platform(UMP) SDK를 사용합니다. Google이 공개한 정보에 따르면, 앱이 광고를 요청하거나 표시할 때 SDK는 다음 정보를 수집해 Google에 보냅니다.</p>
+<ul>
+<li><strong>IP 주소.</strong> 대략적인 위치를 추정하는 데 사용될 수 있습니다.</li>
+<li><strong>앱과의 상호작용.</strong> 앱 실행, 탭, 조회한 광고 등입니다.</li>
+<li><strong>진단 데이터.</strong> 성능과 비정상 종료 등입니다.</li>
+<li><strong>기기 식별자.</strong> Android에서는 광고 ID, 앱 세트 ID 및 해당하는 경우 그 밖의 식별자입니다. iOS에서는 하나의 앱 또는 하나의 게시자로 한정된 식별자입니다. 광고 식별자(IDFA)는 이용자가 추적을 허용한 경우에만 전송되며, 이 앱은 추적 허용을 요청하지 않습니다.</li>
+<li><strong>광고 데이터.</strong> 이용자가 본 광고 등입니다.</li>
+</ul>
+<p>Google은 이 정보를 광고 표시, 측정, 통계 제공, 부정행위 방지에 사용합니다. Android에서는 거주지와 이용자의 선택에 따라 광고가 개인 맞춤(이 앱과 다른 앱 및 웹사이트에서의 활동 기반)으로 표시되거나 개인 맞춤이 아닌 형태(이 앱과 대략적인 위치 등 맥락 기반)로 표시될 수 있습니다.</p>
+<p>iPhone에서 앱은 추적 허용을 요청하지 않으며 Google에 개인 맞춤이 아닌 광고만 요청합니다. Google은 맥락에 따라 광고를 고르며, 같은 광고가 표시되는 횟수를 제한하고 광고를 집계하고 부정행위를 방지하기 위해 기기의 데이터를 사용할 수 있습니다. 광고를 통한 설치를 집계하기 위해 Google은 이용자를 식별하지 않는 Apple의 SKAdNetwork를 사용할 수 있습니다.</p>
+<p>Google의 추가 정보:</p>
+<ul>
+<li>개인정보처리방침: <a href="https://policies.google.com/privacy?hl=ko">https://policies.google.com/privacy?hl=ko</a></li>
+<li>Google 서비스를 사용하는 앱의 데이터를 Google이 사용하는 방법: <a href="https://policies.google.com/technologies/partner-sites?hl=ko">https://policies.google.com/technologies/partner-sites?hl=ko</a></li>
+<li>Android의 SDK 데이터: <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">https://developers.google.com/admob/android/privacy/play-data-disclosure</a></li>
+<li>iOS의 SDK 데이터: <a href="https://developers.google.com/admob/ios/privacy/data-disclosure">https://developers.google.com/admob/ios/privacy/data-disclosure</a></li>
+</ul>
+<p>앱에 포함된 광고 서비스는 Google뿐입니다. Google은 광고를 채우기 위해 다른 회사와 협력할 수 있으며, 광고가 그 회사의 서버에서 로드될 수 있습니다. 동의 메시지가 표시되는 곳에서는 그 메시지에 회사 목록이 포함됩니다. Google의 데이터 사용에는 Google의 개인정보처리방침과 게시자와의 계약이 적용되며, 이 계약은 본 처리방침과 같거나 그 이상의 보호를 요구합니다.</p>
+</section>
+
+<section id="purchases">
+<h2>구매</h2>
+<p>Featherow Pro(월간 또는 연간 구독)와 “광고 제거”(한 번만 결제)는 App Store와 Google Play에서 판매됩니다. 결제는 Apple 또는 Google이 처리하며, 당사는 이용자의 카드, 이름, 계정을 볼 수 없습니다.</p>
+<p>구매한 상품을 활성화하고 다른 휴대폰에서 복원하기 위해 앱은 RevenueCat, Inc.를 사용하며, 이 회사는 당사를 대신해 개인정보를 처리하는 수탁자(프로세서)입니다. 앱을 열거나 구매 또는 복원할 때 RevenueCat의 SDK는 다음 정보를 RevenueCat에 보냅니다.</p>
+<ul>
+<li><strong>임의의 식별자.</strong> 휴대폰에서 생성되며 이름, 이메일, 계정과 연결되지 않습니다.</li>
+<li><strong>iPhone에서는 공급업체 식별자(IDFV).</strong> Apple이 한 기기에서 같은 게시자의 모든 앱에 부여하는 식별자입니다. 광고 식별자가 아닙니다.</li>
+<li><strong>구매 내역.</strong> 상품, 가격과 통화, 거래 식별자, 구매, 갱신, 체험, 해지 날짜입니다. 변경 사항은 Apple과 Google도 RevenueCat에 알립니다.</li>
+<li><strong>기술 데이터.</strong> 앱과 시스템의 버전, 스토어 국가, IP 주소 등이며, RevenueCat은 IP 주소로 이용자의 국가를 파악할 수 있습니다.</li>
+</ul>
+<p>당사는 이 정보를 이용자가 결제한 상품을 제공하고 복원하며, 결제 관련 문의를 해결하고, 집계된 판매 보고서를 확인하는 데에만 사용합니다. RevenueCat은 이 정보를 광고 표시에 사용하지 않으며, 당사와의 계약에 따라 본 처리방침과 같거나 그 이상의 수준으로 정보를 보호해야 합니다. RevenueCat의 개인정보 처리방침: <a href="https://www.revenuecat.com/privacy/">https://www.revenuecat.com/privacy/</a></p>
+<p>플랜, 무료 체험, 갱신, 청약철회권에 관한 내용은 <a href="terms-of-use.html">이용약관</a>에 있습니다.</p>
+</section>
+
+<section id="choices">
+<h2>동의와 광고 선택</h2>
+<ul>
+<li><strong>동의 메시지.</strong> 유럽경제지역, 영국, 스위스에서는 법률 또는 Google의 자체 규정에 따라 개인 맞춤 광고와 광고 목적으로 휴대폰에 정보를 저장하거나 읽는 것에 이용자의 동의가 필요합니다. 앱은 첫 광고 전에, 그리고 응답을 갱신해야 할 때 다시 Google 메시지를 표시합니다. UMP SDK는 이용자의 응답을 휴대폰에 저장합니다.</li>
+<li><strong>그 밖의 국가.</strong> 앱은 보통 이 메시지를 표시하지 않으며, Android에서는 사전에 묻지 않고 개인 맞춤 광고가 표시될 수 있습니다. 아래에 설명하는 광고 ID와 Google 설정으로 이를 제한할 수 있습니다. 소비자 개인정보 보호법이 있는 미국의 주에서 Google이 데이터의 판매 또는 공유에 관한 선택을 제공하는 경우, 그 선택은 <strong>설정 &gt; 광고 개인정보 설정</strong>에 있습니다.</li>
+<li><strong>응답 변경 또는 철회.</strong> <strong>설정 &gt; 광고 개인정보 설정</strong>을 탭하세요. 이 항목은 거주지에 선택할 수 있는 사항이 있는 경우 앱이 광고를 표시하는 동안 나타납니다. 동의를 철회해도 그 전에 이루어진 처리에는 영향이 없습니다.</li>
+<li><strong>iPhone에서의 추적.</strong> 앱은 추적 허용을 요청하지 않으며, 앱과 Google 모두 IDFA에 접근하지 않습니다.</li>
+<li><strong>Android의 광고 ID.</strong> 휴대폰 설정의 개인 정보 보호 &gt; 광고 또는 Google &gt; 광고에서 재설정하거나 삭제할 수 있습니다.</li>
+<li><strong>Google 설정.</strong> Google 계정이 있으면 <a href="https://myadcenter.google.com/">https://myadcenter.google.com/</a>에서 개인 맞춤 설정을 관리할 수 있습니다.</li>
+</ul>
+<p>개인 맞춤 광고에 동의하지 않아도 광고는 표시되지만, 개인 맞춤이 아닌 광고 또는 제한적인 광고로 표시됩니다.</p>
+</section>
+
+<section id="children">
+<h2>아동</h2>
+<p>앱은 모든 연령에 적합하며 주로 스포츠로 양궁을 하는 사람을 위한 것입니다. 13세 미만 아동을 대상으로 하지 않으며, 당사는 이들의 개인정보를 고의로 수집하지 않습니다.</p>
+<p>유럽경제지역에서는 아동이 자신의 개인정보 처리에 스스로 동의할 수 있는 연령을 국가마다 13세에서 16세 사이로 정합니다. 아일랜드에서는 16세(Data Protection Act 2018 제31조)입니다. 영국에서는 13세(UK GDPR 제8조)이며, 그 밖의 국가에서는 거주지 법률이 정합니다. 그 연령 미만이면 친권자 또는 후견인의 동의가 필요합니다. 거주지에서 정한 연령 미만이라면 Google 메시지에 혼자 동의하지 말고 거부하거나 보호자와 함께 결정하세요.</p>
+<p>아동이 이메일 등으로 당사에 개인정보를 보냈다고 생각되면 <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a>로 알려 주세요. 해당 정보를 삭제하겠습니다.</p>
+</section>
+
+<section id="keeping">
+<h2 id="retention">보유와 삭제</h2>
+<ul>
+<li><strong>휴대폰에 있는 정보</strong>는 이용자가 변경하거나 삭제하거나 앱을 제거할 때까지 휴대폰에 남습니다. 한 번에 모두 삭제하려면 <strong>설정 &gt; Featherow 정보 &gt; 내 데이터 모두 삭제</strong>를 탭하세요. 앱을 제거하면 휴대폰의 백업에 남아 있지 않는 한 기록, 설정, 광고에 관한 응답이 삭제됩니다. Pro를 그만두어도 라운드는 휴대폰에 남습니다.</li>
+<li><strong>당사에는 이용자 기록의 사본이 없으므로</strong> 복구할 수 없습니다.</li>
+<li><strong>RevenueCat 데이터</strong>는 구매를 확인, 복원 또는 증빙하는 데 필요한 기간 동안, 구매 증빙은 세무 및 회계 규정이 요구하는 기간 동안 보관됩니다. 삭제를 요청하려면 영수증의 주문 번호와 함께 문의해 주세요. 삭제하면 구매를 복원하지 못할 수 있습니다. 구매한 적이 없다면 당사는 어느 데이터가 이용자의 것인지 알 수 없습니다. 앱을 제거하면 휴대폰에서 식별자가 삭제됩니다.</li>
+<li><strong>Google이 AdMob을 통해 수집하는 데이터</strong>에는 Google의 자체 규정이 적용됩니다: <a href="https://policies.google.com/technologies/retention?hl=ko">https://policies.google.com/technologies/retention?hl=ko</a>.</li>
+<li><strong>이메일</strong>은 최대 24개월간 보관하며, 요청하면 더 일찍 삭제합니다.</li>
+</ul>
+</section>
+
+<section id="gdpr">
+<h2>이용자의 권리와 개인정보 보호</h2>
+<p>유럽경제지역에서는 규정 (EU) 2016/679(일반 개인정보 보호법, GDPR)와 함께 해당 국가의 개인정보 보호법이 적용됩니다. 예를 들어 아일랜드에서는 Data Protection Act 2018이 적용됩니다. 그 밖의 국가에서는 거주지 법률이 적용됩니다. “<a href="#countries">유럽경제지역 외의 국가</a>”를 참고하세요.</p>
+
+<h3 id="controller">개인정보처리자(컨트롤러)</h3>
+<p>DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA, Estr. João Ducim 12, Jardim Jamaica, Santo André – SP, 09185-000, 브라질, <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a>. RevenueCat은 당사를 대신해 구매 데이터를 처리합니다. Google은 자사 SDK로 수집하는 데이터에 대한 별도의 개인정보처리자이며, 당사는 그 SDK를 앱에 포함한 것과 필요한 경우 이용자의 동의를 요청하는 것에 책임이 있습니다. 결제에 관해서는 Apple과 Google이 개인정보처리자입니다.</p>
+
+<h3 id="purposes">처리 목적과 법적 근거</h3>
+<ul>
+<li><strong>개인 맞춤 광고, 그리고 광고를 위해 휴대폰에 정보를 저장하거나 읽는 것:</strong> 유럽경제지역, 영국, 스위스에서는 이용자의 동의(GDPR 제6조 제1항 (a)호, 그리고 지침 2002/58/EC 제5조 제3항을 이행하는 각국 규정, 예를 들어 아일랜드의 ePrivacy Regulations, S.I. No. 336/2011 제5조). 동의는 언제든지 철회할 수 있습니다.</li>
+<li><strong>개인 맞춤이 아닌 광고, 측정, 부정행위 방지:</strong> 무료 버전을 유지하고 앱을 보호하는 당사의 정당한 이익(GDPR 제6조 제1항 (f)호).</li>
+<li><strong>구매의 확인, 활성화, 복원:</strong> 계약의 이행(GDPR 제6조 제1항 (b)호), 그리고 앱을 열 때의 확인에 대해서는 활성화할 것이 있는지 알아야 하는 당사의 정당한 이익(GDPR 제6조 제1항 (f)호).</li>
+<li><strong>구매 증빙의 보관:</strong> 당사에 적용되는 세무 및 회계 규정을 준수하고 당사의 권리를 방어하는 정당한 이익(GDPR 제6조 제1항 (f)호).</li>
+<li><strong>이메일 답변:</strong> 이용자에게 답변하는 당사의 정당한 이익(GDPR 제6조 제1항 (f)호).</li>
+<li><strong>휴대폰에만 있는 데이터:</strong> 당사에 전달되지 않으며, 이용자가 요청한 서비스를 제공하기 위해 저장이 필요합니다.</li>
+</ul>
+<p>영국에서도 법적 근거는 같으며 UK GDPR의 같은 조항에 있습니다. 휴대폰에 정보를 저장하거나 읽는 것에 대한 동의는 Privacy and Electronic Communications (EC Directive) Regulations 2003 제6조에 따라 필요합니다. 유럽경제지역과 영국 외의 국가에서는 거주지 법률이 허용하는 범위에서 같은 목적으로 데이터를 사용합니다.</p>
+<p>이용자는 당사에 개인정보를 제공할 의무가 없으며, 앱은 계정 없이 작동합니다. 당사는 이용자에게 중대한 영향을 미치는 자동화된 결정을 하지 않습니다.</p>
+
+<h3 id="recipients">데이터를 받는 자</h3>
+<p>Google과 그 협력 광고 회사(동의 메시지가 표시되는 곳에서는 메시지에 목록이 있음), RevenueCat, Inc.(미국), 결제와 관련하여 Apple과 Google, 그리고 이용자가 보내는 이메일과 관련하여 당사입니다. 당사는 금전을 받고 이용자의 데이터를 판매하지 않으며, 법률이 요구하는 경우를 제외하고 그 밖의 누구에게도 제공하지 않습니다.</p>
+
+<h3 id="transfers">국외 이전</h3>
+<p>Google과 RevenueCat은 미국과 그 밖의 국가에서 데이터를 처리할 수 있으며, 그곳의 법원과 당국은 자국 법률에 따라 데이터에 접근할 수 있습니다. 두 회사가 공개한 바에 따르면 유럽경제지역, 영국, 스위스의 데이터는 영국과 스위스에 맞게 조정된 유럽연합 집행위원회의 표준계약조항, EU-미국 데이터 프라이버시 프레임워크와 그 영국 확장 및 스위스-미국 프레임워크, 또는 이 두 체계 모두에 따라 처리됩니다. 이용자가 당사에 문의하면 그 메시지는 당사가 있는 브라질로 전달됩니다.</p>
+
+<h3 id="rights">이용자의 권리</h3>
+<p>유럽경제지역과 영국에서 이용자는 자신의 데이터에 대한 열람, 정정, 삭제, 처리 제한, 이동을 요구하고, 당사의 정당한 이익에 근거한 처리에 반대하며, 언제든지 동의를 철회할 수 있습니다. 철회는 그 전에 이루어진 처리에 영향을 주지 않습니다.</p>
+<p>제목을 “개인정보 보호”로 하여 <a href="mailto:suporte@dakasa.me?subject=%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EB%B3%B4%ED%98%B8">suporte@dakasa.me</a>로 이메일을 보내고 어떤 권리를 행사하려는지 알려 주세요. 당사가 가진 것은 보통 이용자의 이메일과 RevenueCat이 당사를 대신해 저장하는 데이터뿐입니다. 해당 데이터를 찾을 수 있도록 영수증의 주문 번호를 알려 주세요. Google에 연락하는 것도 도와드립니다. 당사는 1개월 이내에 답변하며, 요청이 복잡하면 2개월을 더 연장할 수 있고 이 경우 첫 1개월 안에 알려 드립니다. 거주지 법률이 더 짧은 기한을 정하고 있으면 그 기한을 지킵니다. 비용은 없습니다. 신원에 합리적인 의심이 있는 경우 추가 정보를 요청할 수 있습니다.</p>
+
+<h3 id="countries">유럽경제지역 외의 국가</h3>
+<ul>
+<li><strong>영국.</strong> UK GDPR과 Data Protection Act 2018에 따라 위에 열거한 권리를 가집니다.</li>
+<li><strong>스위스.</strong> 연방 데이터 보호법(FADP)에 따라 당사가 이용자에 관한 데이터를 처리하는지와 어떤 데이터를 처리하는지 묻고, 정정 또는 삭제를 요구하고, 처리에 반대하며, 법률이 정한 경우 일반적으로 사용되는 전자 형식으로 데이터를 받을 수 있습니다.</li>
+<li><strong>캐나다.</strong> 개인정보 보호 및 전자문서법(PIPEDA) 또는 퀘벡주의 민간 부문 개인정보 보호에 관한 법률과 같은 거주 주의 법률에 따라, 당사가 보유한 이용자의 정보와 그 사용 방법, 누구에게 공개되었는지를 묻고, 정정을 요구하고, 법률의 범위에서 동의를 철회할 수 있습니다. DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA의 개인정보 보호책임자에게는 <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a>로 연락할 수 있습니다.</li>
+<li><strong>미국.</strong> 캘리포니아주처럼 거주하는 주에 소비자 개인정보 보호법이 있는 경우, 이용자는 자신에 관해 어떤 개인정보가 수집되는지 알고 그 사본을 받을 권리, 정정할 권리, 삭제할 권리, 판매 또는 공유와 타깃 광고를 거부할 권리, 이러한 권리를 행사했다는 이유로 불이익을 받지 않을 권리를 가질 수 있습니다. 당사는 금전을 받고 개인정보를 판매하지 않지만, Google이 광고를 표시하고 측정하기 위해 휴대폰의 식별자, IP 주소, 활동 정보를 받는 것을 일부 법률은 “판매”, “공유” 또는 “타깃 광고”로 볼 수 있습니다. 이를 제한하는 방법과 Google이 선택을 제공하는 곳에서 거부하는 방법은 “<a href="#choices">동의와 광고 선택</a>”에 있습니다. 당사는 16세 미만인 사람의 개인정보를 고의로 판매하거나 공유하지 않습니다. 이들 법률의 용어로 수집되는 정보는 식별자, 네트워크 활동, 대략적인 위치, 그리고 구매한 경우 상업적 정보입니다. 사용 목적과 받는 자는 “<a href="#admob">Google AdMob 광고</a>”와 “<a href="#purchases">구매</a>”에 있습니다. 당사가 요청을 거절한 경우 당사의 메시지에 회신하면 다시 검토합니다.</li>
+<li><strong>호주.</strong> Privacy Act 1988이 적용되는 경우 당사가 보유한 이용자의 개인정보에 대한 열람과 정정을 요구할 수 있습니다.</li>
+<li><strong>일본.</strong> 개인정보의 보호에 관한 법률(APPI)에 따라 당사가 보유한 이용자의 개인정보를 어떤 목적으로 사용하는지 묻고, 제3자 제공 기록을 포함한 공개를 요구하며, 정확하지 않은 경우 정정, 추가 또는 삭제를 요구할 수 있습니다. 법률이 정한 경우 사용 중지, 소거 또는 제3자 제공 중지도 요구할 수 있습니다. 당사는 이러한 요청에 비용을 청구하지 않습니다.</li>
+<li><strong>대한민국.</strong> 개인정보 보호법에 따라 당사가 보유한 이용자의 개인정보에 대한 열람, 정정 또는 삭제, 처리정지를 요구하고 동의를 철회할 수 있습니다.</li>
+<li><strong>멕시코.</strong> 민간 당사자가 보유한 개인정보의 보호에 관한 연방법에 따라 접근, 정정, 취소, 반대의 권리(ARCO 권리)를 가지며, 동의를 철회하고 데이터 사용의 제한을 요구할 수 있습니다.</li>
+<li><strong>인도.</strong> Digital Personal Data Protection Act, 2023이 적용되는 경우 당사가 처리하는 이용자의 개인정보에 대한 요약을 요구하고, 정정, 보완 또는 삭제를 요구하고, 동의를 철회하고, 이용자를 대신해 권리를 행사할 사람을 지정하고, 당사에 불만을 제기할 수 있습니다.</li>
+<li><strong>그 밖의 모든 국가.</strong> 거주지에 개인정보 보호법이 있는 경우 그 법률이 부여하는 권리를 가집니다.</li>
+</ul>
+<p>이러한 권리를 행사하려면 “<a href="#rights">이용자의 권리</a>”에서 설명한 대로 문의해 주세요. 거주지 법률이 다른 권리를 부여할 수 있으며, 본 처리방침은 이를 제한하지 않습니다.</p>
+<h3 id="complaints">개인정보 보호 기관에 불만 제기</h3>
+<p>당사가 데이터를 적절하게 다루지 않는다고 생각되면 거주하거나 근무하는 유럽경제지역 국가의 개인정보 보호 기관에 불만을 제기할 수 있습니다. 아일랜드에서는 데이터 보호 위원회(Data Protection Commission, <a href="https://www.dataprotection.ie/">www.dataprotection.ie</a>)입니다. 유럽 데이터 보호 이사회(EDPB)에 <a href="https://www.edpb.europa.eu/about-edpb/our-members_en">모든 국가의 기관 목록</a>이 있습니다.</p>
+<p>유럽경제지역 외의 국가에서는 다음 기관에 불만을 제기할 수 있습니다. 영국은 정보위원회(Information Commission, ICO, <a href="https://ico.org.uk/make-a-complaint/">ico.org.uk</a>), 스위스는 연방 데이터 보호 및 정보 위원(FDPIC, <a href="https://www.edoeb.admin.ch/en">www.edoeb.admin.ch</a>), 캐나다는 개인정보 보호 위원실(Office of the Privacy Commissioner of Canada, <a href="https://www.priv.gc.ca/en/">www.priv.gc.ca</a>) 또는 퀘벡주의 경우 정보접근위원회(Commission d’accès à l’information, <a href="https://www.cai.gouv.qc.ca/">www.cai.gouv.qc.ca</a>), 호주는 정보위원실(OAIC, <a href="https://www.oaic.gov.au/">www.oaic.gov.au</a>)입니다. 미국에서는 거주하는 주의 법무장관에게 연락할 수 있습니다. 일본에서는 개인정보보호위원회(PPC, <a href="https://www.ppc.go.jp/en/">www.ppc.go.jp</a>), 대한민국에서는 개인정보보호위원회(PIPC, <a href="https://www.pipc.go.kr/">www.pipc.go.kr</a>), 멕시코에서는 반부패·굿거버넌스부(Secretaría Anticorrupción y Buen Gobierno, <a href="https://www.gob.mx/buengobierno">www.gob.mx/buengobierno</a>), 그 밖의 국가에서는 개인정보 보호를 담당하는 기관이 있는 경우 그 기관에 연락할 수 있습니다.</p>
+<p>원한다면 먼저 당사에 문의해 주세요. 해결할 수 있도록 노력하겠습니다. 호주 기관은 먼저 당사에 문의할 것을 요구합니다.</p>
+</section>
+
+<section id="security">
+<h2>보안</h2>
+<p>휴대폰에 저장된 정보는 휴대폰 자체의 보안 기능으로 보호됩니다. Google에 따르면 Google SDK의 데이터는 전송 중에 암호화되며, RevenueCat SDK는 암호화된 연결(HTTPS)을 사용합니다. 완전히 안전한 방법은 없습니다.</p>
+</section>
+
+<section id="changes">
+<h2>처리방침의 변경</h2>
+<p>처리방침을 변경하면 새 버전을 날짜와 함께 이 페이지에 게시합니다. 중요한 변경인 경우 앱의 업데이트 정보에도 알리며, 법률이 요구하는 경우 다시 동의를 요청합니다.</p>
+</section>
+
+<section id="contact">
+<h2>연락처</h2>
+<address>
+<strong>DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</strong><br>
+Estr. João Ducim 12, Jardim Jamaica<br>
+Santo André – SP, 09185-000<br>
+브라질<br>
+이메일: <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a>
+</address>
+</section>
+</main>
+
+<footer>
+<nav class="linguas" aria-label="언어">
+<p><a href="../privacy-policy.html" lang="en" hreflang="en">English</a>
+<a href="../de/privacy-policy.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/privacy-policy.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/privacy-policy.html" lang="fr" hreflang="fr">Français</a>
+<a href="../ja/privacy-policy.html" lang="ja" hreflang="ja">日本語</a>
+<b lang="ko">한국어</b></p>
+</nav>
+<p><a href="index.html">도움말</a> <a href="privacy-policy.html">개인정보 처리방침</a> <a href="terms-of-use.html">이용약관</a> <a href="https://dakasa-app-store.github.io/">게시자 웹사이트</a></p>
+<p>© 2026 DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</p>
+</footer>
+</body>
+</html>

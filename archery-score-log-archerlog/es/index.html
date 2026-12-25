@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es-ES">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Ayuda de Tiro con Arco: Featherow para iPhone y Android. Escríbenos, restaura tus compras, gestiona o cancela Featherow Pro y mira cómo funcionan las rondas y los niveles.">
+<title>Ayuda – Tiro con Arco: Featherow</title>
+<meta name="theme-color" content="#F1F3F6">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDI0IDEwMjQiPjxyZWN0IHdpZHRoPSIxMDI0IiBoZWlnaHQ9IjEwMjQiIHJ4PSIyMjAiIGZpbGw9IiMxNjE4MUQiLz48cGF0aCBkPSJNNDc5LjE1IDUyNC42NEw1NDQuODUgNDU4LjkzTDI5Mi4xNCAzOTUuNzVMMjI2LjQ0IDQ2MS40NloiIGZpbGw9IiNGRkM2MjkiLz48cGF0aCBkPSJNNDk5LjM2IDU0NC44NUw1NjUuMDcgNDc5LjE1TDYyOC4yNSA3MzEuODZMNTYyLjU0IDc5Ny41NloiIGZpbGw9IiNGRkM2MjkiLz48cGF0aCBkPSJNNTYwLjAxIDQ0My43N0w2MjUuNzIgMzc4LjA2TDQyNy42IDMyOC41M0wzNjEuODkgMzk0LjI0WiIgZmlsbD0iI0RCMzEyNyIvPjxwYXRoIGQ9Ik01ODAuMjMgNDYzLjk5TDY0NS45NCAzOTguMjhMNjk1LjQ3IDU5Ni40TDYyOS43NiA2NjIuMTFaIiBmaWxsPSIjREIzMTI3Ii8+PHBhdGggZD0iTTY0MC44OCAzNjIuOUw3MDYuNTkgMjk3LjJMNTY3LjA5IDI2Mi4zMkw1MDEuMzkgMzI4LjAzWiIgZmlsbD0iIzQ1QjRFRSIvPjxwYXRoIGQ9Ik02NjEuMSAzODMuMTJMNzI2LjggMzE3LjQxTDc2MS42OCA0NTYuOTFMNjk1Ljk3IDUyMi42MVoiIGZpbGw9IiM0NUI0RUUiLz48L3N2Zz4=">
+<style>
+/* Archery Score Log: Featherow: colors of the design (src/cores.ts): paper, carbon and a darker blue for links. */
+:root {
+  color-scheme: light;
+  --fundo: #F1F3F6;
+  --fundo-marca: #FFFFFF;
+  --cartao: #FFFFFF;
+  --borda: #DCE0E6;
+  --texto: #16181D;
+  --texto-2: #4E5561;
+  --link: #1B5FA8;
+  --marcador: #7C8491;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; background: var(--fundo); color: var(--texto); font: 1.0625rem/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; overflow-wrap: break-word; }
+.marca { border-bottom: 1px solid var(--borda); background: var(--fundo-marca); }
+.marca a { display: flex; align-items: center; gap: .75rem; max-width: 44rem; margin: 0 auto; padding: .875rem 1.25rem; color: var(--texto); text-decoration: none; font-weight: 600; letter-spacing: .01em; }
+.marca a:hover span, .marca a:focus-visible span { text-decoration: underline; text-underline-offset: 3px; }
+.icone { display: block; flex: none; width: 40px; height: 40px; border-radius: 9px; box-shadow: 0 0 0 1px var(--borda); }
+.icone-grande { display: block; width: 88px; height: 88px; border-radius: 20px; box-shadow: 0 0 0 1px var(--borda); margin: 2rem 0 0; }
+header, main, footer { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
+main header { padding: 0; }
+h1 { font-size: 1.875rem; line-height: 1.2; margin: 1.75rem 0 .75rem; letter-spacing: -.01em; }
+h2 { font-size: 1.3rem; line-height: 1.3; margin: 2.5rem 0 .75rem; padding-top: 1.25rem; border-top: 1px solid var(--borda); }
+h3 { font-size: 1.05rem; line-height: 1.4; margin: 1.5rem 0 .4rem; }
+p, ul, ol { margin: 0 0 1rem; }
+ul, ol { padding-left: 1.4rem; }
+li { margin: 0 0 .5rem; }
+li::marker { color: var(--marcador); }
+a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 3px; overflow-wrap: anywhere; }
+a:hover, a:focus-visible { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; border-radius: 2px; }
+b, strong { font-weight: 600; color: var(--texto); }
+sup { line-height: 0; }
+.lead { font-size: 1.15rem; }
+.muted, .meta { color: var(--texto-2); }
+.card, nav.toc, address { background: var(--cartao); border: 1px solid var(--borda); border-radius: 12px; padding: 1rem 1.25rem; margin: 0 0 1rem; font-style: normal; }
+.card > :last-child, nav.toc > :last-child, address > :last-child { margin-bottom: 0; }
+nav.toc { margin: 1.5rem 0; }
+nav.toc h2 { margin: 0 0 .5rem; padding: 0; border: 0; font-size: 1rem; }
+nav.toc ol { margin: 0; padding-left: 1.25rem; }
+nav.toc li { margin: 0 0 .25rem; }
+footer { margin-top: 2.5rem; padding-top: 1rem; padding-bottom: 2.5rem; border-top: 1px solid var(--borda); color: var(--texto-2); font-size: .95rem; }
+footer a { margin-right: 1rem; }
+.linguas b { margin-right: 1rem; }
+</style>
+</head>
+<body>
+<div class="marca"><a href="./"><svg class="icone" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><rect width="1024" height="1024" fill="#16181D"/><path d="M479.15 524.64L544.85 458.93L292.14 395.75L226.44 461.46Z" fill="#FFC629"/><path d="M499.36 544.85L565.07 479.15L628.25 731.86L562.54 797.56Z" fill="#FFC629"/><path d="M560.01 443.77L625.72 378.06L427.6 328.53L361.89 394.24Z" fill="#DB3127"/><path d="M580.23 463.99L645.94 398.28L695.47 596.4L629.76 662.11Z" fill="#DB3127"/><path d="M640.88 362.9L706.59 297.2L567.09 262.32L501.39 328.03Z" fill="#45B4EE"/><path d="M661.1 383.12L726.8 317.41L761.68 456.91L695.97 522.61Z" fill="#45B4EE"/></svg><span>Tiro con Arco: Featherow</span></a></div>
+<header>
+<svg class="icone-grande" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><rect width="1024" height="1024" fill="#16181D"/><path d="M479.15 524.64L544.85 458.93L292.14 395.75L226.44 461.46Z" fill="#FFC629"/><path d="M499.36 544.85L565.07 479.15L628.25 731.86L562.54 797.56Z" fill="#FFC629"/><path d="M560.01 443.77L625.72 378.06L427.6 328.53L361.89 394.24Z" fill="#DB3127"/><path d="M580.23 463.99L645.94 398.28L695.47 596.4L629.76 662.11Z" fill="#DB3127"/><path d="M640.88 362.9L706.59 297.2L567.09 262.32L501.39 328.03Z" fill="#45B4EE"/><path d="M661.1 383.12L726.8 317.41L761.68 456.91L695.97 522.61Z" fill="#45B4EE"/></svg>
+<h1>Ayuda de Tiro con Arco: Featherow</h1>
+<p class="lead">El diario de tiro con arco que se abre en una diana: toca donde dio cada flecha, guarda tus marcas de mira y sigue la subida de tu promedio.</p>
+<p class="muted">Tiro con Arco: Featherow es una app para iPhone y Android, disponible en el App Store y en Google Play, en los países donde la ofrece cada tienda. En el teléfono se llama Featherow. La publica DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA.</p>
+</header>
+
+<main>
+<section aria-labelledby="help">
+<h2 id="help">Escríbenos</h2>
+<div class="card">
+<p>Nuestro correo es <a href="mailto:suporte@dakasa.me?subject=Featherow">suporte@dakasa.me</a>.</p>
+<p>En la app, toca <b>Ajustes</b> y después <b>Escríbenos</b>. Se abre tu correo con nuestra dirección y la versión de la app.</p>
+</div>
+<p>Para ayudarte mejor, cuéntanos:</p>
+<ul>
+<li>si usas un iPhone o un teléfono Android;</li>
+<li>la versión de la app, que está en <b>Ajustes &gt; Acerca de Featherow</b>;</li>
+<li>qué estabas haciendo y qué pasó;</li>
+<li>si es por una compra, el número de pedido del recibo del App Store o de Google Play.</li>
+</ul>
+<p>¿Falta una ronda o hay un número mal? Dinos la distancia, las flechas por tanda, el número de tandas y la diana, y dónde se tira así esa ronda.</p>
+</section>
+
+<section aria-labelledby="restore">
+<h2 id="restore">Restaurar tus compras</h2>
+<p>La app no tiene cuentas. Featherow Pro y «Quitar anuncios» van con la cuenta del App Store o de Google Play que los compró. Si has reinstalado la app o cambiado de teléfono, entra en esa misma cuenta en el teléfono y después:</p>
+<ol>
+<li>Abre la app y toca <b>Ajustes</b>.</li>
+<li>Toca <b>Restaurar compras</b>.</li>
+</ol>
+<p>La pantalla de Featherow Pro tiene el mismo botón, con el nombre <b>Restaurar</b>. Las compras no pasan de una tienda a otra: lo comprado en un iPhone no se puede restaurar en un Android, ni al revés.</p>
+<p>Si la app dice que no hay compras, comprueba que el teléfono tiene conexión y que la cuenta es la de la compra. Si sigue igual, escríbenos con el número de pedido del recibo.</p>
+</section>
+
+<section aria-labelledby="subscription">
+<h2 id="subscription">Gestionar o cancelar Featherow Pro</h2>
+<p>Apple o Google cobran y gestionan las suscripciones. Puedes cambiar o cancelar la tuya cuando quieras.</p>
+
+<h3>Desde la app</h3>
+<p>Con la suscripción activa, toca <b>Ajustes</b>, después <b>Featherow Pro</b> y luego <b>Gestionar suscripción</b>. Se abren tus suscripciones del App Store o de Google Play.</p>
+
+<h3>En un iPhone</h3>
+<ol>
+<li>Abre los <b>Ajustes</b> del iPhone y toca tu nombre.</li>
+<li>Toca <b>Suscripciones</b>.</li>
+<li>Toca Featherow Pro y después <b>Cancelar suscripción</b>.</li>
+</ol>
+<p>También puedes abrir directamente <a href="https://apps.apple.com/account/subscriptions">tus suscripciones del App Store</a>.</p>
+
+<h3>En un Android</h3>
+<ol>
+<li>Abre <b>Google Play Store</b>.</li>
+<li>Toca el icono de tu perfil, <b>Pagos y suscripciones</b> y <b>Suscripciones</b>.</li>
+<li>Elige Featherow Pro y toca <b>Cancelar suscripción</b>.</li>
+</ol>
+<p>También puedes abrir directamente <a href="https://play.google.com/store/account/subscriptions">tus suscripciones de Google Play</a>.</p>
+
+<h3>Conviene saber</h3>
+<ul>
+<li>Para que no se cobre el siguiente periodo, cancela antes de que acabe el actual: en el App Store, al menos 24 horas antes; en Google Play, en cualquier momento antes de la renovación. Con la prueba gratis del plan anual es igual.</li>
+<li>Borrar la app no cancela la suscripción.</li>
+<li>Después de cancelar, Pro sigue activo hasta que acaba el periodo pagado o la prueba.</li>
+<li>«Quitar anuncios» es un solo pago, no una suscripción: no hay nada que cancelar.</li>
+<li>Apple y Google gestionan los pagos, los reembolsos y, donde la ley lo prevé, el derecho de desistimiento con sus propias normas. En el App Store, pídelo en <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. En Google Play, mira <a href="https://support.google.com/googleplay/answer/2479637?hl=es">la ayuda sobre reembolsos</a>. Los <a href="terms-of-use.html#withdrawal">términos de uso</a> lo explican con más detalle.</li>
+</ul>
+</section>
+
+<section aria-labelledby="plans">
+<h2 id="plans">Qué es gratis y qué añade Pro</h2>
+<p>Gratis puedes anotar todas las rondas, en la diana o con el teclado, crear tus propias rondas, ponerte metas, escribir notas, añadir todos tus arcos y activar los recordatorios de práctica. La versión gratis muestra tus últimas 10 rondas en el diario, la gráfica y los promedios, guarda 3 marcas de mira y tiene anuncios de Google AdMob. Las rondas anteriores nunca se borran: siguen en tu teléfono.</p>
+<ul>
+<li><b>Featherow Pro</b> es una suscripción mensual o anual. Abre todas las rondas desde la primera, todas tus marcas de mira con una estimación entre dos marcas, los niveles para cada ronda y cada arco y la hoja de puntos en PDF, y quita los anuncios. El plan anual trae 7 días gratis para quien se suscribe por primera vez, si la tienda lo permite.</li>
+<li><b>Quitar anuncios</b> es un solo pago que quita los anuncios y nada más.</li>
+</ul>
+<p>El App Store o Google Play muestran el precio antes de que confirmes. Para ver los planes, toca <b>Ajustes</b> y después <b>Featherow Pro</b>.</p>
+</section>
+
+<section aria-labelledby="questions">
+<h2 id="questions">Preguntas frecuentes</h2>
+<h3>¿Cómo anoto una flecha?</h3>
+<p>Toca la diana donde dio la flecha. Mientras tienes el dedo en la pantalla, una lupa muestra el punto exacto y el valor. También puedes tocar <b>Usar el teclado</b> y anotar los valores. Si te equivocas, toca <b>Deshacer</b>, o toca el valor de la flecha para cambiarlo.</p>
+<h3>¿Qué pasa si cierro la app en mitad de una ronda?</h3>
+<p>No se pierde nada. Cada flecha se guarda en cuanto la anotas, y la ronda te espera en <b>Puntuar</b>.</p>
+<h3>Mi ronda no está en la lista. ¿Qué hago?</h3>
+<p>En <b>Puntuar</b>, toca <b>Cambiar ronda</b> y después <b>Crear tu propia ronda</b>. Elige la distancia, las flechas, las tandas y la diana, y se suma a tu lista.</p>
+<h3>¿Cómo se puntúa una flecha que toca la línea?</h3>
+<p>Vale el anillo más alto. La diana usa el diámetro de flecha de tu arco, que se pone en <b>Ajustes &gt; Arcos</b>. Si tu club o tu competición deciden otra cosa, cambia el valor de la flecha.</p>
+<h3>¿Cómo cambio mis opciones sobre los anuncios?</h3>
+<p>En el Espacio Económico Europeo, el Reino Unido y Suiza, un mensaje de Google te pide que las elijas. Para cambiarlas, toca <b>Ajustes</b> y <b>Privacidad de los anuncios</b>, que aparece si donde vives hay algo que elegir. En Android también puedes borrar el identificador de publicidad en los ajustes del teléfono, en cualquier país. En iPhone los anuncios nunca son personalizados. La <a href="privacy-policy.html#choices">política de privacidad</a> lo explica con detalle.</p>
+</section>
+
+<section aria-labelledby="rounds">
+<h2 id="rounds">Rondas y niveles</h2>
+<p>Los formatos de las rondas son hechos: flechas, tandas, distancia, diana y puntuación máxima. Los comprobamos con las reglas vigentes, y los nombres, las descripciones y los dibujos son nuestros. Los niveles también son nuestros: cada uno es una parte de la puntuación máxima de la ronda.</p>
+<p><b>App independiente. Sin relación, patrocinio ni respaldo de ninguna federación o evento de tiro con arco. Los nombres pertenecen a sus dueños. Los niveles son estimaciones personales, no resultados oficiales.</b></p>
+</section>
+
+<section aria-labelledby="data">
+<h2 id="data">Tus datos</h2>
+<ul>
+<li>Tus rondas, arcos, marcas de mira y ajustes se guardan solo en tu teléfono y en su copia de seguridad. No podemos verlos ni recuperarlos.</li>
+<li>Puedes anotar sin conexión. La app usa internet para los anuncios, para comprobar tus compras y para abrir enlaces.</li>
+<li>La <a href="privacy-policy.html">política de privacidad</a> cuenta qué reciben Google y RevenueCat y cómo ejercer tus derechos.</li>
+</ul>
+</section>
+
+<section aria-labelledby="publisher">
+<h2 id="publisher">Editor</h2>
+<address>
+<b>DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</b><br>
+Estr. João Ducim 12, Jardim Jamaica<br>
+Santo André – SP, 09185-000<br>
+Brasil<br>
+Correo: <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a>
+</address>
+</section>
+</main>
+
+<footer>
+<nav class="linguas" aria-label="Idioma">
+<p><a href="../index.html" lang="en" hreflang="en">English</a>
+<a href="../de/index.html" lang="de" hreflang="de">Deutsch</a>
+<b lang="es">Español</b>
+<a href="../fr/index.html" lang="fr" hreflang="fr">Français</a>
+<a href="../ja/index.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ko/index.html" lang="ko" hreflang="ko">한국어</a></p>
+</nav>
+<p><a href="./">Ayuda</a> <a href="privacy-policy.html">Política de privacidad</a> <a href="terms-of-use.html">Términos de uso</a> <a href="https://dakasa-app-store.github.io/">Web del editor</a></p>
+<p>© 2026 DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</p>
+</footer>
+</body>
+</html>

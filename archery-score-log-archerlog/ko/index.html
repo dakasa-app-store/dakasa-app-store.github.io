@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="iPhone 및 Android용 양궁 점수 기록: Featherow 도움말. 문의, 구매 복원, Featherow Pro 관리 및 해지, 라운드와 레벨의 기준을 안내합니다.">
+<title>도움말 – 양궁 점수 기록: Featherow</title>
+<meta name="theme-color" content="#F1F3F6">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDI0IDEwMjQiPjxyZWN0IHdpZHRoPSIxMDI0IiBoZWlnaHQ9IjEwMjQiIHJ4PSIyMjAiIGZpbGw9IiMxNjE4MUQiLz48cGF0aCBkPSJNNDc5LjE1IDUyNC42NEw1NDQuODUgNDU4LjkzTDI5Mi4xNCAzOTUuNzVMMjI2LjQ0IDQ2MS40NloiIGZpbGw9IiNGRkM2MjkiLz48cGF0aCBkPSJNNDk5LjM2IDU0NC44NUw1NjUuMDcgNDc5LjE1TDYyOC4yNSA3MzEuODZMNTYyLjU0IDc5Ny41NloiIGZpbGw9IiNGRkM2MjkiLz48cGF0aCBkPSJNNTYwLjAxIDQ0My43N0w2MjUuNzIgMzc4LjA2TDQyNy42IDMyOC41M0wzNjEuODkgMzk0LjI0WiIgZmlsbD0iI0RCMzEyNyIvPjxwYXRoIGQ9Ik01ODAuMjMgNDYzLjk5TDY0NS45NCAzOTguMjhMNjk1LjQ3IDU5Ni40TDYyOS43NiA2NjIuMTFaIiBmaWxsPSIjREIzMTI3Ii8+PHBhdGggZD0iTTY0MC44OCAzNjIuOUw3MDYuNTkgMjk3LjJMNTY3LjA5IDI2Mi4zMkw1MDEuMzkgMzI4LjAzWiIgZmlsbD0iIzQ1QjRFRSIvPjxwYXRoIGQ9Ik02NjEuMSAzODMuMTJMNzI2LjggMzE3LjQxTDc2MS42OCA0NTYuOTFMNjk1Ljk3IDUyMi42MVoiIGZpbGw9IiM0NUI0RUUiLz48L3N2Zz4=">
+<style>
+/* Archery Score Log: Featherow: colors of the design (src/cores.ts): paper, carbon and a darker blue for links. */
+:root {
+  color-scheme: light;
+  --fundo: #F1F3F6;
+  --fundo-marca: #FFFFFF;
+  --cartao: #FFFFFF;
+  --borda: #DCE0E6;
+  --texto: #16181D;
+  --texto-2: #4E5561;
+  --link: #1B5FA8;
+  --marcador: #7C8491;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; background: var(--fundo); color: var(--texto); font: 1.0625rem/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; overflow-wrap: break-word; }
+.marca { border-bottom: 1px solid var(--borda); background: var(--fundo-marca); }
+.marca a { display: flex; align-items: center; gap: .75rem; max-width: 44rem; margin: 0 auto; padding: .875rem 1.25rem; color: var(--texto); text-decoration: none; font-weight: 600; letter-spacing: .01em; }
+.marca a:hover span, .marca a:focus-visible span { text-decoration: underline; text-underline-offset: 3px; }
+.icone { display: block; flex: none; width: 40px; height: 40px; border-radius: 9px; box-shadow: 0 0 0 1px var(--borda); }
+.icone-grande { display: block; width: 88px; height: 88px; border-radius: 20px; box-shadow: 0 0 0 1px var(--borda); margin: 2rem 0 0; }
+header, main, footer { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
+main header { padding: 0; }
+h1 { font-size: 1.875rem; line-height: 1.2; margin: 1.75rem 0 .75rem; letter-spacing: -.01em; }
+h2 { font-size: 1.3rem; line-height: 1.3; margin: 2.5rem 0 .75rem; padding-top: 1.25rem; border-top: 1px solid var(--borda); }
+h3 { font-size: 1.05rem; line-height: 1.4; margin: 1.5rem 0 .4rem; }
+p, ul, ol { margin: 0 0 1rem; }
+ul, ol { padding-left: 1.4rem; }
+li { margin: 0 0 .5rem; }
+li::marker { color: var(--marcador); }
+a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 3px; overflow-wrap: anywhere; }
+a:hover, a:focus-visible { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; border-radius: 2px; }
+b, strong { font-weight: 600; color: var(--texto); }
+sup { line-height: 0; }
+.lead { font-size: 1.15rem; }
+.muted, .meta { color: var(--texto-2); }
+.card, nav.toc, address { background: var(--cartao); border: 1px solid var(--borda); border-radius: 12px; padding: 1rem 1.25rem; margin: 0 0 1rem; font-style: normal; }
+.card > :last-child, nav.toc > :last-child, address > :last-child { margin-bottom: 0; }
+nav.toc { margin: 1.5rem 0; }
+nav.toc h2 { margin: 0 0 .5rem; padding: 0; border: 0; font-size: 1rem; }
+nav.toc ol { margin: 0; padding-left: 1.25rem; }
+nav.toc li { margin: 0 0 .25rem; }
+footer { margin-top: 2.5rem; padding-top: 1rem; padding-bottom: 2.5rem; border-top: 1px solid var(--borda); color: var(--texto-2); font-size: .95rem; }
+footer a { margin-right: 1rem; }
+.linguas b { margin-right: 1rem; }
+</style>
+</head>
+<body>
+<div class="marca"><a href="index.html"><svg class="icone" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><rect width="1024" height="1024" fill="#16181D"/><path d="M479.15 524.64L544.85 458.93L292.14 395.75L226.44 461.46Z" fill="#FFC629"/><path d="M499.36 544.85L565.07 479.15L628.25 731.86L562.54 797.56Z" fill="#FFC629"/><path d="M560.01 443.77L625.72 378.06L427.6 328.53L361.89 394.24Z" fill="#DB3127"/><path d="M580.23 463.99L645.94 398.28L695.47 596.4L629.76 662.11Z" fill="#DB3127"/><path d="M640.88 362.9L706.59 297.2L567.09 262.32L501.39 328.03Z" fill="#45B4EE"/><path d="M661.1 383.12L726.8 317.41L761.68 456.91L695.97 522.61Z" fill="#45B4EE"/></svg><span>양궁 점수 기록: Featherow</span></a></div>
+<header>
+<svg class="icone-grande" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><rect width="1024" height="1024" fill="#16181D"/><path d="M479.15 524.64L544.85 458.93L292.14 395.75L226.44 461.46Z" fill="#FFC629"/><path d="M499.36 544.85L565.07 479.15L628.25 731.86L562.54 797.56Z" fill="#FFC629"/><path d="M560.01 443.77L625.72 378.06L427.6 328.53L361.89 394.24Z" fill="#DB3127"/><path d="M580.23 463.99L645.94 398.28L695.47 596.4L629.76 662.11Z" fill="#DB3127"/><path d="M640.88 362.9L706.59 297.2L567.09 262.32L501.39 328.03Z" fill="#45B4EE"/><path d="M661.1 383.12L726.8 317.41L761.68 456.91L695.97 522.61Z" fill="#45B4EE"/></svg>
+<h1>양궁 점수 기록: Featherow 도움말</h1>
+<p class="lead">표적 화면으로 바로 열리는 양궁 기록 앱입니다. 화살이 맞은 곳을 탭하고, 사이트 마크를 저장하고, 평균이 올라가는 모습을 확인하세요.</p>
+<p class="muted">양궁 점수 기록: Featherow는 iPhone 및 Android용 앱으로, 각 스토어에서 앱이 제공되는 국가의 App Store와 Google Play에서 받을 수 있습니다. 휴대폰에는 Featherow라는 이름으로 표시됩니다. 게시자는 DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA입니다.</p>
+</header>
+
+<main>
+<section aria-labelledby="help">
+<h2 id="help">문의하기</h2>
+<div class="card">
+<p>이메일 주소는 <a href="mailto:suporte@dakasa.me?subject=Featherow">suporte@dakasa.me</a>입니다.</p>
+<p>앱에서 <b>설정</b>을 탭한 다음 <b>문의하기</b>를 탭하세요. 저희 주소와 앱 버전이 입력된 상태로 이메일 앱이 열립니다.</p>
+</div>
+<p>빠르게 도와드릴 수 있도록 다음 내용을 알려 주세요.</p>
+<ul>
+<li>iPhone인지 Android 휴대폰인지</li>
+<li>앱 버전(<b>설정 &gt; Featherow 정보</b>에서 확인)</li>
+<li>무엇을 하고 있었고 어떤 일이 일어났는지</li>
+<li>구매에 관한 문의라면 App Store 또는 Google Play 영수증의 주문 번호</li>
+</ul>
+<p>빠진 라운드가 있거나 숫자가 틀렸나요? 거리, 엔드당 발 수, 엔드 수, 표적지와 함께 어디에서 그렇게 쏘는지 알려 주세요.</p>
+</section>
+
+<section aria-labelledby="restore">
+<h2 id="restore">구매 복원</h2>
+<p>이 앱에는 계정이 없습니다. Featherow Pro와 “광고 제거”는 구매한 App Store 또는 Google Play 계정에 귀속됩니다. 앱을 다시 설치했거나 휴대폰을 바꿨다면 휴대폰에서 같은 계정으로 로그인한 다음 아래 순서를 따르세요.</p>
+<ol>
+<li>앱을 열고 <b>설정</b>을 탭합니다.</li>
+<li><b>구매 복원</b>을 탭합니다.</li>
+</ol>
+<p>Featherow Pro 화면에도 같은 기능의 <b>복원</b> 버튼이 있습니다. 구매 내역은 스토어 사이에 옮겨지지 않습니다. iPhone에서 구매한 것은 Android 휴대폰에서 복원할 수 없고, 그 반대도 마찬가지입니다.</p>
+<p>구매 내역이 없다고 나오면 휴대폰이 인터넷에 연결되어 있는지, 구매할 때 쓴 계정인지 확인하세요. 그래도 되지 않으면 영수증의 주문 번호와 함께 문의해 주세요.</p>
+</section>
+
+<section aria-labelledby="subscription">
+<h2 id="subscription">Featherow Pro 관리 및 해지</h2>
+<p>구독 요금 청구와 관리는 Apple 또는 Google이 합니다. 구독은 언제든지 변경하거나 해지할 수 있습니다.</p>
+
+<h3>앱에서</h3>
+<p>구독 중이라면 <b>설정</b>, <b>Featherow Pro</b>, <b>구독 관리</b>를 차례로 탭하세요. App Store 또는 Google Play의 구독 화면이 열립니다.</p>
+
+<h3>iPhone에서</h3>
+<ol>
+<li>iPhone의 <b>설정</b>을 열고 자신의 이름을 탭합니다.</li>
+<li><b>구독</b>을 탭합니다.</li>
+<li>Featherow Pro를 탭한 다음 <b>구독 취소</b>를 탭합니다.</li>
+</ol>
+<p><a href="https://apps.apple.com/account/subscriptions">App Store 구독</a>으로 바로 이동할 수도 있습니다.</p>
+
+<h3>Android 휴대폰에서</h3>
+<ol>
+<li><b>Google Play 스토어</b>를 엽니다.</li>
+<li>프로필 아이콘, <b>결제 및 정기 결제</b>, <b>정기 결제</b>를 차례로 탭합니다.</li>
+<li>Featherow Pro를 선택하고 <b>정기 결제 취소</b>를 탭합니다.</li>
+</ol>
+<p><a href="https://play.google.com/store/account/subscriptions">Google Play 정기 결제</a>로 바로 이동할 수도 있습니다.</p>
+
+<h3>알아 두세요</h3>
+<ul>
+<li>다음 기간의 요금이 청구되지 않게 하려면 현재 기간이 끝나기 전에 해지하세요. App Store에서는 늦어도 24시간 전까지, Google Play에서는 갱신 전 언제든지 해지하면 됩니다. 연간 플랜의 무료 체험도 마찬가지입니다.</li>
+<li>앱을 삭제해도 구독은 해지되지 않습니다.</li>
+<li>해지한 뒤에도 결제한 기간이나 체험 기간이 끝날 때까지 Pro를 쓸 수 있습니다.</li>
+<li>“광고 제거”는 구독이 아니라 한 번만 결제하는 상품이므로 해지할 것이 없습니다.</li>
+<li>결제와 환불, 그리고 법률에 규정이 있는 경우 청약철회는 Apple과 Google이 각자의 규정에 따라 처리합니다. App Store 구매는 <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>에서 신청하세요. Google Play 구매는 <a href="https://support.google.com/googleplay/answer/2479637?hl=ko">환불 도움말 페이지</a>를 참고하세요. 자세한 내용은 <a href="terms-of-use.html#withdrawal">이용약관</a>에 있습니다.</li>
+</ul>
+</section>
+
+<section aria-labelledby="plans">
+<h2 id="plans">무료 기능과 Pro에서 추가되는 기능</h2>
+<p>무료로 표적이나 키패드에서 모든 라운드를 기록하고, 나만의 라운드를 만들고, 목표를 정하고, 메모를 쓰고, 활을 모두 추가하고, 연습 알림을 켤 수 있습니다. 무료 버전은 기록, 그래프, 평균에 최근 10라운드를 보여 주고, 사이트 마크를 3개까지 저장하며, Google AdMob 광고를 표시합니다. 이전 라운드는 지워지지 않고 휴대폰에 그대로 남습니다.</p>
+<ul>
+<li><b>Featherow Pro</b>는 월간 또는 연간 구독입니다. 첫 라운드부터의 모든 라운드, 모든 사이트 마크와 두 마크 사이의 추정치, 모든 라운드와 활의 레벨, PDF 기록지가 열리고 광고가 없어집니다. 연간 플랜은 스토어가 허용하는 경우 처음 구독하는 분에게 7일 무료 체험을 제공합니다.</li>
+<li><b>광고 제거</b>는 한 번만 결제하는 상품으로, 광고만 없애고 다른 기능은 추가하지 않습니다.</li>
+</ul>
+<p>가격은 결제를 확정하기 전에 App Store 또는 Google Play에 표시됩니다. 플랜을 보려면 <b>설정</b>을 탭한 다음 <b>Featherow Pro</b>를 탭하세요.</p>
+</section>
+
+<section aria-labelledby="questions">
+<h2 id="questions">자주 묻는 질문</h2>
+<h3>화살 점수는 어떻게 기록하나요?</h3>
+<p>표적에서 화살이 맞은 곳을 탭하세요. 손가락을 대고 있는 동안 돋보기에 정확한 위치와 점수가 보입니다. <b>키패드로 입력</b>을 탭해 점수를 직접 입력할 수도 있습니다. 잘못 입력했다면 <b>취소</b>를 탭하거나, 화살의 점수를 탭해 고치세요.</p>
+<h3>라운드 도중에 앱을 닫으면 어떻게 되나요?</h3>
+<p>아무것도 사라지지 않습니다. 화살은 기록하는 즉시 저장되고, 라운드는 <b>점수</b>에 그대로 남아 있습니다.</p>
+<h3>제가 쏘는 라운드가 목록에 없어요. 어떻게 하나요?</h3>
+<p><b>점수</b>에서 <b>라운드 변경</b>을 탭한 다음 <b>나만의 라운드 만들기</b>를 탭하세요. 거리, 발 수, 엔드, 표적지를 정하면 목록에 추가됩니다.</p>
+<h3>선에 닿은 화살은 몇 점인가요?</h3>
+<p>높은 쪽 점수입니다. 표적은 <b>설정 &gt; 활</b>에서 정한 활의 화살 지름으로 판정합니다. 클럽이나 대회의 판정이 다르면 화살의 점수를 바꾸세요.</p>
+<h3>광고 선택은 어떻게 바꾸나요?</h3>
+<p>유럽경제지역, 영국, 스위스에서는 Google 메시지가 선택을 요청합니다. 바꾸려면 <b>설정</b>과 <b>광고 개인정보 설정</b>을 차례로 탭하세요. 이 항목은 거주 지역에 선택할 수 있는 사항이 있을 때 나타납니다. Android에서는 어느 국가에서나 휴대폰 설정에서 광고 ID를 삭제할 수도 있습니다. iPhone에서는 광고가 개인 맞춤으로 표시되지 않습니다. 자세한 내용은 <a href="privacy-policy.html#choices">개인정보 처리방침</a>에 있습니다.</p>
+</section>
+
+<section aria-labelledby="rounds">
+<h2 id="rounds">라운드와 레벨</h2>
+<p>라운드 형식은 발 수, 엔드, 거리, 표적지, 만점이라는 사실 정보입니다. 저희는 이를 현행 규칙과 대조해 확인했으며, 이름과 설명, 그림은 직접 만들었습니다. 레벨도 저희가 만든 것으로, 각 레벨은 라운드 만점에 대한 비율입니다.</p>
+<p><b>독립적으로 만든 앱입니다. 양궁 단체나 대회와 제휴, 후원, 보증 관계가 없습니다. 명칭의 권리는 각 소유자에게 있습니다. 레벨은 개인 추정치이며 공식 기록이 아닙니다.</b></p>
+</section>
+
+<section aria-labelledby="data">
+<h2 id="data">내 데이터</h2>
+<ul>
+<li>라운드, 활, 사이트 마크, 설정은 휴대폰과 그 백업에만 저장됩니다. 저희는 이를 볼 수도 복구할 수도 없습니다.</li>
+<li>점수 기록은 인터넷 없이도 됩니다. 앱은 광고, 구매 확인, 링크 열기에 인터넷을 사용합니다.</li>
+<li>Google과 RevenueCat이 받는 정보와 권리 행사 방법은 <a href="privacy-policy.html">개인정보 처리방침</a>에 있습니다.</li>
+</ul>
+</section>
+
+<section aria-labelledby="publisher">
+<h2 id="publisher">게시자</h2>
+<address>
+<b>DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</b><br>
+Estr. João Ducim 12, Jardim Jamaica<br>
+Santo André – SP, 09185-000<br>
+브라질<br>
+이메일: <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a>
+</address>
+</section>
+</main>
+
+<footer>
+<nav class="linguas" aria-label="언어">
+<p><a href="../index.html" lang="en" hreflang="en">English</a>
+<a href="../de/index.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/index.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/index.html" lang="fr" hreflang="fr">Français</a>
+<a href="../ja/index.html" lang="ja" hreflang="ja">日本語</a>
+<b lang="ko">한국어</b></p>
+</nav>
+<p><a href="index.html">도움말</a> <a href="privacy-policy.html">개인정보 처리방침</a> <a href="terms-of-use.html">이용약관</a> <a href="https://dakasa-app-store.github.io/">게시자 웹사이트</a></p>
+<p>© 2026 DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</p>
+</footer>
+</body>
+</html>
