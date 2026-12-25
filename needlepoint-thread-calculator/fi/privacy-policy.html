@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tietosuojakäytäntö – Kanavatyö: lankalaskuri (Thread Calc)</title>
+<meta name="description" content="DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA:n julkaiseman iOS- ja Android-sovelluksen Kanavatyö: lankalaskuri (Thread Calc) tietosuojakäytäntö.">
+<link rel="icon" type="image/png" href="../icon-180.png">
+<link rel="apple-touch-icon" href="../icon-180.png">
+<link rel="alternate" hreflang="en" href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/privacy-policy.html">
+<link rel="alternate" hreflang="da" href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/da/privacy-policy.html">
+<link rel="alternate" hreflang="de" href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/de/privacy-policy.html">
+<link rel="alternate" hreflang="et" href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/et/privacy-policy.html">
+<link rel="alternate" hreflang="es" href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/es/privacy-policy.html">
+<link rel="alternate" hreflang="fr" href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/fr/privacy-policy.html">
+<link rel="alternate" hreflang="hr" href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/hr/privacy-policy.html">
+<link rel="alternate" hreflang="it" href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/it/privacy-policy.html">
+<link rel="alternate" hreflang="lv" href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/lv/privacy-policy.html">
+<link rel="alternate" hreflang="lt" href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/lt/privacy-policy.html">
+<link rel="alternate" hreflang="nl" href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/nl/privacy-policy.html">
+<link rel="alternate" hreflang="nb" href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/nb/privacy-policy.html">
+<link rel="alternate" hreflang="pt" href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/pt/privacy-policy.html">
+<link rel="alternate" hreflang="sk" href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/sk/privacy-policy.html">
+<link rel="alternate" hreflang="sl" href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/sl/privacy-policy.html">
+<link rel="alternate" hreflang="fi" href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/fi/privacy-policy.html">
+<link rel="alternate" hreflang="sv" href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/sv/privacy-policy.html">
+<link rel="alternate" hreflang="el" href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/el/privacy-policy.html">
+<link rel="alternate" hreflang="bg" href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/bg/privacy-policy.html">
+<link rel="alternate" hreflang="ja" href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/ja/privacy-policy.html">
+<link rel="alternate" hreflang="x-default" href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/privacy-policy.html">
+<meta name="theme-color" content="#B5154F">
+<style>
+@font-face { font-family: "Bricolage Grotesque"; src: url("../fonts/BricolageGrotesque_800ExtraBold.ttf") format("truetype"); font-weight: 800; font-style: normal; font-display: swap; }
+:root { color-scheme: light; --ink: #1E1422; --muted: #5B4F61; --rasp: #B5154F; --rasp-dark: #8C0F3C; --line: #E4DDE2; --field: #F5F1F4; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; background: #FFFFFF; color: var(--ink); font: 1rem/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; overflow-wrap: break-word; }
+.brand { display: flex; align-items: center; gap: .75rem; max-width: 44rem; margin: 0 auto; padding: 1.5rem 1.25rem 0; color: var(--ink); text-decoration: none; }
+.brand img { width: 48px; height: 48px; border-radius: 11px; flex: none; }
+.brand span { font: 800 1.2rem/1.2 "Bricolage Grotesque", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; letter-spacing: -0.01em; }
+body > header, body > main, body > footer { max-width: 44rem; margin: 0 auto; padding-left: 1.25rem; padding-right: 1.25rem; }
+body > header { padding-top: 1.5rem; }
+main { padding-top: .5rem; padding-bottom: 3rem; }
+main header { padding-top: 1.5rem; }
+h1, h2, h3 { font-family: "Bricolage Grotesque", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; font-weight: 800; letter-spacing: -0.01em; }
+h1 { font-size: 2rem; line-height: 1.15; margin: 0 0 .75rem; }
+h2 { font-size: 1.35rem; line-height: 1.25; margin: 2.5rem 0 .75rem; }
+main h2 { padding-top: 1rem; border-top: 1.5px solid var(--ink); }
+h3 { font-size: 1.1rem; line-height: 1.35; margin: 1.5rem 0 .4rem; }
+p, ul, ol, address { margin: 0 0 1rem; }
+ul, ol { padding-left: 1.4rem; }
+li { margin: 0 0 .45rem; }
+a { color: var(--rasp); text-decoration-thickness: 1px; text-underline-offset: 2px; overflow-wrap: anywhere; }
+a:hover, a:focus { color: var(--rasp-dark); text-decoration-thickness: 2px; }
+b, strong { font-weight: 650; }
+.lead { font-size: 1.15rem; }
+.muted, .meta { color: var(--muted); }
+.meta { margin-bottom: 1.25rem; }
+.card, nav.toc, address { background: #FFFFFF; border: 1.5px solid var(--ink); border-radius: 12px; box-shadow: 4px 4px 0 var(--ink); padding: 1rem 1.25rem .25rem; margin: 0 0 1.5rem; }
+address { font-style: normal; padding-bottom: 1rem; }
+nav.toc { padding-bottom: 1rem; }
+nav.toc h2 { margin: 0 0 .5rem; padding: 0; border: 0; font-size: 1.05rem; }
+nav.toc ol { margin: 0; padding-left: 1.25rem; }
+nav.toc li { margin: 0 0 .25rem; }
+pre { background: var(--field); border-radius: 12px; padding: 1rem 1.1rem; margin: 0 0 1.5rem; font: .8rem/1.5 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; white-space: pre-wrap; overflow-wrap: anywhere; }
+footer { color: var(--muted); font-size: .95rem; margin-top: 2.5rem; padding-top: 1rem; padding-bottom: 2.5rem; border-top: 1.5px solid var(--ink); }
+main footer { padding-left: 0; padding-right: 0; }
+</style>
+</head>
+<body>
+<a class="brand" href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/fi/"><img src="../icon-180.png" alt="" width="48" height="48"><span>Thread Calc</span></a>
+<main>
+<header>
+<h1>Kanavatyö: lankalaskuri – tietosuojakäytäntö</h1>
+<p class="meta"><strong>Voimaantulopäivä:</strong> 24. joulukuuta 2026</p>
+</header>
+
+<p>Tässä tietosuojakäytännössä kerrotaan, miten iOS- ja Android-sovellus Kanavatyö: lankalaskuri (aloitusnäytöllä nimellä ”Thread Calc”, jäljempänä ”sovellus”) käsittelee tietoja. Sovelluksen julkaisee App Storessa ja Google Playssa DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA, brasilialainen rajavastuuyhtiö (jäljempänä ”me”).</p>
+
+<nav class="toc" aria-labelledby="toc-title">
+<h2 id="toc-title">Sisällys</h2>
+<ol>
+<li><a href="#summary">Yhteenveto</a></li>
+<li><a href="#on-device">Laitteellesi tallennettavat tiedot</a></li>
+<li><a href="#we-collect">Tiedot, joita keräämme</a></li>
+<li><a href="#admob">Google AdMobin mainonta</a></li>
+<li><a href="#purchases">Ostokset</a></li>
+<li><a href="#choices">Suostumus ja mainosten tietosuojavalinnat</a></li>
+<li><a href="#children">Lapset</a></li>
+<li><a href="#retention">Säilytys ja poistaminen</a></li>
+<li><a href="#us-states">Yhdysvaltojen osavaltioiden mukaiset tietosuojaoikeutesi</a></li>
+<li><a href="#outside-us">Käyttäjät Yhdysvaltojen ulkopuolella</a></li>
+<li><a href="#security">Tietoturva</a></li>
+<li><a href="#changes">Muutokset tähän käytäntöön</a></li>
+<li><a href="#contact">Yhteystiedot</a></li>
+</ol>
+</nav>
+
+<section id="summary">
+<h2>Yhteenveto</h2>
+<ul>
+<li>Tiliä ei ole, eikä mihinkään tarvitse rekisteröityä. Meillä ei ole sovellusta varten palvelimia, emmekä koskaan saa projektejasi.</li>
+<li>Projektisi, mittasi, lankavarastosi ja asetuksesi tallennetaan vain laitteellesi.</li>
+<li>Niissä sovelluksen versioissa, joissa on muistutuksia, ne ovat valinnaisia ja pois päältä, kunnes laitat ne päälle. Puhelimesi ajastaa ne laitteella: meillä ei ole ilmoituspalvelinta, eikä sovellus lähetä ilmoitustunnusta tai muistutusten sisältöä meille eikä kenellekään muulle.</li>
+<li>Emme käytä omia analytiikka- tai kaatumisraportointityökaluja.</li>
+<li>Maksuton versio näyttää mainoksia Google AdMobista. Google kerää joitakin laite- ja käyttötietoja mainosten näyttämistä ja mittaamista varten, kuten alla kuvataan. iPhonessa, iPadissa ja muissa Applen laitteissa sovellus ei seuraa sinua siinä merkityksessä, jossa Apple määrittelee seurannan. Jos ostat Thread Calc Pron tai Poista mainokset -ostoksen, sovellus lakkaa pyytämästä mainoksia.</li>
+<li>Ostokset tehdään Applen tai Googlen kautta. Aina kun sovellus avataan, se tarkistaa RevenueCatilta, mitä olet ostanut. Se käyttää satunnaista tunnusta (ja iPhonessa Applen kehittäjäkohtaista tunnistetta), jota ei ole yhdistetty nimeesi tai tiliisi. RevenueCat saa myös IP-osoitteesi, kuten kohdassa ”<a href="#purchases">Ostokset</a>” kuvataan.</li>
+<li>Kun sovellus näyttää mainoksia ja alueellasi on käytössä tietosuojavalinnat, voit tarkastella niitä milloin tahansa sovelluksessa kohdassa <strong>Tietoja &gt; Mainosten tietosuojavalinnat</strong>. Kun olet ostanut Thread Calc Pron tai Poista mainokset -ostoksen, sovellus ei enää pyydä mainoksia eikä näytä tätä vaihtoehtoa.</li>
+</ul>
+</section>
+
+<section id="on-device">
+<h2>Laitteellesi tallennettavat tiedot</h2>
+<p>Sovellus käyttää käyttöjärjestelmän sovelluksille tarjoamaa tallennustilaa (React Native AsyncStorage) ja säilyttää siinä seuraavat tiedot:</p>
+<ul>
+<li><strong>Tallennetut projektit:</strong> projektien nimet, värien nimet, syöttämäsi mitat (alat, koetilkkujen lankamäärät, vyyhtien pituudet ja lanka, joka sinulla jo on), luettelosta valitsemasi lankalaatu (Thread Calc Pro), lankavaran prosenttiosuus, mittayksiköt ja päivä, jona kutakin projektia on viimeksi päivitetty.</li>
+<li><strong>Palautuskopio</strong> tallennetuista projekteista tai lankavarastosta, joita sovellus ei pystynyt lukemaan. Se säilytetään, jotta tiedot eivät katoa. Palautuskopio pysyy laitteellasi, kunnes poistat sovelluksen.</li>
+<li><strong>Projekti, jota olet tekemässä,</strong> jotta se on tallella, kun palaat.</li>
+<li><strong>Asetukset:</strong> mittayksikkösi, lankavaran prosenttiosuus, sovellukselle valitsemasi kieli sekä se, oletko sulkenut tervetulokortin tai pienentänyt mittausohjeen.</li>
+<li><strong>Lankavarastosi</strong> (Thread Calc Pro): lisäämäsi langat, värien numerot ja määrät.</li>
+<li><strong>Muistutukset</strong> (versioissa, joissa niitä on): oletko laittanut muistutukset päälle ja minkä tyyppiset, milloin muistutuksia on ajastettu ja milloin viimeisimmät on lähetetty, montako niistä on lähetetty kustakin listasta tai tallentamattomasta projektista, ostetuiksi merkitsemäsi listat sekä yksinkertaiset laskurit siitä, miten vastasit ehdotukseen ottaa muistutukset käyttöön ja puhelimen ilmoituslupapyyntöön ja miten olet käyttänyt muistutuksia (esimerkiksi ehdotus näytetty, muistutuksia toimitettu tai avattu, yksi tyyppi tai kaikki muistutukset laitettu päälle tai pois, lista merkitty ostetuksi). Lähetystä odottavat muistutukset teksteineen ovat puhelimesi ilmoitusjärjestelmässä, kunnes ne näytetään tai perutaan. Muistutuksen tekstissä voi olla projektin nimi ja tieto siitä, paljonko lankaa on vielä ostamatta tai montako väriä on vielä kesken. Ilmoitusasetuksistasi riippuen puhelin voi näyttää tekstin lukitulla näytöllä tai pariliitetyssä kellossa. Voit laittaa muistutukset pois päältä sovelluksessa kohdassa <strong>Tietoja &gt; Muistutukset</strong> tai puhelimen asetuksissa.</li>
+<li><strong>Arvostelupyyntö:</strong> ensimmäinen päivä, jona käytit sovellusta, viimeisin päivä, jona näit Pro-tarjouksen, viimeisin päivä, jona näit koko näytön mainoksen, ja sovellusversio, joka viimeksi pyysi arvostelua, jotta sovellus ei pyydä sitä huonolla hetkellä tai kahdesti samassa versiossa.</li>
+<li><strong>Ostosten tila:</strong> onko Pro tai Poista mainokset käytössä, jotta sovellus toimii ilman verkkoyhteyttä eikä näytä mainoksia maksaville käyttäjille. RevenueCatin SDK säilyttää laitteella myös satunnaisen sovelluskäyttäjätunnuksesi ja välimuistissa olevat tiedot ostoksistasi.</li>
+</ul>
+<p>Nämä tiedot pysyvät laitteellasi lukuun ottamatta sitä, mitä RevenueCatin SDK lähettää RevenueCatille ja mikä kuvataan kohdassa ”<a href="#purchases">Ostokset</a>”. Me emme voi nähdä, käyttää tai palauttaa niitä.</p>
+<p>Jos laitteesi varmuuskopioi sovellusten tietoja (esimerkiksi iCloud-varmuuskopiointi iPhonessa tai varmuuskopiointi Google-tilille Androidissa), varmuuskopioissa voi olla näitä tietoja. Apple tai Google käsittelee varmuuskopioita omien ehtojensa ja laitteesi asetusten mukaisesti.</p>
+<p><strong>Listan jakaminen.</strong> Kun napautat <strong>Jaa lista</strong>, sovellus välittää ostoslistasi tekstin puhelimesi jakovalikkoon. Sinä valitset, minne se lähetetään, esimerkiksi viesti-, sähköposti- tai muistiinpanosovellukseen. Sen jälkeen tekstin käsittelystä vastaa se sovellus tai henkilö, jolle jaoit sen.</p>
+<p><strong>PDF-tiedoston tallentaminen</strong> (Thread Calc Pro). Kun napautat <strong>Tallenna PDF-tiedostona</strong>, sovellus luo ostoslistastasi PDF-tiedoston väliaikaiseen tallennustilaansa laitteellasi ja välittää sen puhelimesi jakovalikkoon samalla tavalla kuin Jaa lista -toiminnossa. Sovellus poistaa oman kopionsa, kun seuraavan kerran tallennat PDF-tiedoston tai avaat sovelluksen.</p>
+<p><strong>Yhteydenotto tukeen.</strong> Kun napautat <strong>Ota yhteyttä tukeen</strong>, sähköpostisovelluksesi avautuu, ja osoitteemme on valmiina. Jos kirjoitat meille, saamme sähköpostiosoitteesi ja kaiken, minkä sisällytät viestiin. Käytämme tietoja vain vastataksemme sinulle ja säilytämme niitä enintään 24 kuukautta.</p>
+</section>
+
+<section id="we-collect">
+<h2>Tiedot, joita keräämme</h2>
+<p>Me emme itse vastaanota emmekä tallenna henkilötietoja sovelluksesta, emmekä myy henkilötietoja rahaa vastaan. Sovelluksessa on kaksi kolmannen osapuolen palvelua, jotka keräävät tietoja laitteeltasi: Google AdMob, joka kuvataan seuraavassa osiossa, ja RevenueCat, joka kuvataan kohdassa ”<a href="#purchases">Ostokset</a>”. Koska tietoja kerätään sovelluksen sisällä, App Storen tietosuojatiedoissa ja Google Playn Dataturvallisuus-osiossa ne on ilmoitettu tiedoiksi, joita sovellus kerää. AdMobilta saamme vain koostettuja raportteja, kuten näytettyjen mainosten määrän ja tuotot maittain ja alustoittain. Niistä sinua ei voi tunnistaa.</p>
+</section>
+
+<section id="admob">
+<h2>Google AdMobin mainonta</h2>
+<p>Sovellus käyttää mainosten näyttämiseen Google Mobile Ads SDK:ta (Google AdMob) ja tietosuoja- ja suostumusviestien näyttämiseen silloin, kun ne ovat pakollisia, Googlen User Messaging Platform (UMP) SDK:ta. Molemmat tarjoaa Google.</p>
+<p>Googlen Google Mobile Ads SDK:sta julkaisemien tietojen mukaan SDK kerää ja lähettää Googlelle automaattisesti seuraavat tiedot, kun sovellus pyytää tai näyttää mainoksen:</p>
+<ul>
+<li><strong>IP-osoite,</strong> jonka perusteella voidaan arvioida laitteesi yleinen sijainti.</li>
+<li><strong>Tuotteen käyttö,</strong> kuten sovelluksen käynnistykset, napautukset sekä mainosten ja videoiden katselut.</li>
+<li><strong>Diagnostiikkatiedot,</strong> kuten sovelluksen ja SDK:n suorituskykytiedot ja kaatumislokit.</li>
+<li><strong>Laitetunnisteet.</strong> Androidissa: mainostunnus, sovellusjoukon tunnus (app set ID) ja mahdollisesti muita tunnisteita. iOS:ssä: tunnisteet, jotka on rajattu yhteen sovellukseen tai kehittäjään. iOS:ssä mainostunniste (IDFA) lähetetään vain, jos sallit seurannan, eikä tämä sovellus pyydä siihen lupaa (katso ”<a href="#choices">Seurantalupa iPhonessa</a>”).</li>
+<li><strong>Mainontatiedot,</strong> kuten näkemäsi mainokset.</li>
+</ul>
+<p>Google käyttää näitä tietoja mainosten näyttämiseen, niiden toimivuuden mittaamiseen, analytiikkaan sekä petosten ja väärinkäytösten havaitsemiseen ja estämiseen. Androidissa mainokset voivat sijaintisi ja valintojesi mukaan olla personoituja (perustuvat toimintaasi tässä ja muissa sovelluksissa ja verkkosivustoilla) tai personoimattomia (perustuvat asiayhteyteen, kuten tähän sovellukseen ja yleiseen sijaintiisi). Googlen Androidia koskevien tietojen mukaan nämä tiedot salataan siirron aikana TLS-yhteydellä.</p>
+<p>iPhonessa, iPadissa ja muissa Applen laitteissa sovellus ei seuraa sinua siinä merkityksessä, jossa Apple määrittelee seurannan. Se ei pyydä lupaa seurantaan, joten Google ei saa mainostunnistetta (IDFA). Sovellus pyytää Googlelta vain personoimattomia mainoksia: Google valitsee ne asiayhteyden perusteella, kuten tämän sovelluksen, laitteesi tyypin, kellonajan ja IP-osoitteestasi arvioidun yleisen sijainnin perusteella. Se voi silti käyttää laitetietoja rajoittaakseen sitä, kuinka usein näet saman mainoksen, laskeakseen mainoksia ja estääkseen petoksia. Kun muut mainosyritykset tekevät tarjouksia mainoksen näyttämisestä, Google poistaa IP-osoitteesi ja tunnisteesi niille lähettämästään pyynnöstä (yrityksen palvelimilta latautuva mainos ottaa silti niihin yhteyden laitteeltasi), eivätkä Googlen säännöt salli niiden käyttää pyyntöjä mainosten personointiin tai profiilien luomiseen sinusta. Olemme myös poistaneet käytöstä ensimmäisen osapuolen tunnisteet AdMob-tilillämme, joten AdMob ei käytä Applen kehittäjäkohtaista tunnistetta (IDFV) eikä julkaisijan ensimmäisen osapuolen tunnusta, jonka Google voi luoda sovelluksillemme. Mainosten tuottamien sovellusasennusten laskemiseen Google voi käyttää Applen SKAdNetworkia, joka raportoi tulokset tunnistamatta sinua tai laitettasi.</p>
+<p>Googlen tapa käsitellä näitä tietoja kuvataan näillä sivuilla:</p>
+<ul>
+<li>Googlen tietosuojakäytäntö: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li>
+<li>Miten Google käyttää palvelujamme käyttäviltä sivustoilta ja sovelluksista saatavia tietoja: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a></li>
+<li>Google Mobile Ads SDK:n tiedot Androidille (Google Playn Dataturvallisuus-osio, englanniksi): <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">https://developers.google.com/admob/android/privacy/play-data-disclosure</a></li>
+<li>Google Mobile Ads SDK:n tiedot iOS:lle (App Storen tietosuojatiedot, englanniksi): <a href="https://developers.google.com/admob/ios/privacy/data-disclosure">https://developers.google.com/admob/ios/privacy/data-disclosure</a></li>
+</ul>
+<p>Google on ainoa sovellukseen sisällytetty mainospalvelu. Täyttääkseen mainospyynnöt Google voi tehdä yhteistyötä muiden mainosyritysten kanssa, ja näkemäsi mainos voi latautua niiden palvelimilta. Tietojen jakamista säätelevät Googlen käytännöt ja sen sopimukset näiden kumppanien kanssa. Jos alueellasi näytetään suostumusviesti, siinä luetellaan nämä kumppanit. Googlen tietojen käyttöä säätelevät sen tietosuojakäytäntö ja sen sopimukset sovellusten julkaisijoiden kanssa. Niissä edellytetään, että käyttäjien tietoja suojataan vähintään yhtä hyvin kuin tässä käytännössä kuvataan.</p>
+</section>
+
+<section id="purchases">
+<h2>Ostokset</h2>
+<p>Thread Calc Pro (kuukausi- tai vuositilaus) ja Poista mainokset myydään App Storessa ja Google Playssa. Apple tai Google käsittelee maksun omien ehtojensa ja tietosuojakäytäntöjensä mukaisesti. Me emme koskaan näe korttisi tai pankkitilisi tietoja, nimeäsi emmekä Apple ID:täsi tai Google-tiliäsi.</p>
+<p>Ostostesi avaamiseen ja niiden palauttamiseen toisella laitteella sovellus käyttää RevenueCat, Inc. -yhtiötä, joka on tilausten hallintapalvelu ja toimii palveluntarjoajanamme. Kun sovellus avataan ja kun ostat tai palautat ostoksia, RevenueCatin SDK lähettää RevenueCatille seuraavat tiedot:</p>
+<ul>
+<li><strong>Satunnainen sovelluskäyttäjätunnus,</strong> joka luodaan laitteellasi. Sitä ei ole yhdistetty nimeesi, sähköpostiosoitteeseesi eikä Apple- tai Google-tiliisi.</li>
+<li><strong>iPhonessa kehittäjäkohtainen tunniste (IDFV),</strong> jonka Apple antaa laitteella kaikille saman kehittäjän sovelluksille. Se ei ole mainostunniste (IDFA), ja se vaihtuu, jos poistat kaikki sovelluksemme ja asennat jonkin niistä uudelleen.</li>
+<li><strong>Ostohistoria:</strong> tuote, sen hinta ja valuutta, kaupan tapahtuma- tai ostotunnus sekä ostosten, uusimisten, kokeilujen ja peruutusten päivämäärät. RevenueCat saa myös suoraan Applelta ja Googlelta päivityksiä ostoksistasi, kuten uusimisista, peruutuksista ja hyvityksistä.</li>
+<li><strong>Tekniset tiedot,</strong> joita pyyntöön vastaaminen edellyttää, kuten sovelluksen ja SDK:n versio, käyttöjärjestelmä, kaupan maa ja IP-osoitteesi, jonka RevenueCat saa jokaisen yhteyden mukana ja jonka perusteella se voi arvioida maasi.</li>
+</ul>
+<p>Käytämme näitä tietoja vain tarjotaksemme sen, mistä olet maksanut, palauttaaksemme ostoksia, vastataksemme laskutusta koskeviin kysymyksiin ja nähdäksemme koostettuja myyntiraportteja. RevenueCat käsittelee tietoja puolestamme eikä käytä niitä mainosten näyttämiseen sinulle. Tietojenkäsittelysopimuksemme RevenueCatin kanssa edellyttää, että se suojaa näitä tietoja vähintään yhtä hyvin kuin tässä käytännössä kuvataan. RevenueCatin tietosuojakäytäntö (englanniksi): <a href="https://www.revenuecat.com/privacy/">https://www.revenuecat.com/privacy/</a></p>
+<p><strong>Tilauksen hallinta.</strong> Voit peruuttaa tilauksen tai muuttaa sitä milloin tahansa App Store- tai Google Play -tilisi asetuksissa tai sovelluksessa kohdassa <strong>Tietoja &gt; Hallitse tilausta</strong>. Jotta sinua ei veloiteta uudelleen, peruuta ennen nykyisen jakson päättymistä: App Storessa vähintään 24 tuntia ennen, Google Playssa milloin tahansa ennen uusimispäivää. Hyvitykset käsittelee Apple tai Google omien käytäntöjensä mukaisesti. <a href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/fi/terms-of-use.html">Käyttöehdoissamme</a> kuvataan tilausvaihtoehdot, ilmainen kokeilu ja uusiutuminen.</p>
+</section>
+
+<section id="choices">
+<h2>Suostumus ja mainosten tietosuojavalinnat</h2>
+<ul>
+<li><strong>Tietosuojaviestit.</strong> Kun laki edellyttää valintaasi ennen mainosten lataamista, esimerkiksi Euroopan talousalueella, Yhdistyneessä kuningaskunnassa ja Sveitsissä, sovellus näyttää avattaessa Googlen suostumusviestin. Yhdysvaltojen osavaltioissa, joissa on kuluttajien tietosuojalaki, Googlen viesti henkilötietojen myynnistä tai jakamisesta avautuu käynnistyksen sijasta kohdasta <strong>Tietoja &gt; Mainosten tietosuojavalinnat</strong>. Googlen UMP SDK tallentaa valintasi laitteellesi.</li>
+<li><strong>Muuta valintaasi milloin tahansa.</strong> Avaa sovellus, napauta <strong>Tietoja</strong> (oikeassa yläkulmassa) ja sitten <strong>Mainosten tietosuojavalinnat</strong>. Tämä vaihtoehto näkyy, kun sovellus näyttää mainoksia ja alueellasi on käytössä tietosuojaviesti. Jos ostat Thread Calc Pron tai Poista mainokset -ostoksen, sovellus lakkaa pyytämästä mainoksia eikä enää näytä vaihtoehtoa. Jos Pro päättyy, mainokset ja vaihtoehto palaavat.</li>
+<li><strong>Seurantalupa iPhonessa.</strong> iPhonessa, iPadissa ja muissa Applen laitteissa sovellus ei seuraa sinua siinä merkityksessä, jossa Apple määrittelee seurannan (katso ”<a href="#admob">Google AdMobin mainonta</a>”), joten se ei pyydä lupaa seurata sinua, eikä mainostunniste (IDFA) ole sovelluksen tai Googlen saatavilla.</li>
+<li><strong>Mainostunnus Androidissa.</strong> Voit nollata tai poistaa mainostunnuksesi laitteen asetuksissa (useimmissa laitteissa Asetukset &gt; Yksityisyys &gt; Mainokset tai Asetukset &gt; Google &gt; Mainokset).</li>
+<li><strong>Googlen mainosasetukset.</strong> Jos olet Androidissa kirjautuneena Google-tilille, voit hallita mainosten personointia osoitteessa <a href="https://myadcenter.google.com/">https://myadcenter.google.com/</a>.</li>
+</ul>
+<p>Jos kieltäydyt personoiduista mainoksista, näet silti mainoksia, mutta ne ovat personoimattomia tai rajoitettuja.</p>
+</section>
+
+<section id="children">
+<h2>Lapset</h2>
+<p>Sovellus on suurelle yleisölle tarkoitettu työkalu kanavatöiden tekijöille, eikä sitä ole suunnattu alle 13-vuotiaille lapsille. Emme tietoisesti kerää henkilötietoja alle 13-vuotiailta lapsilta. Jos uskot, että lapsi on lähettänyt meille henkilötietoja, esimerkiksi tukeen lähetetyssä sähköpostissa, ota meihin yhteyttä osoitteessa <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a>, niin poistamme ne.</p>
+</section>
+
+<section id="retention">
+<h2>Säilytys ja poistaminen</h2>
+<ul>
+<li><strong>Laitteellasi olevat projektit, lankavarasto ja asetukset</strong> säilyvät, kunnes poistat ne sovelluksessa (Projektit &gt; Muokkaa &gt; Poista tai Varasto &gt; jokin lanka &gt; Poista) tai poistat koko sovelluksen. Jos Thread Calc Pro päättyy, lankavarastosi pysyy laitteellasi käyttämättömänä, kunnes tilaat Pron uudelleen tai poistat sovelluksen. Sovelluksen poistaminen poistaa laitteeltasi kaiken, mikä luetellaan kohdassa ”<a href="#on-device">Laitteellesi tallennettavat tiedot</a>”, sekä Googlen UMP SDK:n tallentamat mainosten tietosuojavalinnat. Muistutusten asetukset, historia ja laskurit säilyvät, kunnes poistat sovelluksen. Muistutusten laittaminen pois päältä peruu lähetystä odottavat muistutukset mutta säilyttää nämä laskurit. Laitteen varmuuskopioissa voi olla kopioita, kunnes varmuuskopiot vanhenevat tai poistat ne.</li>
+<li><strong>Meillä ei ole kopiota</strong> projekteistasi, joten emme voi palauttaa poistettua projektia.</li>
+<li><strong>RevenueCatin säilyttämiä tietoja</strong> (satunnainen sovelluskäyttäjätunnuksesi, kohdassa ”<a href="#purchases">Ostokset</a>” luetellut laite- ja tekniset tiedot ja mahdollinen ostohistoria) säilytetään niin kauan kuin niitä voidaan tarvita ostosten tarkistamiseen, palauttamiseen tai vahvistamiseen, ja ostotietoja niin kauan kuin vero- ja kirjanpitosäännöt edellyttävät. Jos haluat pyytää tietojen poistamista, lähetä sovelluksesta sähköpostia osoitteeseen <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a> (Tietoja &gt; Ota yhteyttä tukeen) ja kerro App Storen tai Google Playn kuitissa oleva tilausnumero. Näiden tietojen poistaminen voi estää ostoksen palauttamisen. Sovellus ei näytä satunnaista sovelluskäyttäjätunnustaan, joten jos et ole koskaan ostanut mitään, emme voi yhdistää RevenueCatin tietoja sinuun. Sovelluksen poistaminen poistaa tunnuksen laitteeltasi. Apple ja Google säilyttävät omat tietonsa ostoksistasi.</li>
+<li><strong>Tietoja, jotka Google kerää AdMobin kautta,</strong> säilytetään Googlen säilytyskäytännön mukaisesti: <a href="https://policies.google.com/technologies/retention">https://policies.google.com/technologies/retention</a>. Voit hallita niitä edellä kuvatuilla mainosten tietosuojavalinnoilla ja Google-asetuksissasi.</li>
+<li><strong>Tukeen lähetettyjä sähköposteja</strong> säilytetään enintään 24 kuukautta, kuten kohdassa ”Yhteydenotto tukeen” kuvataan, ja ne poistetaan pyynnöstä aiemmin.</li>
+</ul>
+</section>
+
+<section id="us-states">
+<h2>Yhdysvaltojen osavaltioiden mukaiset tietosuojaoikeutesi</h2>
+<p>Asuinpaikastasi riippuen, esimerkiksi Kaliforniassa, Coloradossa, Connecticutissa, Texasissa, Virginiassa ja muissa Yhdysvaltojen osavaltioissa, joissa on kuluttajien tietosuojalaki, sinulla voi olla oikeus:</p>
+<ul>
+<li>tietää, mitä henkilötietoja sinusta kerätään, ja saada niistä kopio</li>
+<li>korjata tai poistaa ne</li>
+<li>kieltää henkilötietojen myynti tai jakaminen, kohdennettu mainonta sekä profilointi, jolla on oikeudellisia tai vastaavalla tavalla merkittäviä vaikutuksia</li>
+<li>siihen, ettei sinua kohdella eri tavalla näiden oikeuksien käyttämisen vuoksi.</li>
+</ul>
+<p><strong>Ilmoitus tietojen keräämisestä (Kalifornia).</strong> Viimeisten 12 kuukauden aikana Google on kerännyt sovelluksen kautta Google Mobile Ads SDK:n avulla seuraaviin luokkiin kuuluvia henkilötietoja: tunnisteet (IP-osoite ja laitetunnisteet, kuten mainostunnus Androidissa ja Applen laitteissa sovelluksiimme rajatut tunnisteet); internetin tai muun sähköisen verkon käyttötiedot (toiminta sovelluksessa ja mainosten parissa); sekä IP-osoitteesta johdettu likimääräinen sijainti. Tietojen lähde on laitteesi. Tarkoitukset ovat mainosten näyttäminen ja mittaaminen, analytiikka ja petosten estäminen. Tiedot luovutetaan Googlelle ja Googlen kautta mainosyrityksille, jotka tekevät tarjouksia mainosten näyttämisestä sovelluksessa, ja niitä säilytetään kohdassa ”<a href="#retention">Säilytys ja poistaminen</a>” kuvatulla tavalla. RevenueCat kerää palveluntarjoajanamme tunnisteita (satunnaisen sovelluskäyttäjätunnuksen, IP-osoitteesi ja iPhonessa kehittäjäkohtaisen tunnisteen) ja likimääräisen sijainnin (maasi, joka johdetaan IP-osoitteesta) jokaiselta käyttäjältä, kun sovellus avataan, sekä kaupallisia tietoja (ostohistoriasi), jos teet ostoksen. Tietojen lähteet ovat laitteesi ja ostohistorian osalta Apple tai Google. Tarkoitukset ovat ostosten toimittaminen ja palauttaminen sekä koostettujen myyntiraporttien laatiminen. Näitä tietoja säilytetään kohdassa ”<a href="#retention">Säilytys ja poistaminen</a>” kuvatulla tavalla. Emme kerää arkaluonteisia henkilötietoja.</p>
+<p><strong>Myynti, jakaminen ja kohdennettu mainonta.</strong> Emme myy henkilötietoja rahaa vastaan. Androidissa se, että Google saa käyttää laitetunnisteita ja toimintaasi eri sovelluksissa ja verkkosivustoilla mainosten personointiin, voidaan joidenkin osavaltioiden laeissa katsoa ”myynniksi”, ”jakamiseksi” eri asiayhteyksien välistä käyttäytymiseen perustuvaa mainontaa varten tai ”kohdennetuksi mainonnaksi”. Millä tahansa laitteella IP-osoitteesi ja sovelluksessa tapahtuvan toimintasi lähettäminen Googlelle mainosten näyttämistä ja mittaamista varten voidaan joidenkin osavaltioiden laeissa katsoa ”myynniksi”. Voit kieltää tämän sovelluksen kohdassa <strong>Tietoja &gt; Mainosten tietosuojavalinnat</strong>, kun se on näkyvissä, ja Androidissa lisäksi edellä kuvatuissa laitteen asetuksissa. Emme tietoisesti myy tai jaa alle 16-vuotiaiden kuluttajien henkilötietoja.</p>
+<p><strong>Pyynnön tekeminen.</strong> Lähetä sähköpostia osoitteeseen <a href="mailto:suporte@dakasa.me?subject=Tietosuojapyynt%C3%B6">suporte@dakasa.me</a>, kirjoita aiheeksi ”Tietosuojapyyntö” ja kerro, mitä oikeutta haluat käyttää. Voit myös pyytää valtuutettua edustajaa ottamaan meihin yhteyttä puolestasi. Emme säilytä sinua koskevia henkilötietoja omilla palvelimillamme. Meillä on tavallisesti vain tukeen lähettämäsi sähköpostit ja tiedot, joita RevenueCat säilyttää puolestamme ja jotka kuvataan kohdissa ”<a href="#purchases">Ostokset</a>” ja ”<a href="#retention">Säilytys ja poistaminen</a>”: satunnainen sovelluskäyttäjätunnuksesi, iPhonessa kehittäjäkohtainen tunniste, IP-osoitteesi ja arvioitu maasi, tekniset tiedot ja, jos olet ostanut jotain, ostohistoriasi. Kerromme, mitä tietoja meillä on, ja autamme sinua ottamaan yhteyttä Googleen niiden tietojen osalta, joita se kerää AdMobin kautta. Jos olet ostanut jotain, kerro App Storen tai Google Playn kuitissa oleva tilausnumero, jotta löydämme RevenueCatin tietosi. Jos et ole koskaan ostanut mitään, emme pysty tunnistamaan RevenueCatin tietojasi, kuten kohdassa ”<a href="#retention">Säilytys ja poistaminen</a>” selitetään. Vastaamme 45 päivän kuluessa ja voimme pyytää tietoja pyyntösi vahvistamista varten.</p>
+<p><strong>Muutoksenhaku.</strong> Jos hylkäämme pyyntösi, voit hakea muutosta vastaamalla päätökseemme. Vastaamme muutoksenhakuun osavaltiosi laissa edellytetyssä ajassa. Jos et ole tyytyväinen, voit ottaa yhteyttä osavaltiosi oikeusministeriin (attorney general).</p>
+</section>
+
+<section id="outside-us">
+<h2>Käyttäjät Yhdysvaltojen ulkopuolella</h2>
+<p>Google ja RevenueCat voivat käsitellä edellä kuvattuja saamiaan tietoja Yhdysvalloissa ja muissa maissa. Jos olet Euroopan talousalueella, Yhdistyneessä kuningaskunnassa tai Sveitsissä, voit Googlen suostumusviestissä hyväksyä tai hylätä personoidut mainokset sekä tietojen tallentamisen laitteellesi ja pääsyn niihin. iPhonessa, iPadissa ja muissa Applen laitteissa mainokset pysyvät personoimattomina valinnastasi riippumatta. Käsittelyn oikeusperusteet ovat: suostumus personoitujen mainosten ja laitteelle tallentamisen osalta; oikeutetut edut personoimattomien mainosten ja petosten estämisen osalta; sekä kanssasi tehdyn sopimuksen täyttäminen ja oikeutetut edut ostosten tarkistamisen, toimittamisen ja palauttamisen osalta RevenueCatin kautta. Jos lähetät meille sähköpostia, käsittelemme viestisi Brasiliassa, jossa toimimme, vastataksemme sinulle, ja perusteena on oikeutettu etumme vastata sinulle. Sinulla voi olla oikeus saada pääsy henkilötietoihisi, oikaista ja poistaa ne, rajoittaa niiden käsittelyä tai vastustaa sitä, siirtää tiedot järjestelmästä toiseen, peruuttaa suostumuksesi milloin tahansa (Tietoja &gt; Mainosten tietosuojavalinnat, kun sovellus näyttää mainoksia) ja tehdä valitus paikalliselle tietosuojaviranomaiselle.</p>
+</section>
+
+<section id="security">
+<h2>Tietoturva</h2>
+<p>Laitteellesi tallennettuja tietoja suojaa laitteen oma tietoturva, kuten pääsykoodi ja laitteen salaus. Muistutuksen teksti, jonka puhelin näyttää lukitulla näytöllä, näkyy ilman lukituksen avaamista. Voit piilottaa ilmoitusten esikatselut puhelimen asetuksissa. Googlen Androidia koskevien tietojen mukaan Google Mobile Ads SDK:n keräämät tiedot salataan siirron aikana. RevenueCatin SDK lähettää tietonsa RevenueCatille salattuja (HTTPS) yhteyksiä pitkin. Mikään tallennus- tai siirtotapa ei ole täysin turvallinen.</p>
+</section>
+
+<section id="changes">
+<h2>Muutokset tähän käytäntöön</h2>
+<p>Jos muutamme tätä käytäntöä, julkaisemme uuden version tässä osoitteessa ja päivitämme yllä olevan voimaantulopäivän. Jos muutos vaikuttaa olennaisesti tietojen käsittelyyn, mainitsemme siitä myös sovelluksen julkaisutiedoissa.</p>
+</section>
+
+<section id="contact">
+<h2>Yhteystiedot</h2>
+<p>Tätä käytäntöä tai tietojasi koskevat kysymykset voit lähettää osoitteeseen:</p>
+<address>
+<strong>DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</strong><br>
+Estr. João Ducim 12, Jardim Jamaica<br>
+Santo André – SP, 09185-000<br>
+Brazil<br>
+Sähköposti: <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a>
+</address>
+</section>
+
+<footer>
+<p>Kanavatyö: lankalaskuri (Thread Calc) · <a href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/fi/">Tuki</a> · <a href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/fi/terms-of-use.html">Käyttöehdot</a> · <a href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/fi/privacy-policy.html">Tietosuojakäytäntö</a> · <a href="https://dakasa-app-store.github.io/">Kehittäjän sivusto</a></p>
+<p>Julkaisija: DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA, Estr. João Ducim 12, Jardim Jamaica, Santo André – SP, 09185-000, Brazil · <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a></p>
+<p><a href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/privacy-policy.html" hreflang="en" lang="en">English</a> · <a href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/da/privacy-policy.html" hreflang="da" lang="da">Dansk</a> · <a href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/de/privacy-policy.html" hreflang="de" lang="de">Deutsch</a> · <a href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/et/privacy-policy.html" hreflang="et" lang="et">Eesti</a> · <a href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/es/privacy-policy.html" hreflang="es" lang="es">Español</a> · <a href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/fr/privacy-policy.html" hreflang="fr" lang="fr">Français</a> · <a href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/hr/privacy-policy.html" hreflang="hr" lang="hr">Hrvatski</a> · <a href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/it/privacy-policy.html" hreflang="it" lang="it">Italiano</a> · <a href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/lv/privacy-policy.html" hreflang="lv" lang="lv">Latviešu</a> · <a href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/lt/privacy-policy.html" hreflang="lt" lang="lt">Lietuvių</a> · <a href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/nl/privacy-policy.html" hreflang="nl" lang="nl">Nederlands</a> · <a href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/nb/privacy-policy.html" hreflang="nb" lang="nb">Norsk bokmål</a> · <a href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/pt/privacy-policy.html" hreflang="pt" lang="pt">Português</a> · <a href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/sk/privacy-policy.html" hreflang="sk" lang="sk">Slovenčina</a> · <a href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/sl/privacy-policy.html" hreflang="sl" lang="sl">Slovenščina</a> · <a href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/fi/privacy-policy.html" hreflang="fi" lang="fi">Suomi</a> · <a href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/sv/privacy-policy.html" hreflang="sv" lang="sv">Svenska</a> · <a href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/el/privacy-policy.html" hreflang="el" lang="el">Ελληνικά</a> · <a href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/bg/privacy-policy.html" hreflang="bg" lang="bg">Български</a> · <a href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/ja/privacy-policy.html" hreflang="ja" lang="ja">日本語</a></p>
+</footer>
+</main>
+</body>
+</html>

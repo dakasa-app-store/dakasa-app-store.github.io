@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Aide de Canevas broderie : calculateur (Thread Calc) sur iPhone et Android : contacter l’assistance, restaurer vos achats, gérer ou résilier Thread Calc Pro.">
+<title>Assistance Canevas broderie : calculateur (Thread Calc)</title>
+<link rel="icon" type="image/png" href="../icon-180.png">
+<link rel="apple-touch-icon" href="../icon-180.png">
+<link rel="alternate" hreflang="en" href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/">
+<link rel="alternate" hreflang="da" href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/da/">
+<link rel="alternate" hreflang="de" href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/de/">
+<link rel="alternate" hreflang="et" href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/et/">
+<link rel="alternate" hreflang="es" href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/es/">
+<link rel="alternate" hreflang="fr" href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/fr/">
+<link rel="alternate" hreflang="hr" href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/hr/">
+<link rel="alternate" hreflang="it" href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/it/">
+<link rel="alternate" hreflang="lv" href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/lv/">
+<link rel="alternate" hreflang="lt" href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/lt/">
+<link rel="alternate" hreflang="nl" href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/nl/">
+<link rel="alternate" hreflang="nb" href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/nb/">
+<link rel="alternate" hreflang="pt" href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/pt/">
+<link rel="alternate" hreflang="sk" href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/sk/">
+<link rel="alternate" hreflang="sl" href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/sl/">
+<link rel="alternate" hreflang="fi" href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/fi/">
+<link rel="alternate" hreflang="sv" href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/sv/">
+<link rel="alternate" hreflang="el" href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/el/">
+<link rel="alternate" hreflang="bg" href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/bg/">
+<link rel="alternate" hreflang="ja" href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/ja/">
+<link rel="alternate" hreflang="x-default" href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/">
+<meta name="theme-color" content="#B5154F">
+<style>
+@font-face { font-family: "Bricolage Grotesque"; src: url("../fonts/BricolageGrotesque_800ExtraBold.ttf") format("truetype"); font-weight: 800; font-style: normal; font-display: swap; }
+:root { color-scheme: light; --ink: #1E1422; --muted: #5B4F61; --rasp: #B5154F; --rasp-dark: #8C0F3C; --line: #E4DDE2; --field: #F5F1F4; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; background: #FFFFFF; color: var(--ink); font: 1rem/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; overflow-wrap: break-word; }
+.brand { display: flex; align-items: center; gap: .75rem; max-width: 44rem; margin: 0 auto; padding: 1.5rem 1.25rem 0; color: var(--ink); text-decoration: none; }
+.brand img { width: 48px; height: 48px; border-radius: 11px; flex: none; }
+.brand span { font: 800 1.2rem/1.2 "Bricolage Grotesque", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; letter-spacing: -0.01em; }
+body > header, body > main, body > footer { max-width: 44rem; margin: 0 auto; padding-left: 1.25rem; padding-right: 1.25rem; }
+body > header { padding-top: 1.5rem; }
+main { padding-top: .5rem; padding-bottom: 3rem; }
+main header { padding-top: 1.5rem; }
+h1, h2, h3 { font-family: "Bricolage Grotesque", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; font-weight: 800; letter-spacing: -0.01em; }
+h1 { font-size: 2rem; line-height: 1.15; margin: 0 0 .75rem; }
+h2 { font-size: 1.35rem; line-height: 1.25; margin: 2.5rem 0 .75rem; }
+main h2 { padding-top: 1rem; border-top: 1.5px solid var(--ink); }
+h3 { font-size: 1.1rem; line-height: 1.35; margin: 1.5rem 0 .4rem; }
+p, ul, ol, address { margin: 0 0 1rem; }
+ul, ol { padding-left: 1.4rem; }
+li { margin: 0 0 .45rem; }
+a { color: var(--rasp); text-decoration-thickness: 1px; text-underline-offset: 2px; overflow-wrap: anywhere; }
+a:hover, a:focus { color: var(--rasp-dark); text-decoration-thickness: 2px; }
+b, strong { font-weight: 650; }
+.lead { font-size: 1.15rem; }
+.muted, .meta { color: var(--muted); }
+.meta { margin-bottom: 1.25rem; }
+.card, nav.toc, address { background: #FFFFFF; border: 1.5px solid var(--ink); border-radius: 12px; box-shadow: 4px 4px 0 var(--ink); padding: 1rem 1.25rem .25rem; margin: 0 0 1.5rem; }
+address { font-style: normal; padding-bottom: 1rem; }
+nav.toc { padding-bottom: 1rem; }
+nav.toc h2 { margin: 0 0 .5rem; padding: 0; border: 0; font-size: 1.05rem; }
+nav.toc ol { margin: 0; padding-left: 1.25rem; }
+nav.toc li { margin: 0 0 .25rem; }
+pre { background: var(--field); border-radius: 12px; padding: 1rem 1.1rem; margin: 0 0 1.5rem; font: .8rem/1.5 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; white-space: pre-wrap; overflow-wrap: anywhere; }
+footer { color: var(--muted); font-size: .95rem; margin-top: 2.5rem; padding-top: 1rem; padding-bottom: 2.5rem; border-top: 1.5px solid var(--ink); }
+main footer { padding-left: 0; padding-right: 0; }
+</style>
+</head>
+<body>
+<a class="brand" href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/fr/"><img src="../icon-180.png" alt="" width="48" height="48"><span>Thread Calc</span></a>
+<header>
+<h1>Assistance Canevas broderie : calculateur</h1>
+<p class="lead">Sachez combien d’échevettes de laine ou de fil à broder acheter pour chaque couleur de votre canevas.</p>
+<p class="muted">Canevas broderie : calculateur est une app pour iPhone et Android. Sur l’écran d’accueil de votre téléphone, elle s’appelle Thread Calc. Elle est éditée par DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA.</p>
+</header>
+
+<main>
+<section aria-labelledby="help">
+<h2 id="help">Obtenir de l’aide</h2>
+<div class="card">
+<p>Écrivez-nous à <a href="mailto:suporte@dakasa.me?subject=Assistance%20Canevas%20broderie%20%3A%20calculateur">suporte@dakasa.me</a>.</p>
+<p>Dans l’app, touchez <b>À propos</b> (en haut à droite de l’écran d’accueil), puis <b>Contacter l’assistance</b>. Votre app de messagerie s’ouvre avec notre adresse.</p>
+</div>
+<p>Pour que nous puissions vous aider, indiquez :</p>
+<ul>
+<li>si vous utilisez un iPhone ou un téléphone Android ;</li>
+<li>la version de l’app, affichée en haut de l’écran À propos ;</li>
+<li>ce que vous faisiez et ce qui s’est passé ;</li>
+<li>pour une question sur un achat, le numéro de commande qui figure sur votre reçu de l’App Store ou de Google Play.</li>
+</ul>
+<p>L’app n’a pas de compte et vos projets restent sur votre téléphone : nous ne pouvons donc pas les voir. Si votre question porte sur une estimation, donnez-nous les nombres que vous avez saisis ou joignez une capture d’écran.</p>
+</section>
+
+<section aria-labelledby="restore">
+<h2 id="restore">Restaurer les achats</h2>
+<p>Il n’y a pas de compte Thread Calc. Thread Calc Pro et Supprimer les publicités sont liés au compte App Store ou Google Play qui les a achetés. Après avoir réinstallé l’app ou changé de téléphone, connectez-vous à ce même compte sur le téléphone, puis :</p>
+<ol>
+<li>Ouvrez l’app et, sur l’écran d’accueil, touchez <b>À propos</b> (en haut à droite).</li>
+<li>Touchez <b>Restaurer les achats</b>.</li>
+</ol>
+<p><b>Restaurer les achats</b> se trouve aussi en bas de l’écran Thread Calc Pro. Les achats ne passent pas de l’App Store à Google Play : un achat fait sur un iPhone ne peut pas être restauré sur un téléphone Android, et inversement.</p>
+<p>Si l’app indique qu’aucun achat n’a été trouvé, vérifiez que le téléphone est connecté au compte utilisé pour l’achat et qu’il a accès à internet. Si cela ne marche toujours pas, écrivez-nous en indiquant le numéro de commande de votre reçu.</p>
+</section>
+
+<section aria-labelledby="subscription">
+<h2 id="subscription">Gérer ou résilier Thread Calc Pro</h2>
+<p>Les abonnements Thread Calc Pro sont facturés et gérés par Apple ou Google. Vous pouvez modifier ou résilier le vôtre à tout moment.</p>
+
+<h3>Depuis l’app</h3>
+<p>Tant que votre abonnement est actif, touchez <b>À propos</b> (en haut à droite de l’écran d’accueil), puis <b>Gérer l’abonnement</b>. Les réglages de votre abonnement s’ouvrent dans l’App Store ou dans Google Play.</p>
+
+<h3>Sur iPhone</h3>
+<ol>
+<li>Ouvrez l’app <b>Réglages</b> et touchez votre nom.</li>
+<li>Touchez <b>Abonnements</b>.</li>
+<li>Touchez l’abonnement Thread Calc Pro, puis <b>Annuler l’abonnement</b>.</li>
+</ol>
+<p>Sur votre iPhone, vous pouvez aussi ouvrir directement <a href="https://apps.apple.com/account/subscriptions">vos abonnements App Store</a>.</p>
+
+<h3>Sur Android</h3>
+<ol>
+<li>Ouvrez l’application <b>Google Play</b>.</li>
+<li>Appuyez sur l’icône de votre profil (en haut à droite), puis sur <b>Paiements et abonnements</b>, puis sur <b>Abonnements</b>.</li>
+<li>Choisissez l’abonnement Thread Calc Pro, puis appuyez sur <b>Annuler l’abonnement</b>.</li>
+</ol>
+<p>Vous pouvez aussi ouvrir directement <a href="https://play.google.com/store/account/subscriptions">vos abonnements Google Play</a>.</p>
+
+<h3>Bon à savoir</h3>
+<ul>
+<li>Pour éviter le prochain prélèvement, résiliez avant la fin de la période en cours : sur l’App Store, au moins 24 heures avant ; sur Google Play, à tout moment avant la date de renouvellement. Il en va de même pour l’essai gratuit de la formule annuelle.</li>
+<li>Supprimer l’app ne résilie pas un abonnement.</li>
+<li>Après la résiliation, Pro reste actif jusqu’à la fin de la période en cours, ou de l’essai gratuit si vous résiliez pendant l’essai.</li>
+<li>Supprimer les publicités est un achat unique, pas un abonnement : il n’y a rien à résilier.</li>
+<li>Apple et Google gèrent les paiements et les remboursements selon leurs propres règles. Pour l’App Store, demandez un remboursement sur <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. Pour Google Play, consultez <a href="https://support.google.com/googleplay/answer/2479637">l’aide de Google Play sur les remboursements</a>.</li>
+</ul>
+</section>
+
+<section aria-labelledby="plans">
+<h2 id="plans">Ce qui est gratuit et ce que Pro ajoute</h2>
+<p>Le calcul, les projets enregistrés et le partage sont gratuits. La version gratuite affiche des publicités de Google AdMob. Avec n’importe quel fil, vous pouvez saisir gratuitement la longueur indiquée sur l’étiquette.</p>
+<ul>
+<li><b>Thread Calc Pro</b> est un abonnement mensuel ou annuel. Il ajoute le catalogue de fils, la liste d’achats en PDF et le stock de fils, et il supprime la publicité. La plupart des gammes du catalogue sont de marques américaines ; quelques-unes sont européennes. Dans le stock, vous pouvez donner le nom que vous voulez aux fils que vous avez, même hors catalogue. La formule annuelle comprend un essai gratuit de 7 jours pour les nouveaux abonnés qui y ont droit.</li>
+<li><b>Supprimer les publicités</b> est un achat unique qui supprime seulement les publicités. Il ne débloque pas les fonctions Pro.</li>
+</ul>
+<p>Aux États-Unis, Pro coûte 4,99 $ US par mois ou 29,99 $ US par an, et Supprimer les publicités coûte 2,99 $ US. Les prix peuvent être différents dans les autres pays. L’app et la boutique affichent le prix avant que vous confirmiez. Pour voir les formules, touchez <b>À propos</b>, puis <b>Voir les formules Pro</b>.</p>
+</section>
+
+<section aria-labelledby="data">
+<h2 id="data">Vos données et la confidentialité des publicités</h2>
+<ul>
+<li>Vos projets, votre stock de fils et vos préférences sont enregistrés uniquement sur votre téléphone. Nous ne pouvons ni les voir, ni les sauvegarder, ni les récupérer. Si vous supprimez l’app, ils sont supprimés, sauf si une sauvegarde de l’appareil en garde une copie.</li>
+<li>Tant que l’app affiche des publicités et que des choix de confidentialité s’appliquent dans votre région, touchez <b>À propos</b>, puis <b>Confidentialité des publicités</b> pour les consulter ou les modifier. Après l’achat de Thread Calc Pro ou de Supprimer les publicités, l’app ne demande plus de publicités et n’affiche plus cette option.</li>
+</ul>
+</section>
+
+<section aria-labelledby="legal">
+<h2 id="legal">Politique de confidentialité et conditions d’utilisation</h2>
+<ul>
+<li><a href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/fr/privacy-policy.html">Politique de confidentialité</a></li>
+<li><a href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/fr/terms-of-use.html">Conditions d’utilisation</a></li>
+<li><a href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/licenses.html">Licences de la police et des icônes</a> (en anglais)</li>
+</ul>
+</section>
+
+<section aria-labelledby="publisher">
+<h2 id="publisher">Éditeur</h2>
+<address>
+<b>DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</b><br>
+Estr. João Ducim 12, Jardim Jamaica<br>
+Santo André – SP, 09185-000<br>
+Brésil<br>
+E-mail : <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a>
+</address>
+</section>
+</main>
+
+<footer>
+<p><a href="https://dakasa-app-store.github.io/">Toutes les apps de DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</a></p>
+<p><a href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/" hreflang="en" lang="en">English</a> · <a href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/da/" hreflang="da" lang="da">Dansk</a> · <a href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/de/" hreflang="de" lang="de">Deutsch</a> · <a href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/et/" hreflang="et" lang="et">Eesti</a> · <a href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/es/" hreflang="es" lang="es">Español</a> · <a href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/fr/" hreflang="fr" lang="fr">Français</a> · <a href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/hr/" hreflang="hr" lang="hr">Hrvatski</a> · <a href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/it/" hreflang="it" lang="it">Italiano</a> · <a href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/lv/" hreflang="lv" lang="lv">Latviešu</a> · <a href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/lt/" hreflang="lt" lang="lt">Lietuvių</a> · <a href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/nl/" hreflang="nl" lang="nl">Nederlands</a> · <a href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/nb/" hreflang="nb" lang="nb">Norsk bokmål</a> · <a href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/pt/" hreflang="pt" lang="pt">Português</a> · <a href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/sk/" hreflang="sk" lang="sk">Slovenčina</a> · <a href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/sl/" hreflang="sl" lang="sl">Slovenščina</a> · <a href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/fi/" hreflang="fi" lang="fi">Suomi</a> · <a href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/sv/" hreflang="sv" lang="sv">Svenska</a> · <a href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/el/" hreflang="el" lang="el">Ελληνικά</a> · <a href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/bg/" hreflang="bg" lang="bg">Български</a> · <a href="https://dakasa-app-store.github.io/needlepoint-thread-calculator/ja/" hreflang="ja" lang="ja">日本語</a></p>
+</footer>
+</body>
+</html>
