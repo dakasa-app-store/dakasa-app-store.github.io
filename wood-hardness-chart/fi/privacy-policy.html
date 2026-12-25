@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tietosuojakäytäntö – Puulajit</title>
+<meta name="description" content="Puulajit-sovelluksen (iOS ja Android) tietosuojakäytäntö. Sovelluksen julkaisee DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"%3E%3Cg id="fundo"%3E%3Crect width="1024" height="1024" fill="#FFD21A"/%3E%3C/g%3E%3Cg id="desenho" fill="#17191C"%3E%3Cpath d="M298 472a10 10 0 0 1 10 -10H336A176 176 0 0 0 688 462H716a10 10 0 0 1 10 10V696a10 10 0 0 1 -10 10H699V662H673V706H641V678H615V706H583V678H557V706H525V662H499V706H467V678H441V706H409V678H383V706H351V662H325V706H308a10 10 0 0 1 -10 -10Z"/%3E%3Ccircle cx="512" cy="462" r="144"/%3E%3C/g%3E%3C/svg%3E">
+<style>
+:root { color-scheme: light; --paper: #FFFFFF; --ink: #17191C; --ink2: #4B4F55; --line: #D9DCE0; --steel: #F2F3F4; --tape: #FFD21A; --tape-tint: #FFF0B3; --mark: #B3200F; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; overflow-wrap: break-word; }
+.ruler { border-bottom: 2px solid var(--ink); background:
+  linear-gradient(var(--mark), var(--mark)) 28.7% 100% / 3px 30px no-repeat,
+  repeating-linear-gradient(90deg, var(--ink) 0 2px, transparent 2px 60px) 0 100% / 100% 18px no-repeat,
+  repeating-linear-gradient(90deg, var(--ink) 0 1px, transparent 1px 12px) 0 100% / 100% 9px no-repeat,
+  var(--tape); }
+.ruler-in { max-width: 44rem; margin: 0 auto; padding: 1rem 1.25rem 2rem; }
+.brand { display: inline-flex; align-items: center; gap: .75rem; color: var(--ink); text-decoration: none; font-weight: 700; font-size: 1.125rem; letter-spacing: .01em; }
+.brand svg { width: 48px; height: 48px; flex: none; border-radius: 11px; box-shadow: 0 0 0 2px var(--ink); }
+.brand:hover, .brand:focus-visible { background: none; }
+header, main, footer { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
+main header, main footer { max-width: none; padding-left: 0; padding-right: 0; }
+h1 { font-size: 2rem; line-height: 1.2; letter-spacing: -.01em; margin: 1.75rem 0 .75rem; }
+h2 { font-size: 1.3rem; line-height: 1.3; margin: 2.25rem 0 .75rem; padding-top: 1rem; border-top: 2px solid var(--ink); }
+h3 { font-size: 1.05rem; line-height: 1.4; margin: 1.5rem 0 .4rem; }
+p, ul, ol, address { margin: 0 0 1rem; }
+ul, ol { padding-left: 1.4rem; }
+li { margin-bottom: .4rem; }
+a { color: var(--ink); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; overflow-wrap: anywhere; }
+a:hover, a:focus-visible { background: var(--tape-tint); text-decoration-thickness: 2px; }
+a:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+b, strong { font-weight: 600; }
+.lead { font-size: 1.125rem; }
+.muted, .meta { color: var(--ink2); }
+.card, nav.toc { background: var(--steel); border-left: 4px solid var(--tape); border-radius: 0 12px 12px 0; padding: 1rem 1.25rem .25rem; margin: 0 0 1rem; }
+nav.toc { padding-bottom: 1rem; margin: 1.5rem 0; }
+nav.toc h2 { margin: 0 0 .5rem; padding: 0; border: 0; font-size: 1rem; }
+nav.toc ol { margin: 0; padding-left: 1.25rem; }
+nav.toc li { margin: 0 0 .25rem; }
+address { font-style: normal; }
+footer { margin-top: 2.5rem; padding-top: 1rem; padding-bottom: 2.5rem; border-top: 2px solid var(--ink); color: var(--ink2); font-size: .95rem; }
+footer a { margin-right: .75rem; }
+</style>
+</head>
+<body>
+<div class="ruler"><div class="ruler-in"><a class="brand" href="https://dakasa-app-store.github.io/wood-hardness-chart/fi/"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"><g id="fundo"><rect width="1024" height="1024" fill="#FFD21A"/></g><g id="desenho" fill="#17191C"><path d="M298 472a10 10 0 0 1 10 -10H336A176 176 0 0 0 688 462H716a10 10 0 0 1 10 10V696a10 10 0 0 1 -10 10H699V662H673V706H641V678H615V706H583V678H557V706H525V662H499V706H467V678H441V706H409V678H383V706H351V662H325V706H308a10 10 0 0 1 -10 -10Z"/><circle cx="512" cy="462" r="144"/></g></svg><span>Puulajit</span></a></div></div>
+<main>
+<header>
+<h1>Puulajit-sovelluksen tietosuojakäytäntö</h1>
+<p class="meta"><strong>Voimaantulopäivä:</strong> 24. joulukuuta 2026</p>
+</header>
+
+<p>Tässä tietosuojakäytännössä kerrotaan, miten iOS- ja Android-laitteille tehty Puulajit-sovellus (”sovellus”) käsittelee tietoja. Sovelluksen julkaisee App Storessa ja Google Playssa DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA, joka on brasilialainen rajavastuuyhtiö (”me”).</p>
+
+<nav class="toc" aria-labelledby="toc-title">
+<h2 id="toc-title">Sisällys</h2>
+<ol>
+<li><a href="#summary">Yhteenveto</a></li>
+<li><a href="#on-device">Laitteellesi tallennetut tiedot</a></li>
+<li><a href="#we-collect">Keräämämme tiedot</a></li>
+<li><a href="#admob">Google AdMobin mainonta</a></li>
+<li><a href="#purchases">Ostot</a></li>
+<li><a href="#choices">Suostumus ja mainosten tietosuojavalinnat</a></li>
+<li><a href="#children">Lapset</a></li>
+<li><a href="#retention">Säilytys ja poistaminen</a></li>
+<li><a href="#us-states">Tietosuojaoikeudet Yhdysvaltain osavaltioissa</a></li>
+<li><a href="#outside-us">Käyttäjät Yhdysvaltojen ulkopuolella</a></li>
+<li><a href="#security">Tietoturva</a></li>
+<li><a href="#changes">Muutokset tähän käytäntöön</a></li>
+<li><a href="#contact">Yhteystiedot</a></li>
+</ol>
+</nav>
+
+<section id="summary">
+<h2>Yhteenveto</h2>
+<ul>
+<li>Sovelluksessa ei ole käyttäjätiliä eikä mitään, mihin pitäisi rekisteröityä. Meillä ei ole palvelimia sovellusta varten, emmekä koskaan saa tallentamiasi puulajeja, vertailujasi tai muistiinpanojasi.</li>
+<li>Tallentamasi puulajit, vertailut, muistiinpanot ja asetukset tallentuvat vain laitteellesi.</li>
+<li>Emme käytä omia analytiikka- tai kaatumisraportointityökaluja.</li>
+<li>Ilmaisessa versiossa näkyy Google AdMobin mainoksia. Google kerää joitakin laite- ja käyttötietoja mainosten näyttämistä ja mittaamista varten, kuten jäljempänä kerrotaan. iPhonessa, iPadissa ja muissa Applen laitteissa sovellus ei seuraa sinua siinä merkityksessä, jossa Apple määrittelee seurannan. Jos ostat Puulajit Pron tai ”Poista mainokset” -tuotteen, sovellus ei enää pyydä mainoksia.</li>
+<li>Ostot tehdään Applen tai Googlen kautta. Aina kun sovellus avataan, se tarkistaa RevenueCat-palvelusta, mitä olet ostanut. Tarkistuksessa käytetään satunnaista tunnusta (ja iPhonessa Applen myyjätunnistetta), jota ei ole yhdistetty nimeesi tai tiliisi. RevenueCat saa myös IP-osoitteesi, kuten kohdassa ”<a href="#purchases">Ostot</a>” kerrotaan.</li>
+<li>Kun sovelluksessa näkyy mainoksia ja tietosuojavalinnat ovat käytössä alueellasi, voit tarkistaa ne sovelluksessa milloin tahansa kohdassa <strong>Tietoja &gt; Mainosten tietosuojavalinnat</strong>. Kun olet ostanut Puulajit Pron tai ”Poista mainokset” -tuotteen, sovellus ei enää pyydä mainoksia eikä näytä tätä vaihtoehtoa.</li>
+</ul>
+</section>
+
+<section id="on-device">
+<h2>Laitteellesi tallennetut tiedot</h2>
+<p>Sovellus säilyttää käyttöjärjestelmän sovelluksille tarjoamassa tallennustilassa (React Native AsyncStorage) seuraavat tiedot:</p>
+<ul>
+<li><strong>Tallennetut puulajit:</strong> puulajit, jotka merkitset tähdellä.</li>
+<li><strong>Vertailusi:</strong> puulajit, jotka lisäät vertailuun.</li>
+<li><strong>Muistiinpanot</strong> (Puulajit Pro): se, mitä kirjoitat puulajista.</li>
+<li><strong>Asetukset:</strong> mittayksiköt, järjestys, suodattimet ja sovellukselle valitsemasi kieli.</li>
+<li><strong>Arvostelupyyntö:</strong> kuinka monena päivänä olet käyttänyt sovellusta ja niistä viimeisin, muutama katsomistasi puulajeista, viimeisin päivä, jona näit Pro-tilaukset tai koko näytön mainoksen, ja sovellusversio, joka viimeksi pyysi arvostelua, jotta sovellus ei pyydä sitä liian aikaisin, huonolla hetkellä tai kahdesti samassa versiossa.</li>
+<li><strong>Ostojen tila:</strong> tieto siitä, onko Pro tai ”Poista mainokset” käytössä, jotta sovellus toimii ilman verkkoyhteyttä eikä näytä mainoksia maksaville käyttäjille. Myös RevenueCatin SDK säilyttää laitteella satunnaisen käyttäjätunnuksesi ja välimuistikopion ostoistasi.</li>
+</ul>
+<p>Nämä tiedot pysyvät laitteellasi lukuun ottamatta sitä, mitä RevenueCatin SDK lähettää RevenueCatille ja mistä kerrotaan kohdassa ”<a href="#purchases">Ostot</a>”. Emme voi nähdä, käyttää tai palauttaa niitä.</p>
+<p>Jos laitteesi varmuuskopioi sovellusten tietoja (esimerkiksi iCloud-varmuuskopiointi iPhonessa tai varmuuskopiointi Google-tilille Androidissa), varmuuskopiot voivat sisältää näitä tietoja. Apple tai Google käsittelee varmuuskopioita omien ehtojensa ja laitteesi asetusten mukaisesti.</p>
+<p><strong>Puulajin jakaminen.</strong> Kun napautat puulajin kohdalla <strong>Jaa</strong>, sovellus välittää puhelimesi jakovalikkoon lyhyen tekstin puulajin ominaisuuksista. Sinä valitset, mihin se menee, esimerkiksi viesti-, sähköposti- tai muistiinpanosovellukseen. Sen jälkeen tekstin käsittelystä vastaa sovellus tai henkilö, jolle jaat sen.</p>
+<p><strong>Yhteydenotto tukeen.</strong> Kun napautat <strong>Ota yhteyttä tukeen</strong>, sähköpostisovelluksesi avautuu, ja osoitteemme on siinä valmiina. Jos kirjoitat meille, saamme sähköpostiosoitteesi ja kaiken, mitä viestiin kirjoitat. Käytämme niitä vain vastataksemme sinulle ja säilytämme niitä enintään 24 kuukautta.</p>
+</section>
+
+<section id="we-collect">
+<h2>Keräämämme tiedot</h2>
+<p>Emme itse saa tai tallenna sovelluksesta henkilötietoja, emmekä myy henkilötietoja rahasta. Sovelluksessa on kaksi kolmannen osapuolen palvelua, jotka keräävät tietoja laitteeltasi: Google AdMob, josta kerrotaan seuraavassa kohdassa, ja RevenueCat, josta kerrotaan kohdassa ”<a href="#purchases">Ostot</a>”. Koska tiedot kerätään sovelluksessa, ne on ilmoitettu App Storen tietosuojatiedoissa ja Google Playn Dataturvallisuus-osiossa sovelluksen keräämiksi tiedoiksi. AdMobilta saamme vain koostettuja raportteja, kuten näytettyjen mainosten määrän ja tulot maittain ja alustoittain, eikä sinua voi tunnistaa niistä.</p>
+</section>
+
+<section id="admob">
+<h2>Google AdMobin mainonta</h2>
+<p>Sovellus käyttää Google Mobile Ads SDK:ta (Google AdMob) mainosten näyttämiseen ja Googlen User Messaging Platform (UMP) SDK:ta tietosuoja- ja suostumusviestien näyttämiseen silloin, kun niitä vaaditaan. Molemmat ovat Googlen tarjoamia.</p>
+<p>Googlen Mobile Ads SDK:sta antamien tietojen mukaan SDK kerää ja lähettää Googlelle automaattisesti seuraavat tiedot, kun sovellus pyytää tai näyttää mainoksen:</p>
+<ul>
+<li><strong>IP-osoite,</strong> jonka perusteella voidaan arvioida laitteesi yleinen sijainti.</li>
+<li><strong>Tuotteen käyttö,</strong> kuten sovelluksen käynnistykset, napautukset sekä mainosten ja videoiden katselukerrat.</li>
+<li><strong>Diagnostiikkatiedot,</strong> kuten sovelluksen ja SDK:n suorituskykytiedot ja kaatumislokit.</li>
+<li><strong>Laitetunnisteet.</strong> Androidissa: mainostunnus, sovellusjoukon tunnus ja soveltuvin osin muut tunnisteet. iOS:ssä: tunnisteet, jotka rajoittuvat yhteen sovellukseen tai kehittäjään. iOS:ssä mainostunniste (IDFA) lähetetään vain, jos sallit seurannan, eikä tämä sovellus pyydä siihen lupaa (katso ”<a href="#choices">iPhonen seurantalupa</a>”).</li>
+<li><strong>Mainontatiedot,</strong> kuten mainokset, jotka olet nähnyt.</li>
+</ul>
+<p>Google käyttää näitä tietoja mainosten näyttämiseen, mainosten tehokkuuden mittaamiseen, analytiikkaan sekä petosten ja väärinkäytön havaitsemiseen ja estämiseen. Androidissa mainokset voivat sijaintisi ja valintojesi mukaan olla personoituja (ne perustuvat toimintaasi tässä ja muissa sovelluksissa ja verkkosivustoilla) tai personoimattomia (ne perustuvat asiayhteyteen, kuten tähän sovellukseen ja yleiseen sijaintiisi). Googlen Android-tietojen mukaan nämä tiedot salataan siirron aikana TLS:llä.</p>
+<p>iPhonessa, iPadissa ja muissa Applen laitteissa sovellus ei seuraa sinua siinä merkityksessä, jossa Apple määrittelee seurannan. Se ei pyydä seurantalupaa, joten Google ei saa mainostunnistetta (IDFA). Sovellus pyytää Googlelta vain personoimattomia mainoksia: Google valitsee ne asiayhteyden perusteella, kuten tämän sovelluksen, laitetyyppisi, kellonajan ja IP-osoitteestasi arvioidun yleisen sijainnin mukaan. Google voi silti käyttää laitetietoja rajoittaakseen, kuinka usein näet saman mainoksen, laskeakseen mainoksia ja estääkseen petoksia. Kun muut mainosyhtiöt tekevät tarjouksia mainoksen näyttämisestä, Google poistaa IP-osoitteesi ja tunnisteesi niille lähetettävästä pyynnöstä (niiden palvelimilta latautuva mainos saa kuitenkin yhteyden niihin laitteeltasi), eivätkä Googlen säännöt salli niiden käyttää näitä pyyntöjä mainosten personointiin tai sinua koskevien profiilien luomiseen. Olemme myös poistaneet ensimmäisen osapuolen tunnisteet käytöstä AdMob-tilillämme, joten AdMob ei käytä Applen myyjätunnistetta (IDFV) eikä julkaisijan ensimmäisen osapuolen tunnusta, jonka Google voi luoda sovelluksillemme. Mainoksista seuraavien sovellusasennusten laskemiseen Google voi käyttää Applen SKAdNetworkia, joka raportoi tulokset tunnistamatta sinua tai laitettasi.</p>
+<p>Tietoa siitä, miten Google käsittelee näitä tietoja:</p>
+<ul>
+<li>Googlen tietosuojakäytäntö: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li>
+<li>Miten Google käyttää palvelujamme käyttäviltä sivustoilta ja sovelluksista saatavia tietoja: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a></li>
+<li>Google Mobile Ads SDK:n tietojen ilmoittaminen Androidissa (Google Playn Dataturvallisuus-osio): <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">https://developers.google.com/admob/android/privacy/play-data-disclosure</a></li>
+<li>Google Mobile Ads SDK:n tietojen ilmoittaminen iOS:ssä (App Storen tietosuojatiedot): <a href="https://developers.google.com/admob/ios/privacy/data-disclosure">https://developers.google.com/admob/ios/privacy/data-disclosure</a></li>
+</ul>
+<p>Google on ainoa sovellukseen sisällytetty mainospalvelu. Google voi toimia mainospyyntöjen täyttämisessä muiden mainosyhtiöiden kanssa, ja näkemäsi mainos voi latautua niiden palvelimilta; tietojen jakamista säätelevät Googlen käytännöt ja sen sopimukset näiden kumppanien kanssa. Jos alueellasi näytetään suostumusviesti, kumppanit luetellaan siinä. Googlen tietojen käyttöä säätelevät sen tietosuojakäytäntö ja sen sopimukset sovellusten julkaisijoiden kanssa. Sopimukset edellyttävät, että käyttäjätietoja suojataan vähintään yhtä hyvin kuin tässä käytännössä kuvataan.</p>
+</section>
+
+<section id="purchases">
+<h2>Ostot</h2>
+<p>Puulajit Pro (kuukausi- tai vuositilaus) ja ”Poista mainokset” myydään App Storen ja Google Playn kautta. Apple tai Google käsittelee maksun omien ehtojensa ja tietosuojakäytäntöjensä mukaisesti; me emme koskaan näe kortti- tai pankkitietojasi, nimeäsi, Apple ID:täsi tai Google-tiliäsi.</p>
+<p>Ostosi avaamiseen ja palauttamiseen toisella laitteella sovellus käyttää RevenueCat, Inc. -yhtiötä, joka on tilausten hallintapalvelu ja toimii palveluntarjoajanamme. Kun sovellus avataan ja kun ostat tai palautat ostoja, RevenueCatin SDK lähettää RevenueCatille:</p>
+<ul>
+<li><strong>Satunnaisen käyttäjätunnuksen,</strong> joka luodaan laitteellasi. Sitä ei ole yhdistetty nimeesi, sähköpostiosoitteeseesi eikä Apple- tai Google-tiliisi.</li>
+<li><strong>iPhonessa myyjätunnisteen (IDFV),</strong> jonka Apple antaa laitteella kaikille saman kehittäjän sovelluksille. Se ei ole mainostunniste (IDFA), ja se vaihtuu, jos poistat kaikki sovelluksemme ja asennat jonkin niistä uudelleen.</li>
+<li><strong>Ostohistorian:</strong> tuotteen, sen hinnan ja valuutan, kaupan tapahtuma- tai ostotunnuksen sekä ostojen, uusiutumisten, kokeilujen ja peruutusten päivämäärät. RevenueCat saa tietoja ostoistasi, kuten uusiutumisista, peruutuksista ja hyvityksistä, myös suoraan Applelta ja Googlelta.</li>
+<li><strong>Tekniset tiedot,</strong> joita pyyntöön vastaaminen edellyttää, kuten sovelluksen ja SDK:n versio, käyttöjärjestelmä, kaupan maa ja IP-osoitteesi, jonka RevenueCat saa jokaisesta yhteydestä ja jonka perusteella se voi arvioida maasi.</li>
+</ul>
+<p>Käytämme näitä tietoja vain toimittaaksemme sen, mistä olet maksanut, palauttaaksemme ostoja, vastataksemme laskutusta koskeviin kysymyksiin ja nähdäksemme koostettuja myyntiraportteja. RevenueCat käsittelee tietoja puolestamme eikä käytä niitä mainosten näyttämiseen sinulle. RevenueCatin kanssa tekemämme tietojenkäsittelysopimus edellyttää, että se suojaa näitä tietoja vähintään yhtä hyvin kuin tässä käytännössä kuvataan. RevenueCatin tietosuojakäytäntö: <a href="https://www.revenuecat.com/privacy/">https://www.revenuecat.com/privacy/</a></p>
+<p><strong>Tilauksen hallinta.</strong> Voit peruuttaa tilauksen tai muuttaa sitä milloin tahansa App Store- tai Google Play -tilisi asetuksissa tai sovelluksessa kohdassa <strong>Tietoja &gt; Hallinnoi tilausta</strong>. Jotta sinulta ei veloiteta uutta maksua, peruuta tilaus ennen nykyisen jakson päättymistä: App Storessa vähintään 24 tuntia aiemmin, Google Playssa milloin tahansa ennen uusiutumispäivää. Hyvitykset käsittelee Apple tai Google omien käytäntöjensä mukaan. Tilausvaihtoehdoista, ilmaisesta kokeilusta ja uusiutumisesta kerrotaan <a href="https://dakasa-app-store.github.io/wood-hardness-chart/fi/terms-of-use.html">käyttöehdoissamme</a>.</p>
+</section>
+
+<section id="choices">
+<h2>Suostumus ja mainosten tietosuojavalinnat</h2>
+<ul>
+<li><strong>Tietosuojaviestit.</strong> Jos laki edellyttää valintaasi ennen mainosten lataamista, esimerkiksi Euroopan talousalueella, Yhdistyneessä kuningaskunnassa ja Sveitsissä, sovellus näyttää avattaessa Googlen suostumusviestin. Niissä Yhdysvaltain osavaltioissa, joissa on kuluttajien tietosuojalakeja, Googlen viesti henkilötietojen myynnistä tai jakamisesta avataan kohdasta <strong>Tietoja &gt; Mainosten tietosuojavalinnat</strong> eikä sovelluksen käynnistyessä. Googlen UMP SDK tallentaa valintasi laitteellesi.</li>
+<li><strong>Muuta valintaasi milloin tahansa.</strong> Avaa sovellus, napauta <strong>Tietoja</strong> (oikeassa yläkulmassa) ja sitten <strong>Mainosten tietosuojavalinnat</strong>. Vaihtoehto näkyy, kun sovelluksessa on mainoksia ja alueellasi käytetään tietosuojaviestiä. Jos ostat Puulajit Pron tai ”Poista mainokset” -tuotteen, sovellus ei enää pyydä mainoksia eikä näytä vaihtoehtoa. Jos Pro päättyy, mainokset ja vaihtoehto palaavat.</li>
+<li><strong>iPhonen seurantalupa.</strong> iPhonessa, iPadissa ja muissa Applen laitteissa sovellus ei seuraa sinua siinä merkityksessä, jossa Apple määrittelee seurannan (katso ”<a href="#admob">Google AdMobin mainonta</a>”). Siksi se ei pyydä lupaa seurata sinua, eikä mainostunniste (IDFA) ole sovelluksen tai Googlen käytettävissä.</li>
+<li><strong>Androidin mainostunnus.</strong> Voit nollata tai poistaa mainostunnuksesi laitteen asetuksissa (useimmissa laitteissa Asetukset &gt; Yksityisyys &gt; Mainokset tai Asetukset &gt; Google &gt; Mainokset).</li>
+<li><strong>Googlen mainosasetukset.</strong> Jos olet Androidissa kirjautunut Google-tilille, voit hallita mainosten personointia osoitteessa <a href="https://myadcenter.google.com/">https://myadcenter.google.com/</a>.</li>
+</ul>
+<p>Jos kieltäydyt personoiduista mainoksista, näet edelleen mainoksia, mutta ne ovat personoimattomia tai rajoitettuja.</p>
+</section>
+
+<section id="children">
+<h2>Lapset</h2>
+<p>Sovellus on suurelle yleisölle tarkoitettu hakuteos puuntyöstäjille ja kaikille, jotka valitsevat puuta, eikä sitä ole suunnattu alle 13-vuotiaille lapsille. Emme tietoisesti kerää henkilötietoja alle 13-vuotiailta lapsilta. Jos uskot, että lapsi on lähettänyt meille henkilötietoja esimerkiksi tukiviestissä, ota meihin yhteyttä osoitteessa <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a>, niin poistamme ne.</p>
+</section>
+
+<section id="retention">
+<h2>Säilytys ja poistaminen</h2>
+<ul>
+<li><strong>Laitteellasi olevat tallennetut puulajit, vertailut, muistiinpanot ja asetukset</strong> säilyvät, kunnes poistat ne sovelluksessa tai poistat sovelluksen. Jos Puulajit Pro päättyy, muistiinpanosi säilyvät laitteellasi piilotettuina, kunnes tilaat uudelleen tai poistat sovelluksen. Sovelluksen poistaminen poistaa laitteeltasi kaiken, mikä on lueteltu kohdassa ”<a href="#on-device">Laitteellesi tallennetut tiedot</a>”, sekä Googlen UMP SDK:n tallentamat mainosten tietosuojavalinnat. Laitteen varmuuskopioissa voi olla kopioita, kunnes varmuuskopiot vanhenevat tai poistat ne.</li>
+<li><strong>Me emme säilytä kopiota</strong> tallentamistasi puulajeista tai muistiinpanoistasi, joten emme voi palauttaa niitä.</li>
+<li><strong>RevenueCatin hallussa olevat tiedot</strong> (satunnainen käyttäjätunnuksesi, kohdassa ”<a href="#purchases">Ostot</a>” luetellut laite- ja tekniset tiedot sekä mahdollinen ostohistoria) säilytetään niin kauan kuin niitä voidaan tarvita ostojen tarkistamiseen, palauttamiseen tai vahvistamiseen, ja ostotiedot niin kauan kuin vero- ja kirjanpitosäännöt edellyttävät. Jos haluat pyytää tietojen poistamista, lähetä sovelluksesta sähköpostia osoitteeseen <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a> (Tietoja &gt; Ota yhteyttä tukeen) ja kerro App Storen tai Google Playn kuitissa oleva tilausnumero. Näiden tietojen poistaminen voi estää oston palauttamisen. Sovellus ei näytä satunnaista käyttäjätunnustaan, joten jos et ole koskaan ostanut mitään, emme voi yhdistää RevenueCatin tietoja sinuun; sovelluksen poistaminen poistaa tunnuksen laitteeltasi. Apple ja Google säilyttävät omat tietonsa ostoistasi.</li>
+<li><strong>Tiedot, jotka Google kerää AdMobin kautta,</strong> säilytetään Googlen säilytyskäytännön mukaisesti: <a href="https://policies.google.com/technologies/retention">https://policies.google.com/technologies/retention</a>. Voit hallita niitä edellä kuvatuilla mainosten tietosuojavalinnoilla ja Google-asetuksissasi.</li>
+<li><strong>Tukiviestit</strong> säilytetään enintään 24 kuukautta, kuten kohdassa ”Yhteydenotto tukeen” kerrotaan, ja poistetaan pyynnöstä aiemmin.</li>
+</ul>
+</section>
+
+<section id="us-states">
+<h2>Tietosuojaoikeudet Yhdysvaltain osavaltioissa</h2>
+<p>Asuinpaikastasi riippuen, esimerkiksi Kaliforniassa, Coloradossa, Connecticutissa, Texasissa, Virginiassa ja muissa Yhdysvaltain osavaltioissa, joissa on kuluttajien tietosuojalakeja, sinulla voi olla oikeus:</p>
+<ul>
+<li>tietää, mitä henkilötietoja sinusta kerätään, ja saada niistä kopio;</li>
+<li>oikaista tai poistaa ne;</li>
+<li>kieltäytyä henkilötietojen myynnistä tai jakamisesta, kohdennetusta mainonnasta sekä profiloinnista, jolla on oikeudellisia tai vastaavalla tavalla merkittäviä vaikutuksia;</li>
+<li>siihen, ettei sinua kohdella eri tavalla, koska käytät näitä oikeuksia.</li>
+</ul>
+<p><strong>Ilmoitus tietojen keräämisestä (Kalifornia).</strong> Viimeisten 12 kuukauden aikana Google on kerännyt sovelluksessa Google Mobile Ads SDK:n kautta seuraavia henkilötietojen luokkia: tunnisteet (IP-osoite ja laitetunnisteet, kuten mainostunnus Androidissa ja Applen laitteissa tunnisteet, jotka rajoittuvat sovelluksiimme); internetin tai muun sähköisen verkon käyttö (sovelluksen ja mainosten käyttö); sekä IP-osoitteesta päätelty likimääräinen sijainti. Tietojen lähde on laitteesi. Käyttötarkoituksia ovat mainosten näyttäminen ja mittaaminen, analytiikka ja petosten estäminen. Tiedot luovutetaan Googlelle ja Googlen kautta mainosyhtiöille, jotka tekevät tarjouksia mainosten näyttämisestä sovelluksessa, ja niitä säilytetään kohdassa ”<a href="#retention">Säilytys ja poistaminen</a>” kuvatulla tavalla. RevenueCat kerää palveluntarjoajanamme jokaiselta käyttäjältä sovelluksen avautuessa tunnisteita (satunnainen käyttäjätunnus, IP-osoitteesi ja iPhonessa myyjätunniste) ja likimääräisen sijainnin (maasi, joka päätellään IP-osoitteesta) sekä kaupallisia tietoja (ostohistoriasi), jos teet oston. Tietojen lähteitä ovat laitteesi ja ostohistorian osalta Apple tai Google. Käyttötarkoituksia ovat ostojen toimittaminen ja palauttaminen sekä koostettujen myyntiraporttien laatiminen. Tietoja säilytetään kohdassa ”<a href="#retention">Säilytys ja poistaminen</a>” kuvatulla tavalla. Emme kerää arkaluonteisia henkilötietoja.</p>
+<p><strong>Myynti, jakaminen ja kohdennettu mainonta.</strong> Emme myy henkilötietoja rahasta. Androidissa se, että Google saa käyttää laitetunnisteita ja toimintaasi eri sovelluksissa ja verkkosivustoilla mainosten personointiin, voidaan joidenkin osavaltioiden laeissa katsoa ”myynniksi”, ”jakamiseksi” eri asiayhteyksien välistä käyttäytymiseen perustuvaa mainontaa varten tai ”kohdennetuksi mainonnaksi”. Kaikilla laitteilla IP-osoitteesi ja sovelluksessa tapahtuvan toimintasi lähettäminen Googlelle mainosten näyttämistä ja mittaamista varten voidaan joidenkin osavaltioiden laeissa katsoa ”myynniksi”. Voit kieltäytyä tästä sovelluksen kohdassa <strong>Tietoja &gt; Mainosten tietosuojavalinnat</strong>, kun se on näkyvissä, ja Androidissa edellä kuvatuissa laitteen asetuksissa. Emme tietoisesti myy tai jaa alle 16-vuotiaiden kuluttajien henkilötietoja.</p>
+<p><strong>Pyynnön tekeminen.</strong> Lähetä sähköpostia osoitteeseen <a href="mailto:suporte@dakasa.me?subject=Privacy%20request">suporte@dakasa.me</a>, kirjoita aiheeksi ”Privacy request” ja kerro, mitä oikeutta haluat käyttää. Voit myös pyytää valtuutettua edustajaa ottamaan meihin yhteyttä puolestasi. Emme säilytä sinua koskevia henkilötietoja omilla palvelimillamme. Hallussamme on yleensä vain mahdollisesti lähettämäsi tukiviestit ja tiedot, joita RevenueCat säilyttää puolestamme ja joista kerrotaan kohdissa ”<a href="#purchases">Ostot</a>” ja ”<a href="#retention">Säilytys ja poistaminen</a>”: satunnainen käyttäjätunnuksesi, iPhonessa myyjätunniste, IP-osoitteesi ja arvioitu maasi, tekniset tiedot sekä ostohistoriasi, jos olet ostanut jotain. Kerromme, mitä tietoja meillä on, ja autamme sinua ottamaan yhteyttä Googleen niiden tietojen osalta, jotka se kerää AdMobin kautta. Jotta löydämme sinua koskevat RevenueCatin tiedot, kerro App Storen tai Google Playn kuitissa oleva tilausnumero, jos olet ostanut jotain. Jos et ole koskaan ostanut mitään, emme voi tunnistaa sinua koskevia RevenueCatin tietoja, kuten kohdassa ”<a href="#retention">Säilytys ja poistaminen</a>” kerrotaan. Vastaamme 45 päivän kuluessa, ja voimme pyytää tietoja pyyntösi vahvistamista varten.</p>
+<p><strong>Muutoksenhaku.</strong> Jos hylkäämme pyyntösi, voit hakea päätökseen muutosta vastaamalla päätösviestiimme. Vastaamme muutoksenhakuun osavaltiosi lain edellyttämässä ajassa. Jos et ole tyytyväinen vastaukseen, voit ottaa yhteyttä osavaltiosi oikeusministeriin (attorney general).</p>
+</section>
+
+<section id="outside-us">
+<h2>Käyttäjät Yhdysvaltojen ulkopuolella</h2>
+<p>Google ja RevenueCat voivat käsitellä saamiaan, edellä kuvattuja tietoja Yhdysvalloissa ja muissa maissa. Jos olet Euroopan talousalueella, Yhdistyneessä kuningaskunnassa tai Sveitsissä, voit Googlen suostumusviestissä hyväksyä personoidut mainokset sekä tietojen tallentamisen laitteellesi ja pääsyn laitteellasi oleviin tietoihin tai kieltäytyä niistä. iPhonessa, iPadissa ja muissa Applen laitteissa mainokset ovat personoimattomia kummassakin tapauksessa. Käsittelyn oikeusperusteet ovat suostumus, kun kyse on personoiduista mainoksista ja tietojen tallentamisesta laitteelle; oikeutettu etu, kun kyse on personoimattomista mainoksista ja petosten estämisestä; sekä kanssasi tehdyn sopimuksen täytäntöönpano ja oikeutettu etu, kun ostoja tarkistetaan, toimitetaan ja palautetaan RevenueCatin kautta. Jos lähetät meille sähköpostia, käsittelemme viestisi Brasiliassa, jossa toimimme, vastataksemme sinulle; käsittely perustuu oikeutettuun etuumme vastata sinulle. Sinulla voi olla oikeus saada pääsy henkilötietoihisi, oikaista ja poistaa ne, rajoittaa niiden käsittelyä tai vastustaa sitä, siirtää tiedot järjestelmästä toiseen, peruuttaa suostumuksesi milloin tahansa (Tietoja &gt; Mainosten tietosuojavalinnat, kun sovelluksessa on mainoksia) ja tehdä valitus paikalliselle tietosuojaviranomaiselle.</p>
+</section>
+
+<section id="security">
+<h2>Tietoturva</h2>
+<p>Laitteellesi tallennettuja tietoja suojaavat laitteesi omat suojaukset, kuten pääsykoodi ja laitteen salaus. Googlen Android-tietojen mukaan Google Mobile Ads SDK:n keräämät tiedot salataan siirron aikana. RevenueCatin SDK lähettää tietonsa RevenueCatille salattujen (HTTPS) yhteyksien kautta. Mikään tallennus- tai siirtotapa ei ole täysin turvallinen.</p>
+</section>
+
+<section id="changes">
+<h2>Muutokset tähän käytäntöön</h2>
+<p>Jos muutamme tätä käytäntöä, julkaisemme uuden version tässä osoitteessa ja päivitämme yllä olevan voimaantulopäivän. Jos muutos vaikuttaa olennaisesti tietojen käsittelyyn, kerromme siitä myös sovelluksen julkaisutiedoissa.</p>
+</section>
+
+<section id="contact">
+<h2>Yhteystiedot</h2>
+<p>Tätä käytäntöä tai tietojasi koskevat kysymykset voit lähettää osoitteeseen:</p>
+<address><strong>DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</strong><br>
+Estr. João Ducim 12, Jardim Jamaica<br>
+Santo André – SP, 09185-000<br>
+Brasilia<br>
+Sähköposti: <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a></address>
+</section>
+
+<footer>
+<p>Puulajit · <a href="https://dakasa-app-store.github.io/wood-hardness-chart/fi/">Tuki</a> · <a href="https://dakasa-app-store.github.io/wood-hardness-chart/fi/terms-of-use.html">Käyttöehdot</a> · <a href="https://dakasa-app-store.github.io/wood-hardness-chart/fi/privacy-policy.html">Tietosuojakäytäntö</a> · <a href="https://dakasa-app-store.github.io/">Kehittäjän sivusto</a></p>
+<p>Julkaisija: DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA, Estr. João Ducim 12, Jardim Jamaica, Santo André – SP, 09185-000, Brasilia · <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a></p>
+</footer>
+</main>
+</body>
+</html>
