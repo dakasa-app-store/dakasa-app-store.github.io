@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Archery Score Log: Featherow（iPhone 與 Android）使用說明：聯絡我們、回復購買項目、管理或取消 Featherow Pro，以及賽制與等級的運作方式。">
+<title>使用說明 – Archery Score Log: Featherow</title>
+<meta name="theme-color" content="#F1F3F6">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDI0IDEwMjQiPjxyZWN0IHdpZHRoPSIxMDI0IiBoZWlnaHQ9IjEwMjQiIHJ4PSIyMjAiIGZpbGw9IiMxNjE4MUQiLz48cGF0aCBkPSJNNDc5LjE1IDUyNC42NEw1NDQuODUgNDU4LjkzTDI5Mi4xNCAzOTUuNzVMMjI2LjQ0IDQ2MS40NloiIGZpbGw9IiNGRkM2MjkiLz48cGF0aCBkPSJNNDk5LjM2IDU0NC44NUw1NjUuMDcgNDc5LjE1TDYyOC4yNSA3MzEuODZMNTYyLjU0IDc5Ny41NloiIGZpbGw9IiNGRkM2MjkiLz48cGF0aCBkPSJNNTYwLjAxIDQ0My43N0w2MjUuNzIgMzc4LjA2TDQyNy42IDMyOC41M0wzNjEuODkgMzk0LjI0WiIgZmlsbD0iI0RCMzEyNyIvPjxwYXRoIGQ9Ik01ODAuMjMgNDYzLjk5TDY0NS45NCAzOTguMjhMNjk1LjQ3IDU5Ni40TDYyOS43NiA2NjIuMTFaIiBmaWxsPSIjREIzMTI3Ii8+PHBhdGggZD0iTTY0MC44OCAzNjIuOUw3MDYuNTkgMjk3LjJMNTY3LjA5IDI2Mi4zMkw1MDEuMzkgMzI4LjAzWiIgZmlsbD0iIzQ1QjRFRSIvPjxwYXRoIGQ9Ik02NjEuMSAzODMuMTJMNzI2LjggMzE3LjQxTDc2MS42OCA0NTYuOTFMNjk1Ljk3IDUyMi42MVoiIGZpbGw9IiM0NUI0RUUiLz48L3N2Zz4=">
+<style>
+/* Archery Score Log: Featherow: colors of the design (src/cores.ts): paper, carbon and a darker blue for links. */
+:root {
+  color-scheme: light;
+  --fundo: #F1F3F6;
+  --fundo-marca: #FFFFFF;
+  --cartao: #FFFFFF;
+  --borda: #DCE0E6;
+  --texto: #16181D;
+  --texto-2: #4E5561;
+  --link: #1B5FA8;
+  --marcador: #7C8491;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; background: var(--fundo); color: var(--texto); font: 1.0625rem/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", Helvetica, Arial, sans-serif; overflow-wrap: break-word; }
+.marca { border-bottom: 1px solid var(--borda); background: var(--fundo-marca); }
+.marca a { display: flex; align-items: center; gap: .75rem; max-width: 44rem; margin: 0 auto; padding: .875rem 1.25rem; color: var(--texto); text-decoration: none; font-weight: 600; letter-spacing: .01em; }
+.marca a:hover span, .marca a:focus-visible span { text-decoration: underline; text-underline-offset: 3px; }
+.icone { display: block; flex: none; width: 40px; height: 40px; border-radius: 9px; box-shadow: 0 0 0 1px var(--borda); }
+.icone-grande { display: block; width: 88px; height: 88px; border-radius: 20px; box-shadow: 0 0 0 1px var(--borda); margin: 2rem 0 0; }
+header, main, footer { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
+main header { padding: 0; }
+h1 { font-size: 1.875rem; line-height: 1.2; margin: 1.75rem 0 .75rem; letter-spacing: -.01em; }
+h2 { font-size: 1.3rem; line-height: 1.3; margin: 2.5rem 0 .75rem; padding-top: 1.25rem; border-top: 1px solid var(--borda); }
+h3 { font-size: 1.05rem; line-height: 1.4; margin: 1.5rem 0 .4rem; }
+p, ul, ol { margin: 0 0 1rem; }
+ul, ol { padding-left: 1.4rem; }
+li { margin: 0 0 .5rem; }
+li::marker { color: var(--marcador); }
+a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 3px; overflow-wrap: anywhere; }
+a:hover, a:focus-visible { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; border-radius: 2px; }
+b, strong { font-weight: 600; color: var(--texto); }
+sup { line-height: 0; }
+.lead { font-size: 1.15rem; }
+.muted, .meta { color: var(--texto-2); }
+.card, nav.toc, address { background: var(--cartao); border: 1px solid var(--borda); border-radius: 12px; padding: 1rem 1.25rem; margin: 0 0 1rem; font-style: normal; }
+.card > :last-child, nav.toc > :last-child, address > :last-child { margin-bottom: 0; }
+nav.toc { margin: 1.5rem 0; }
+nav.toc h2 { margin: 0 0 .5rem; padding: 0; border: 0; font-size: 1rem; }
+nav.toc ol { margin: 0; padding-left: 1.25rem; }
+nav.toc li { margin: 0 0 .25rem; }
+footer { margin-top: 2.5rem; padding-top: 1rem; padding-bottom: 2.5rem; border-top: 1px solid var(--borda); color: var(--texto-2); font-size: .95rem; }
+footer a { margin-right: 1rem; }
+.linguas b { margin-right: 1rem; }
+</style>
+</head>
+<body>
+<div class="marca"><a href="index.html"><svg class="icone" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><rect width="1024" height="1024" fill="#16181D"/><path d="M479.15 524.64L544.85 458.93L292.14 395.75L226.44 461.46Z" fill="#FFC629"/><path d="M499.36 544.85L565.07 479.15L628.25 731.86L562.54 797.56Z" fill="#FFC629"/><path d="M560.01 443.77L625.72 378.06L427.6 328.53L361.89 394.24Z" fill="#DB3127"/><path d="M580.23 463.99L645.94 398.28L695.47 596.4L629.76 662.11Z" fill="#DB3127"/><path d="M640.88 362.9L706.59 297.2L567.09 262.32L501.39 328.03Z" fill="#45B4EE"/><path d="M661.1 383.12L726.8 317.41L761.68 456.91L695.97 522.61Z" fill="#45B4EE"/></svg><span>Archery Score Log: Featherow</span></a></div>
+<header>
+<svg class="icone-grande" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><rect width="1024" height="1024" fill="#16181D"/><path d="M479.15 524.64L544.85 458.93L292.14 395.75L226.44 461.46Z" fill="#FFC629"/><path d="M499.36 544.85L565.07 479.15L628.25 731.86L562.54 797.56Z" fill="#FFC629"/><path d="M560.01 443.77L625.72 378.06L427.6 328.53L361.89 394.24Z" fill="#DB3127"/><path d="M580.23 463.99L645.94 398.28L695.47 596.4L629.76 662.11Z" fill="#DB3127"/><path d="M640.88 362.9L706.59 297.2L567.09 262.32L501.39 328.03Z" fill="#45B4EE"/><path d="M661.1 383.12L726.8 317.41L761.68 456.91L695.97 522.61Z" fill="#45B4EE"/></svg>
+<h1>Archery Score Log: Featherow 使用說明</h1>
+<p class="lead">打開就是靶紙的射箭紀錄：點一下每支箭射中的位置，存下瞄準刻度，看著平均一步步往上爬。</p>
+<p class="muted">Archery Score Log: Featherow 是適用於 iPhone 和 Android 的 App，在兩家商店各自提供本 App 的國家和地區，可從 App Store 和 Google Play 下載。它在你的手機上名稱為 Featherow，由 DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA 發行。</p>
+</header>
+
+<main>
+<section aria-labelledby="help">
+<h2 id="help">聯絡我們</h2>
+<div class="card">
+<p>我們的電子郵件地址是 <a href="mailto:suporte@dakasa.me?subject=Featherow">suporte@dakasa.me</a>。</p>
+<p>在 App 裡點<b>設定</b>，再點<b>寫信給我們</b>。你的郵件 App 會打開，並帶入我們的地址和 App 版本。</p>
+</div>
+<p>為了能幫上忙，請告訴我們：</p>
+<ul>
+<li>你用的是 iPhone 還是 Android 手機；</li>
+<li>App 版本，位置在<b>設定 &gt; 關於 Featherow</b>；</li>
+<li>當時你在做什麼、發生了什麼事；</li>
+<li>如果與購買有關，請附上 App Store 或 Google Play 收據上的訂單編號。</li>
+</ul>
+<p>少了某個賽制，或是某個數字有誤？請告訴我們距離、每回箭數、回數和靶紙，以及哪裡是這樣射的。</p>
+</section>
+
+<section aria-labelledby="restore">
+<h2 id="restore">回復購買項目</h2>
+<p>本 App 沒有帳號。Featherow Pro 和「移除廣告」屬於當初購買它們的 App Store 或 Google Play 帳號。如果你重新安裝了 App 或換了手機，請先在手機上登入同一個帳號，然後：</p>
+<ol>
+<li>打開 App，點<b>設定</b>。</li>
+<li>點<b>回復購買項目</b>。</li>
+</ol>
+<p>Featherow Pro 畫面上也有相同功能的按鈕，名稱是<b>回復購買</b>。購買項目無法跨商店轉移：在 iPhone 上買的無法在 Android 手機上回復，反過來也一樣。</p>
+<p>如果 App 顯示沒有任何購買項目，請確認手機已連上網路，而且登入的是當初購買的帳號。如果還是不行，請附上收據上的訂單編號寫信給我們。</p>
+</section>
+
+<section aria-labelledby="subscription">
+<h2 id="subscription">管理或取消 Featherow Pro</h2>
+<p>訂閱的收費與管理由 Apple 或 Google 負責。你可以隨時變更或取消。</p>
+
+<h3>在 App 內</h3>
+<p>訂閱有效時，點<b>設定</b>，再點<b>Featherow Pro</b>，然後點<b>管理訂閱</b>，就會打開你的 App Store 或 Google Play 訂閱項目。</p>
+
+<h3>在 iPhone 上</h3>
+<ol>
+<li>打開 iPhone 的<b>設定</b>，點你的名字。</li>
+<li>點<b>訂閱項目</b>。</li>
+<li>點 Featherow Pro，再點<b>取消訂閱</b>。</li>
+</ol>
+<p>也可以直接前往<a href="https://apps.apple.com/account/subscriptions">你的 App Store 訂閱項目</a>。</p>
+
+<h3>在 Android 手機上</h3>
+<ol>
+<li>打開<b>Google Play 商店</b>。</li>
+<li>點你的個人資料圖示，再點<b>付款和訂閱</b>、<b>訂閱</b>。</li>
+<li>選擇 Featherow Pro，點<b>取消訂閱</b>。</li>
+</ol>
+<p>也可以直接前往<a href="https://play.google.com/store/account/subscriptions">你的 Google Play 訂閱項目</a>。</p>
+
+<h3>注意事項</h3>
+<ul>
+<li>若不想被收取下一期費用，請在目前這期結束前取消：App Store 需至少提前 24 小時；Google Play 在續訂前任何時間皆可。年訂閱的免費試用也是如此。</li>
+<li>刪除 App 並不會取消訂閱。</li>
+<li>取消後，Pro 會持續有效到已付費期間或試用期結束。</li>
+<li>「移除廣告」是一次性付費，不是訂閱，沒有需要取消的項目。</li>
+<li>付款、退款，以及法律有規定時的解約權，由 Apple 和 Google 依各自的規定處理。App Store 請到 <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a> 申請；Google Play 請參閱<a href="https://support.google.com/googleplay/answer/2479637?hl=zh-Hant">退款說明頁面</a>。<a href="terms-of-use.html#withdrawal">使用條款</a>有更詳細的說明。</li>
+</ul>
+</section>
+
+<section aria-labelledby="plans">
+<h2 id="plans">免費版有什麼、Pro 多了什麼</h2>
+<p>免費即可在靶紙或按鍵上為任何賽制計分、自訂賽制、設定目標、寫筆記、新增所有的弓，並開啟練習提醒。免費版在紀錄、圖表和平均中顯示你最近 10 局，可存 3 個瞄準刻度，並顯示 Google AdMob 廣告。較早的局永遠不會被刪除，仍保留在你的手機裡。</p>
+<ul>
+<li><b>Featherow Pro</b> 是月訂閱或年訂閱。它開啟從第一局起的每一局、所有瞄準刻度（含兩個刻度之間的推估值）、每個賽制和每把弓的等級，以及 PDF 記分表，並移除廣告。首次訂閱者選年訂閱方案時，在商店允許的情況下可免費試用 7 天。</li>
+<li><b>移除廣告</b>是一次性付費，只移除廣告，不含其他功能。</li>
+</ul>
+<p>App Store 或 Google Play 會在你確認之前顯示價格。要查看方案，請點<b>設定</b>，再點<b>Featherow Pro</b>。</p>
+</section>
+
+<section aria-labelledby="questions">
+<h2 id="questions">常見問題</h2>
+<h3>怎麼記一支箭的分數？</h3>
+<p>在靶紙上點箭射中的位置。手指按住時，放大鏡會顯示精確落點和分數。你也可以點<b>改用按鍵</b>直接輸入分數。如果記錯了，點<b>復原</b>，或點那支箭的分數來修改。</p>
+<h3>射到一半把 App 關掉會怎樣？</h3>
+<p>什麼都不會遺失。每支箭一記下就立即儲存，這一局會在<b>計分</b>頁等你。</p>
+<h3>清單裡沒有我的賽制，怎麼辦？</h3>
+<p>在<b>計分</b>頁點<b>換賽制</b>，再點<b>自訂賽制</b>。設定距離、箭數、回數和靶紙，就會加進你的清單。</p>
+<h3>壓線的箭怎麼計分？</h3>
+<p>算較高的分數。靶紙依照你弓的箭徑判定，箭徑在<b>設定 &gt; 我的弓</b>裡設定。如果你的社團或比賽有不同判定，請修改那支箭的分數。</p>
+<h3>怎麼變更廣告選項？</h3>
+<p>在歐洲經濟區、英國和瑞士，Google 的訊息會詢問你的選擇。要變更時，點<b>設定</b>，再點<b>廣告隱私</b>；如果你所在地有可選擇的項目，就會出現這個選項。在 Android 上，任何國家和地區都可以在手機設定中刪除廣告 ID。在 iPhone 上，廣告一律不做個人化。<a href="privacy-policy.html#choices">隱私權政策</a>有詳細說明。</p>
+</section>
+
+<section aria-labelledby="rounds">
+<h2 id="rounds">賽制與等級</h2>
+<p>賽制格式是客觀事實：箭數、回數、距離、靶紙和滿分。我們依現行規則核對過，名稱、說明和圖案則是我們自己的。等級也是我們自己訂的：每個等級都是該賽制滿分的一個比例。</p>
+<p><b>獨立開發的 App。與任何射箭協會或賽事沒有關聯，也未獲其贊助或背書。名稱屬於各自的所有人。等級是個人推估，不是官方成績。</b></p>
+</section>
+
+<section aria-labelledby="data">
+<h2 id="data">你的資料</h2>
+<ul>
+<li>你的紀錄、弓、瞄準刻度和設定只存在你的手機及其備份裡。我們看不到，也無法幫你找回。</li>
+<li>離線也能計分。App 只在顯示廣告、查驗購買項目和打開連結時使用網路。</li>
+<li><a href="privacy-policy.html">隱私權政策</a>說明 Google 和 RevenueCat 會收到什麼，以及如何行使你的權利。</li>
+</ul>
+</section>
+
+<section aria-labelledby="publisher">
+<h2 id="publisher">發行者</h2>
+<address>
+<b>DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</b><br>
+Estr. João Ducim 12, Jardim Jamaica<br>
+Santo André – SP, 09185-000<br>
+巴西<br>
+電子郵件：<a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a>
+</address>
+</section>
+</main>
+
+<footer>
+<nav class="linguas" aria-label="語言">
+<p><a href="../index.html" lang="en" hreflang="en">English</a>
+<a href="../cs/index.html" lang="cs" hreflang="cs">Čeština</a>
+<a href="../da/index.html" lang="da" hreflang="da">Dansk</a>
+<a href="../de/index.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/index.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/index.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hr/index.html" lang="hr" hreflang="hr">Hrvatski</a>
+<a href="../it/index.html" lang="it" hreflang="it">Italiano</a>
+<a href="../lt/index.html" lang="lt" hreflang="lt">Lietuvių</a>
+<a href="../hu/index.html" lang="hu" hreflang="hu">Magyar</a>
+<a href="../nl/index.html" lang="nl" hreflang="nl">Nederlands</a>
+<a href="../nb/index.html" lang="nb" hreflang="nb">Norsk</a>
+<a href="../pl/index.html" lang="pl" hreflang="pl">Polski</a>
+<a href="../pt/index.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ro/index.html" lang="ro" hreflang="ro">Română</a>
+<a href="../sk/index.html" lang="sk" hreflang="sk">Slovenčina</a>
+<a href="../sr/index.html" lang="sr-Latn" hreflang="sr-Latn">Srpski</a>
+<a href="../fi/index.html" lang="fi" hreflang="fi">Suomi</a>
+<a href="../sv/index.html" lang="sv" hreflang="sv">Svenska</a>
+<a href="../el/index.html" lang="el" hreflang="el">Ελληνικά</a>
+<a href="../bg/index.html" lang="bg" hreflang="bg">Български</a>
+<a href="../ru/index.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../uk/index.html" lang="uk" hreflang="uk">Українська</a>
+<a href="../th/index.html" lang="th" hreflang="th">ไทย</a>
+<a href="../ko/index.html" lang="ko" hreflang="ko">한국어</a>
+<a href="../ja/index.html" lang="ja" hreflang="ja">日本語</a>
+<b lang="zh-Hant-TW">繁體中文</b></p>
+</nav>
+<p><a href="index.html">使用說明</a> <a href="privacy-policy.html">隱私權政策</a> <a href="terms-of-use.html">使用條款</a> <a href="https://dakasa-app-store.github.io/">發行者網站</a></p>
+<p>© 2026 DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Помощь по приложению Стрельба из лука: Featherow для iPhone и Android. Напишите нам, восстановите покупки, управляйте подпиской Featherow Pro или отмените её и узнайте, как работают упражнения и уровни.">
+<title>Помощь – Стрельба из лука: Featherow</title>
+<meta name="theme-color" content="#F1F3F6">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDI0IDEwMjQiPjxyZWN0IHdpZHRoPSIxMDI0IiBoZWlnaHQ9IjEwMjQiIHJ4PSIyMjAiIGZpbGw9IiMxNjE4MUQiLz48cGF0aCBkPSJNNDc5LjE1IDUyNC42NEw1NDQuODUgNDU4LjkzTDI5Mi4xNCAzOTUuNzVMMjI2LjQ0IDQ2MS40NloiIGZpbGw9IiNGRkM2MjkiLz48cGF0aCBkPSJNNDk5LjM2IDU0NC44NUw1NjUuMDcgNDc5LjE1TDYyOC4yNSA3MzEuODZMNTYyLjU0IDc5Ny41NloiIGZpbGw9IiNGRkM2MjkiLz48cGF0aCBkPSJNNTYwLjAxIDQ0My43N0w2MjUuNzIgMzc4LjA2TDQyNy42IDMyOC41M0wzNjEuODkgMzk0LjI0WiIgZmlsbD0iI0RCMzEyNyIvPjxwYXRoIGQ9Ik01ODAuMjMgNDYzLjk5TDY0NS45NCAzOTguMjhMNjk1LjQ3IDU5Ni40TDYyOS43NiA2NjIuMTFaIiBmaWxsPSIjREIzMTI3Ii8+PHBhdGggZD0iTTY0MC44OCAzNjIuOUw3MDYuNTkgMjk3LjJMNTY3LjA5IDI2Mi4zMkw1MDEuMzkgMzI4LjAzWiIgZmlsbD0iIzQ1QjRFRSIvPjxwYXRoIGQ9Ik02NjEuMSAzODMuMTJMNzI2LjggMzE3LjQxTDc2MS42OCA0NTYuOTFMNjk1Ljk3IDUyMi42MVoiIGZpbGw9IiM0NUI0RUUiLz48L3N2Zz4=">
+<style>
+/* Archery Score Log: Featherow: colors of the design (src/cores.ts): paper, carbon and a darker blue for links. */
+:root {
+  color-scheme: light;
+  --fundo: #F1F3F6;
+  --fundo-marca: #FFFFFF;
+  --cartao: #FFFFFF;
+  --borda: #DCE0E6;
+  --texto: #16181D;
+  --texto-2: #4E5561;
+  --link: #1B5FA8;
+  --marcador: #7C8491;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; background: var(--fundo); color: var(--texto); font: 1.0625rem/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; overflow-wrap: break-word; }
+.marca { border-bottom: 1px solid var(--borda); background: var(--fundo-marca); }
+.marca a { display: flex; align-items: center; gap: .75rem; max-width: 44rem; margin: 0 auto; padding: .875rem 1.25rem; color: var(--texto); text-decoration: none; font-weight: 600; letter-spacing: .01em; }
+.marca a:hover span, .marca a:focus-visible span { text-decoration: underline; text-underline-offset: 3px; }
+.icone { display: block; flex: none; width: 40px; height: 40px; border-radius: 9px; box-shadow: 0 0 0 1px var(--borda); }
+.icone-grande { display: block; width: 88px; height: 88px; border-radius: 20px; box-shadow: 0 0 0 1px var(--borda); margin: 2rem 0 0; }
+header, main, footer { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
+main header { padding: 0; }
+h1 { font-size: 1.875rem; line-height: 1.2; margin: 1.75rem 0 .75rem; letter-spacing: -.01em; }
+h2 { font-size: 1.3rem; line-height: 1.3; margin: 2.5rem 0 .75rem; padding-top: 1.25rem; border-top: 1px solid var(--borda); }
+h3 { font-size: 1.05rem; line-height: 1.4; margin: 1.5rem 0 .4rem; }
+p, ul, ol { margin: 0 0 1rem; }
+ul, ol { padding-left: 1.4rem; }
+li { margin: 0 0 .5rem; }
+li::marker { color: var(--marcador); }
+a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 3px; overflow-wrap: anywhere; }
+a:hover, a:focus-visible { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; border-radius: 2px; }
+b, strong { font-weight: 600; color: var(--texto); }
+sup { line-height: 0; }
+.lead { font-size: 1.15rem; }
+.muted, .meta { color: var(--texto-2); }
+.card, nav.toc, address { background: var(--cartao); border: 1px solid var(--borda); border-radius: 12px; padding: 1rem 1.25rem; margin: 0 0 1rem; font-style: normal; }
+.card > :last-child, nav.toc > :last-child, address > :last-child { margin-bottom: 0; }
+nav.toc { margin: 1.5rem 0; }
+nav.toc h2 { margin: 0 0 .5rem; padding: 0; border: 0; font-size: 1rem; }
+nav.toc ol { margin: 0; padding-left: 1.25rem; }
+nav.toc li { margin: 0 0 .25rem; }
+footer { margin-top: 2.5rem; padding-top: 1rem; padding-bottom: 2.5rem; border-top: 1px solid var(--borda); color: var(--texto-2); font-size: .95rem; }
+footer a { margin-right: 1rem; }
+.linguas b { margin-right: 1rem; }
+</style>
+</head>
+<body>
+<div class="marca"><a href="index.html"><svg class="icone" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><rect width="1024" height="1024" fill="#16181D"/><path d="M479.15 524.64L544.85 458.93L292.14 395.75L226.44 461.46Z" fill="#FFC629"/><path d="M499.36 544.85L565.07 479.15L628.25 731.86L562.54 797.56Z" fill="#FFC629"/><path d="M560.01 443.77L625.72 378.06L427.6 328.53L361.89 394.24Z" fill="#DB3127"/><path d="M580.23 463.99L645.94 398.28L695.47 596.4L629.76 662.11Z" fill="#DB3127"/><path d="M640.88 362.9L706.59 297.2L567.09 262.32L501.39 328.03Z" fill="#45B4EE"/><path d="M661.1 383.12L726.8 317.41L761.68 456.91L695.97 522.61Z" fill="#45B4EE"/></svg><span>Стрельба из лука: Featherow</span></a></div>
+<header>
+<svg class="icone-grande" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><rect width="1024" height="1024" fill="#16181D"/><path d="M479.15 524.64L544.85 458.93L292.14 395.75L226.44 461.46Z" fill="#FFC629"/><path d="M499.36 544.85L565.07 479.15L628.25 731.86L562.54 797.56Z" fill="#FFC629"/><path d="M560.01 443.77L625.72 378.06L427.6 328.53L361.89 394.24Z" fill="#DB3127"/><path d="M580.23 463.99L645.94 398.28L695.47 596.4L629.76 662.11Z" fill="#DB3127"/><path d="M640.88 362.9L706.59 297.2L567.09 262.32L501.39 328.03Z" fill="#45B4EE"/><path d="M661.1 383.12L726.8 317.41L761.68 456.91L695.97 522.61Z" fill="#45B4EE"/></svg>
+<h1>Помощь: Стрельба из лука: Featherow</h1>
+<p class="lead">Дневник лучника, который открывается с мишени: нажмите, куда попала каждая стрела, храните метки прицела и смотрите, как растёт ваш средний балл.</p>
+<p class="muted">Стрельба из лука: Featherow: приложение для iPhone и Android, доступное в App Store и Google Play в странах, где каждый из магазинов его предлагает. На телефоне оно называется Featherow. Издатель: DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA.</p>
+</header>
+
+<main>
+<section aria-labelledby="help">
+<h2 id="help">Напишите нам</h2>
+<div class="card">
+<p>Наш электронный адрес: <a href="mailto:suporte@dakasa.me?subject=Featherow">suporte@dakasa.me</a>.</p>
+<p>В приложении нажмите <b>Настройки</b>, затем <b>Напишите нам</b>. Откроется ваша почтовая программа с нашим адресом и версией приложения.</p>
+</div>
+<p>Чтобы мы могли помочь, напишите нам:</p>
+<ul>
+<li>пользуетесь вы iPhone или телефоном на Android;</li>
+<li>версию приложения, она указана в <b>Настройки &gt; О Featherow</b>;</li>
+<li>что вы делали и что произошло;</li>
+<li>если речь о покупке, номер заказа из чека App Store или Google Play.</li>
+</ul>
+<p>Не хватает какого-то упражнения или какое-то число неверно? Напишите нам дистанцию, число стрел в серии, число серий и мишень, а также где это упражнение стреляют именно так.</p>
+</section>
+
+<section aria-labelledby="restore">
+<h2 id="restore">Восстановление покупок</h2>
+<p>В приложении нет учётных записей. Featherow Pro и «Убрать рекламу» принадлежат учётной записи App Store или Google Play, с которой они куплены. Если вы переустановили приложение или сменили телефон, войдите на телефоне в ту же учётную запись, а затем:</p>
+<ol>
+<li>Откройте приложение и нажмите <b>Настройки</b>.</li>
+<li>Нажмите <b>Восстановить покупки</b>.</li>
+</ol>
+<p>На экране Featherow Pro есть та же кнопка с названием <b>Восстановить</b>. Покупки не переносятся из одного магазина в другой: купленное на iPhone нельзя восстановить на телефоне с Android и наоборот.</p>
+<p>Если приложение сообщает, что покупок нет, проверьте, подключён ли телефон к интернету и та ли это учётная запись, с которой вы покупали. Если не помогло, напишите нам и укажите номер заказа из чека.</p>
+</section>
+
+<section aria-labelledby="subscription">
+<h2 id="subscription">Как управлять Featherow Pro или отменить её</h2>
+<p>Деньги за подписки списывают и самими подписками управляют Apple или Google. Вы можете в любое время изменить или отменить свою.</p>
+
+<h3>В приложении</h3>
+<p>Если подписка действует, нажмите <b>Настройки</b>, затем <b>Featherow Pro</b>, затем <b>Управлять подпиской</b>. Откроются ваши подписки в App Store или Google Play.</p>
+
+<h3>На iPhone</h3>
+<ol>
+<li>Откройте <b>Настройки</b> на iPhone и нажмите на своё имя.</li>
+<li>Нажмите <b>Подписки</b>.</li>
+<li>Нажмите Featherow Pro, а затем <b>Отменить подписку</b>.</li>
+</ol>
+<p>Можно также сразу открыть <a href="https://apps.apple.com/account/subscriptions">ваши подписки в App Store</a>.</p>
+
+<h3>На телефоне с Android</h3>
+<ol>
+<li>Откройте <b>Google Play Маркет</b>.</li>
+<li>Нажмите на значок профиля, затем <b>Платежи и подписки</b> и <b>Подписки</b>.</li>
+<li>Выберите Featherow Pro и нажмите <b>Отменить подписку</b>.</li>
+</ol>
+<p>Можно также сразу открыть <a href="https://play.google.com/store/account/subscriptions">ваши подписки в Google Play</a>.</p>
+
+<h3>Полезно знать</h3>
+<ul>
+<li>Чтобы не платить за следующий период, отмените подписку до конца текущего: в App Store не меньше чем за 24 часа, в Google Play в любое время до продления. То же относится к бесплатному пробному периоду годового плана.</li>
+<li>Удаление приложения не отменяет подписку.</li>
+<li>После отмены Pro действует до конца оплаченного или пробного периода.</li>
+<li>«Убрать рекламу»: разовый платёж, а не подписка: отменять нечего.</li>
+<li>Платежи, возврат денег и, где это предусмотрено законом, право на отказ Apple и Google рассматривают по своим правилам. Для App Store подайте запрос на <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. Для Google Play смотрите <a href="https://support.google.com/googleplay/answer/2479637?hl=ru">справку о возврате денег</a>. Подробнее это объяснено в <a href="terms-of-use.html#withdrawal">условиях использования</a>.</li>
+</ul>
+</section>
+
+<section aria-labelledby="plans">
+<h2 id="plans">Что бесплатно, а что добавляет Pro</h2>
+<p>Бесплатно можно записывать очки каждого упражнения на мишени или с клавиатуры, создавать свои упражнения, ставить цели, писать заметки, добавлять все свои луки и включать напоминания о тренировках. Бесплатная версия показывает 10 последних упражнений в дневнике, на графике и в средних, хранит 3 метки прицела и показывает рекламу Google AdMob. Старые упражнения никогда не удаляются: они остаются на телефоне.</p>
+<ul>
+<li><b>Featherow Pro</b> это месячная или годовая подписка. Она открывает все упражнения с первого, все ваши метки прицела с оценкой между двумя метками, уровни для каждого упражнения и лука, карточку в PDF и убирает рекламу. Годовой план даёт 7 дней бесплатно тем, кто подписывается впервые, если это позволяет магазин.</li>
+<li><b>Убрать рекламу</b>: разовый платёж, который убирает рекламу и ничего больше.</li>
+</ul>
+<p>Цену App Store или Google Play покажет перед подтверждением. Чтобы увидеть планы, нажмите <b>Настройки</b>, а затем <b>Featherow Pro</b>.</p>
+</section>
+
+<section aria-labelledby="questions">
+<h2 id="questions">Частые вопросы</h2>
+<h3>Как записать стрелу?</h3>
+<p>Нажмите на мишень там, куда попала стрела. Пока палец на экране, лупа показывает точное место и очки. Можно также нажать <b>Клавиатура</b> и ввести значения. Если ошиблись, нажмите <b>Отменить</b> или значение стрелы, чтобы изменить его.</p>
+<h3>Что будет, если закрыть приложение посреди упражнения?</h3>
+<p>Ничего не пропадёт. Каждая стрела сохраняется сразу, как только вы её записываете, а упражнение ждёт вас в разделе <b>Стрельба</b>.</p>
+<h3>Моего упражнения нет в списке. Что делать?</h3>
+<p>В разделе <b>Стрельба</b> нажмите <b>Сменить упражнение</b>, а затем <b>Создать своё упражнение</b>. Выберите дистанцию, стрелы, серии и мишень, и упражнение появится в вашем списке.</p>
+<h3>Как считается стрела, касающаяся линии?</h3>
+<p>Она засчитывается по большему достоинству. Мишень учитывает диаметр стрелы вашего лука, который вы задаёте в <b>Настройки &gt; Луки</b>. Если в вашем клубе или на соревнованиях решают иначе, измените значение стрелы.</p>
+<h3>Как изменить выбор по рекламе?</h3>
+<p>В Европейской экономической зоне, Великобритании и Швейцарии об этом спрашивает сообщение от Google. Чтобы изменить ответ, нажмите <b>Настройки</b>, а затем <b>Конфиденциальность рекламы</b>: этот пункт есть, если там, где вы живёте, есть что выбирать. На Android можно также удалить рекламный идентификатор в настройках телефона в любой стране. На iPhone реклама никогда не персонализируется. Подробно это объяснено в <a href="privacy-policy.html#choices">политике конфиденциальности</a>.</p>
+</section>
+
+<section aria-labelledby="rounds">
+<h2 id="rounds">Упражнения и уровни</h2>
+<p>Форматы упражнений являются фактами: стрелы, серии, дистанция, мишень и максимальная сумма. Мы сверили их с действующими правилами, а названия, описания и рисунки наши собственные. Уровни тоже наши: каждый соответствует доле максимальной суммы упражнения.</p>
+<p><b>Независимое приложение. Не связано ни с одной федерацией или соревнованием по стрельбе из лука, не спонсируется и не одобрено ими. Названия принадлежат их владельцам. Уровни являются личными оценками, а не результатами соревнований.</b></p>
+</section>
+
+<section aria-labelledby="data">
+<h2 id="data">Ваши данные</h2>
+<ul>
+<li>Ваши упражнения, луки, метки прицела и настройки хранятся только на телефоне и в его резервной копии. Мы не можем ни увидеть, ни восстановить их.</li>
+<li>Записывать очки можно без интернета. Интернет нужен приложению для рекламы, проверки покупок и открытия ссылок.</li>
+<li><a href="privacy-policy.html">Политика конфиденциальности</a> объясняет, что получают Google и RevenueCat и как воспользоваться своими правами.</li>
+</ul>
+</section>
+
+<section aria-labelledby="publisher">
+<h2 id="publisher">Издатель</h2>
+<address>
+<b>DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</b><br>
+Estr. João Ducim 12, Jardim Jamaica<br>
+Santo André – SP, 09185-000<br>
+Бразилия<br>
+Эл. почта: <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a>
+</address>
+</section>
+</main>
+
+<footer>
+<nav class="linguas" aria-label="Язык">
+<p><a href="../index.html" lang="en" hreflang="en">English</a>
+<a href="../cs/index.html" lang="cs" hreflang="cs">Čeština</a>
+<a href="../da/index.html" lang="da" hreflang="da">Dansk</a>
+<a href="../de/index.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/index.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/index.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hr/index.html" lang="hr" hreflang="hr">Hrvatski</a>
+<a href="../it/index.html" lang="it" hreflang="it">Italiano</a>
+<a href="../lt/index.html" lang="lt" hreflang="lt">Lietuvių</a>
+<a href="../hu/index.html" lang="hu" hreflang="hu">Magyar</a>
+<a href="../nl/index.html" lang="nl" hreflang="nl">Nederlands</a>
+<a href="../nb/index.html" lang="nb" hreflang="nb">Norsk</a>
+<a href="../pl/index.html" lang="pl" hreflang="pl">Polski</a>
+<a href="../pt/index.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ro/index.html" lang="ro" hreflang="ro">Română</a>
+<a href="../sk/index.html" lang="sk" hreflang="sk">Slovenčina</a>
+<a href="../sr/index.html" lang="sr-Latn" hreflang="sr-Latn">Srpski</a>
+<a href="../fi/index.html" lang="fi" hreflang="fi">Suomi</a>
+<a href="../sv/index.html" lang="sv" hreflang="sv">Svenska</a>
+<a href="../el/index.html" lang="el" hreflang="el">Ελληνικά</a>
+<a href="../bg/index.html" lang="bg" hreflang="bg">Български</a>
+<b lang="ru">Русский</b>
+<a href="../uk/index.html" lang="uk" hreflang="uk">Українська</a>
+<a href="../th/index.html" lang="th" hreflang="th">ไทย</a>
+<a href="../ko/index.html" lang="ko" hreflang="ko">한국어</a>
+<a href="../ja/index.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../zh/index.html" lang="zh-Hant-TW" hreflang="zh-Hant-TW">繁體中文</a></p>
+</nav>
+<p><a href="index.html">Помощь</a> <a href="privacy-policy.html">Политика конфиденциальности</a> <a href="terms-of-use.html">Условия использования</a> <a href="https://dakasa-app-store.github.io/">Сайт издателя</a></p>
+<p>© 2026 DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</p>
+</footer>
+</body>
+</html>

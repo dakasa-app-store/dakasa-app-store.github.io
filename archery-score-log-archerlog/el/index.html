@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Βοήθεια για την εφαρμογή Τοξοβολία &amp; σκορ: Featherow για iPhone και Android. Επικοινωνία, επαναφορά αγορών, διαχείριση ή ακύρωση του Featherow Pro, γύροι και επίπεδα.">
+<title>Βοήθεια – Τοξοβολία &amp; σκορ: Featherow</title>
+<meta name="theme-color" content="#F1F3F6">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDI0IDEwMjQiPjxyZWN0IHdpZHRoPSIxMDI0IiBoZWlnaHQ9IjEwMjQiIHJ4PSIyMjAiIGZpbGw9IiMxNjE4MUQiLz48cGF0aCBkPSJNNDc5LjE1IDUyNC42NEw1NDQuODUgNDU4LjkzTDI5Mi4xNCAzOTUuNzVMMjI2LjQ0IDQ2MS40NloiIGZpbGw9IiNGRkM2MjkiLz48cGF0aCBkPSJNNDk5LjM2IDU0NC44NUw1NjUuMDcgNDc5LjE1TDYyOC4yNSA3MzEuODZMNTYyLjU0IDc5Ny41NloiIGZpbGw9IiNGRkM2MjkiLz48cGF0aCBkPSJNNTYwLjAxIDQ0My43N0w2MjUuNzIgMzc4LjA2TDQyNy42IDMyOC41M0wzNjEuODkgMzk0LjI0WiIgZmlsbD0iI0RCMzEyNyIvPjxwYXRoIGQ9Ik01ODAuMjMgNDYzLjk5TDY0NS45NCAzOTguMjhMNjk1LjQ3IDU5Ni40TDYyOS43NiA2NjIuMTFaIiBmaWxsPSIjREIzMTI3Ii8+PHBhdGggZD0iTTY0MC44OCAzNjIuOUw3MDYuNTkgMjk3LjJMNTY3LjA5IDI2Mi4zMkw1MDEuMzkgMzI4LjAzWiIgZmlsbD0iIzQ1QjRFRSIvPjxwYXRoIGQ9Ik02NjEuMSAzODMuMTJMNzI2LjggMzE3LjQxTDc2MS42OCA0NTYuOTFMNjk1Ljk3IDUyMi42MVoiIGZpbGw9IiM0NUI0RUUiLz48L3N2Zz4=">
+<style>
+/* Archery Score Log: Featherow: colors of the design (src/cores.ts): paper, carbon and a darker blue for links. */
+:root {
+  color-scheme: light;
+  --fundo: #F1F3F6;
+  --fundo-marca: #FFFFFF;
+  --cartao: #FFFFFF;
+  --borda: #DCE0E6;
+  --texto: #16181D;
+  --texto-2: #4E5561;
+  --link: #1B5FA8;
+  --marcador: #7C8491;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; background: var(--fundo); color: var(--texto); font: 1.0625rem/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; overflow-wrap: break-word; }
+.marca { border-bottom: 1px solid var(--borda); background: var(--fundo-marca); }
+.marca a { display: flex; align-items: center; gap: .75rem; max-width: 44rem; margin: 0 auto; padding: .875rem 1.25rem; color: var(--texto); text-decoration: none; font-weight: 600; letter-spacing: .01em; }
+.marca a:hover span, .marca a:focus-visible span { text-decoration: underline; text-underline-offset: 3px; }
+.icone { display: block; flex: none; width: 40px; height: 40px; border-radius: 9px; box-shadow: 0 0 0 1px var(--borda); }
+.icone-grande { display: block; width: 88px; height: 88px; border-radius: 20px; box-shadow: 0 0 0 1px var(--borda); margin: 2rem 0 0; }
+header, main, footer { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
+main header { padding: 0; }
+h1 { font-size: 1.875rem; line-height: 1.2; margin: 1.75rem 0 .75rem; letter-spacing: -.01em; }
+h2 { font-size: 1.3rem; line-height: 1.3; margin: 2.5rem 0 .75rem; padding-top: 1.25rem; border-top: 1px solid var(--borda); }
+h3 { font-size: 1.05rem; line-height: 1.4; margin: 1.5rem 0 .4rem; }
+p, ul, ol { margin: 0 0 1rem; }
+ul, ol { padding-left: 1.4rem; }
+li { margin: 0 0 .5rem; }
+li::marker { color: var(--marcador); }
+a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 3px; overflow-wrap: anywhere; }
+a:hover, a:focus-visible { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; border-radius: 2px; }
+b, strong { font-weight: 600; color: var(--texto); }
+sup { line-height: 0; }
+.lead { font-size: 1.15rem; }
+.muted, .meta { color: var(--texto-2); }
+.card, nav.toc, address { background: var(--cartao); border: 1px solid var(--borda); border-radius: 12px; padding: 1rem 1.25rem; margin: 0 0 1rem; font-style: normal; }
+.card > :last-child, nav.toc > :last-child, address > :last-child { margin-bottom: 0; }
+nav.toc { margin: 1.5rem 0; }
+nav.toc h2 { margin: 0 0 .5rem; padding: 0; border: 0; font-size: 1rem; }
+nav.toc ol { margin: 0; padding-left: 1.25rem; }
+nav.toc li { margin: 0 0 .25rem; }
+footer { margin-top: 2.5rem; padding-top: 1rem; padding-bottom: 2.5rem; border-top: 1px solid var(--borda); color: var(--texto-2); font-size: .95rem; }
+footer a { margin-right: 1rem; }
+.linguas b { margin-right: 1rem; }
+</style>
+</head>
+<body>
+<div class="marca"><a href="index.html"><svg class="icone" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><rect width="1024" height="1024" fill="#16181D"/><path d="M479.15 524.64L544.85 458.93L292.14 395.75L226.44 461.46Z" fill="#FFC629"/><path d="M499.36 544.85L565.07 479.15L628.25 731.86L562.54 797.56Z" fill="#FFC629"/><path d="M560.01 443.77L625.72 378.06L427.6 328.53L361.89 394.24Z" fill="#DB3127"/><path d="M580.23 463.99L645.94 398.28L695.47 596.4L629.76 662.11Z" fill="#DB3127"/><path d="M640.88 362.9L706.59 297.2L567.09 262.32L501.39 328.03Z" fill="#45B4EE"/><path d="M661.1 383.12L726.8 317.41L761.68 456.91L695.97 522.61Z" fill="#45B4EE"/></svg><span>Τοξοβολία &amp; σκορ: Featherow</span></a></div>
+<header>
+<svg class="icone-grande" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><rect width="1024" height="1024" fill="#16181D"/><path d="M479.15 524.64L544.85 458.93L292.14 395.75L226.44 461.46Z" fill="#FFC629"/><path d="M499.36 544.85L565.07 479.15L628.25 731.86L562.54 797.56Z" fill="#FFC629"/><path d="M560.01 443.77L625.72 378.06L427.6 328.53L361.89 394.24Z" fill="#DB3127"/><path d="M580.23 463.99L645.94 398.28L695.47 596.4L629.76 662.11Z" fill="#DB3127"/><path d="M640.88 362.9L706.59 297.2L567.09 262.32L501.39 328.03Z" fill="#45B4EE"/><path d="M661.1 383.12L726.8 317.41L761.68 456.91L695.97 522.61Z" fill="#45B4EE"/></svg>
+<h1>Βοήθεια για το Τοξοβολία &amp; σκορ: Featherow</h1>
+<p class="lead">Το ημερολόγιο τοξοβολίας που ανοίγει πάνω στον στόχο: αγγίζεις εκεί που καρφώθηκε κάθε βέλος, κρατάς τα σημάδια του σκοπεύτρου και βλέπεις τον μέσο όρο σου να ανεβαίνει.</p>
+<p class="muted">Το Τοξοβολία &amp; σκορ: Featherow είναι εφαρμογή για iPhone και Android, διαθέσιμη στο App Store και στο Google Play στις χώρες όπου τη διαθέτει κάθε κατάστημα. Στο κινητό σου λέγεται Featherow. Εκδότης είναι η DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA.</p>
+</header>
+
+<main>
+<section aria-labelledby="help">
+<h2 id="help">Επικοινωνία</h2>
+<div class="card">
+<p>Η διεύθυνση email μας είναι <a href="mailto:suporte@dakasa.me?subject=Featherow">suporte@dakasa.me</a>.</p>
+<p>Στην εφαρμογή, πάτησε <b>Ρυθμίσεις</b> και μετά <b>Γράψε μας</b>. Ανοίγει η εφαρμογή email με τη διεύθυνσή μας και την έκδοση της εφαρμογής.</p>
+</div>
+<p>Για να σε βοηθήσουμε, πες μας:</p>
+<ul>
+<li>αν έχεις iPhone ή κινητό Android·</li>
+<li>την έκδοση της εφαρμογής, που φαίνεται στο <b>Ρυθμίσεις &gt; Για το Featherow</b>·</li>
+<li>τι έκανες και τι συνέβη·</li>
+<li>αν αφορά αγορά, τον αριθμό παραγγελίας από την απόδειξη του App Store ή του Google Play.</li>
+</ul>
+<p>Λείπει κάποιος γύρος ή είναι λάθος ένας αριθμός; Πες μας την απόσταση, τα βέλη ανά σειρά, τον αριθμό σειρών και τον στόχο, και πού ρίχνεται έτσι ο γύρος.</p>
+</section>
+
+<section aria-labelledby="restore">
+<h2 id="restore">Επαναφορά αγορών</h2>
+<p>Η εφαρμογή δεν έχει λογαριασμούς. Το Featherow Pro και η «Αφαίρεση διαφημίσεων» ανήκουν στον λογαριασμό App Store ή Google Play που τα αγόρασε. Αν εγκατέστησες ξανά την εφαρμογή ή άλλαξες κινητό, συνδέσου στον ίδιο λογαριασμό στο κινητό σου και μετά:</p>
+<ol>
+<li>Άνοιξε την εφαρμογή και πάτησε <b>Ρυθμίσεις</b>.</li>
+<li>Πάτησε <b>Επαναφορά αγορών</b>.</li>
+</ol>
+<p>Η οθόνη του Featherow Pro έχει το ίδιο κουμπί, με το όνομα <b>Επαναφορά</b>. Οι αγορές δεν μεταφέρονται από το ένα κατάστημα στο άλλο: ό,τι αγόρασες σε iPhone δεν μπορεί να επανέλθει σε κινητό Android, ούτε το αντίστροφο.</p>
+<p>Αν η εφαρμογή λέει ότι δεν υπάρχουν αγορές, έλεγξε ότι το κινητό είναι συνδεδεμένο στο διαδίκτυο και ότι ο λογαριασμός είναι αυτός με τον οποίο αγόρασες. Αν πάλι δεν λειτουργεί, γράψε μας με τον αριθμό παραγγελίας της απόδειξης.</p>
+</section>
+
+<section aria-labelledby="subscription">
+<h2 id="subscription">Διαχείριση ή ακύρωση του Featherow Pro</h2>
+<p>Τις συνδρομές τις χρεώνουν και τις διαχειρίζονται η Apple ή η Google. Μπορείς να αλλάξεις ή να ακυρώσεις τη δική σου όποτε θέλεις.</p>
+
+<h3>Από την εφαρμογή</h3>
+<p>Με ενεργή συνδρομή, πάτησε <b>Ρυθμίσεις</b>, μετά <b>Featherow Pro</b> και μετά <b>Διαχείριση συνδρομής</b>. Ανοίγουν οι συνδρομές σου στο App Store ή στο Google Play.</p>
+
+<h3>Σε iPhone</h3>
+<ol>
+<li>Άνοιξε τις <b>Ρυθμίσεις</b> του iPhone και πάτησε το όνομά σου.</li>
+<li>Πάτησε <b>Συνδρομές</b>.</li>
+<li>Πάτησε Featherow Pro και μετά <b>Ακύρωση συνδρομής</b>.</li>
+</ol>
+<p>Μπορείς επίσης να πας κατευθείαν στις <a href="https://apps.apple.com/account/subscriptions">συνδρομές σου στο App Store</a>.</p>
+
+<h3>Σε κινητό Android</h3>
+<ol>
+<li>Άνοιξε το <b>Google Play Store</b>.</li>
+<li>Πάτησε το εικονίδιο του προφίλ σου, <b>Πληρωμές και συνδρομές</b> και <b>Συνδρομές</b>.</li>
+<li>Διάλεξε Featherow Pro και πάτησε <b>Ακύρωση συνδρομής</b>.</li>
+</ol>
+<p>Μπορείς επίσης να πας κατευθείαν στις <a href="https://play.google.com/store/account/subscriptions">συνδρομές σου στο Google Play</a>.</p>
+
+<h3>Καλό να ξέρεις</h3>
+<ul>
+<li>Για να μη χρεωθείς την επόμενη περίοδο, ακύρωσε πριν λήξει η τρέχουσα: στο App Store, τουλάχιστον 24 ώρες πριν· στο Google Play, οποιαδήποτε στιγμή πριν από την ανανέωση. Το ίδιο ισχύει για τη δωρεάν δοκιμή του ετήσιου πλάνου.</li>
+<li>Η διαγραφή της εφαρμογής δεν ακυρώνει τη συνδρομή.</li>
+<li>Μετά την ακύρωση, το Pro μένει ενεργό ως το τέλος της πληρωμένης περιόδου ή της δοκιμής.</li>
+<li>Η «Αφαίρεση διαφημίσεων» πληρώνεται μία φορά και δεν είναι συνδρομή: δεν υπάρχει κάτι να ακυρώσεις.</li>
+<li>Η Apple και η Google χειρίζονται τις πληρωμές, τις επιστροφές χρημάτων και, όπου το προβλέπει ο νόμος, το δικαίωμα υπαναχώρησης με τους δικούς τους κανόνες. Για το App Store, κάνε αίτημα στο <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. Για το Google Play, δες <a href="https://support.google.com/googleplay/answer/2479637?hl=el">τη σελίδα βοήθειας για τις επιστροφές χρημάτων</a>. Οι <a href="terms-of-use.html#withdrawal">όροι χρήσης</a> το εξηγούν αναλυτικότερα.</li>
+</ul>
+</section>
+
+<section aria-labelledby="plans">
+<h2 id="plans">Τι είναι δωρεάν και τι προσθέτει το Pro</h2>
+<p>Δωρεάν μπορείς να σημειώνεις κάθε γύρο, στον στόχο ή με τα πλήκτρα, να φτιάχνεις δικούς σου γύρους, να ορίζεις στόχους, να γράφεις σημειώσεις, να προσθέτεις όλα τα τόξα σου και να ενεργοποιείς υπενθυμίσεις προπόνησης. Η δωρεάν έκδοση δείχνει τους 10 τελευταίους γύρους στο ημερολόγιο, στο γράφημα και στους μέσους όρους, κρατά 3 σημάδια σκοπεύτρου και εμφανίζει διαφημίσεις Google AdMob. Οι παλαιότεροι γύροι δεν διαγράφονται ποτέ: μένουν στο κινητό σου.</p>
+<ul>
+<li>Το <b>Featherow Pro</b> είναι μηνιαία ή ετήσια συνδρομή. Ανοίγει όλους τους γύρους από τον πρώτο, όλα τα σημάδια σκοπεύτρου με εκτίμηση ανάμεσα σε δύο σημάδια, τα επίπεδα για κάθε γύρο και τόξο και το φύλλο σκορ σε PDF, και αφαιρεί τις διαφημίσεις. Το ετήσιο πλάνο έχει 7 ημέρες δωρεάν για νέους συνδρομητές, αν το επιτρέπει το κατάστημα.</li>
+<li>Η <b>Αφαίρεση διαφημίσεων</b> είναι εφάπαξ πληρωμή που αφαιρεί μόνο τις διαφημίσεις.</li>
+</ul>
+<p>Το App Store ή το Google Play σου δείχνει την τιμή πριν επιβεβαιώσεις. Για να δεις τα πλάνα, πάτησε <b>Ρυθμίσεις</b> και μετά <b>Featherow Pro</b>.</p>
+</section>
+
+<section aria-labelledby="questions">
+<h2 id="questions">Συχνές ερωτήσεις</h2>
+<h3>Πώς σημειώνω ένα βέλος;</h3>
+<p>Άγγιξε τον στόχο εκεί που καρφώθηκε το βέλος. Όσο κρατάς το δάχτυλο, ένας μεγεθυντικός φακός δείχνει το ακριβές σημείο και την αξία. Μπορείς και να πατήσεις <b>Με πλήκτρα</b> και να περάσεις τις αξίες. Αν κάνεις λάθος, πάτησε <b>Αναίρεση</b> ή πάτησε την αξία του βέλους για να την αλλάξεις.</p>
+<h3>Τι γίνεται αν κλείσω την εφαρμογή στη μέση ενός γύρου;</h3>
+<p>Δεν χάνεται τίποτα. Κάθε βέλος αποθηκεύεται μόλις το σημειώσεις και ο γύρος σε περιμένει στο <b>Σκορ</b>.</p>
+<h3>Ο γύρος μου δεν είναι στη λίστα. Τι κάνω;</h3>
+<p>Στο <b>Σκορ</b>, πάτησε <b>Άλλος γύρος</b> και μετά <b>Φτιάξε δικό σου γύρο</b>. Όρισε την απόσταση, τα βέλη, τις σειρές και τον στόχο, και μπαίνει στη λίστα σου.</p>
+<h3>Πώς μετράει το βέλος που αγγίζει τη γραμμή;</h3>
+<p>Παίρνει τον υψηλότερο δακτύλιο. Ο στόχος χρησιμοποιεί τη διάμετρο βέλους του τόξου σου, που την ορίζεις στο <b>Ρυθμίσεις &gt; Τόξα</b>. Αν ο σύλλογος ή η διοργάνωσή σου κρίνει αλλιώς, άλλαξε την αξία του βέλους.</p>
+<h3>Πώς αλλάζω τις επιλογές μου για τις διαφημίσεις;</h3>
+<p>Στον Ευρωπαϊκό Οικονομικό Χώρο, στο Ηνωμένο Βασίλειο και στην Ελβετία, σου τις ζητά ένα μήνυμα της Google. Για να τις αλλάξεις, πάτησε <b>Ρυθμίσεις</b> και <b>Απόρρητο διαφημίσεων</b>, που εμφανίζεται αν υπάρχουν επιλογές να κάνεις εκεί όπου ζεις. Στο Android μπορείς επίσης να διαγράψεις το αναγνωριστικό διαφήμισης στις ρυθμίσεις του κινητού, σε οποιαδήποτε χώρα. Στο iPhone οι διαφημίσεις δεν εξατομικεύονται ποτέ. Η <a href="privacy-policy.html#choices">πολιτική απορρήτου</a> το εξηγεί αναλυτικά.</p>
+</section>
+
+<section aria-labelledby="rounds">
+<h2 id="rounds">Γύροι και επίπεδα</h2>
+<p>Οι μορφές των γύρων είναι γεγονότα: βέλη, σειρές, απόσταση, στόχος και μέγιστη βαθμολογία. Τις ελέγξαμε με βάση τους ισχύοντες κανόνες, ενώ τα ονόματα, οι περιγραφές και τα σχέδια είναι δικά μας. Δικά μας είναι και τα επίπεδα: το καθένα είναι ποσοστό της μέγιστης βαθμολογίας του γύρου.</p>
+<p><b>Ανεξάρτητη εφαρμογή. Δεν συνδέεται με καμία ομοσπονδία ή διοργάνωση τοξοβολίας, ούτε χορηγείται ή εγκρίνεται από αυτές. Τα ονόματα ανήκουν στους κατόχους τους. Τα επίπεδα είναι προσωπικές εκτιμήσεις, όχι επίσημα αποτελέσματα.</b></p>
+</section>
+
+<section aria-labelledby="data">
+<h2 id="data">Τα δεδομένα σου</h2>
+<ul>
+<li>Οι γύροι, τα τόξα, τα σημάδια και οι ρυθμίσεις σου αποθηκεύονται μόνο στο κινητό σου και στο αντίγραφο ασφαλείας του. Δεν μπορούμε να τα δούμε ούτε να τα ανακτήσουμε.</li>
+<li>Το σκορ λειτουργεί χωρίς σύνδεση. Η εφαρμογή χρησιμοποιεί το διαδίκτυο για τις διαφημίσεις, για τον έλεγχο των αγορών σου και για να ανοίγει συνδέσμους.</li>
+<li>Η <a href="privacy-policy.html">πολιτική απορρήτου</a> εξηγεί τι λαμβάνουν η Google και η RevenueCat και πώς ασκείς τα δικαιώματά σου.</li>
+</ul>
+</section>
+
+<section aria-labelledby="publisher">
+<h2 id="publisher">Εκδότης</h2>
+<address>
+<b>DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</b><br>
+Estr. João Ducim 12, Jardim Jamaica<br>
+Santo André – SP, 09185-000<br>
+Βραζιλία<br>
+Email: <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a>
+</address>
+</section>
+</main>
+
+<footer>
+<nav class="linguas" aria-label="Γλώσσα">
+<p><a href="../index.html" lang="en" hreflang="en">English</a>
+<a href="../cs/index.html" lang="cs" hreflang="cs">Čeština</a>
+<a href="../da/index.html" lang="da" hreflang="da">Dansk</a>
+<a href="../de/index.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/index.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/index.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hr/index.html" lang="hr" hreflang="hr">Hrvatski</a>
+<a href="../it/index.html" lang="it" hreflang="it">Italiano</a>
+<a href="../lt/index.html" lang="lt" hreflang="lt">Lietuvių</a>
+<a href="../hu/index.html" lang="hu" hreflang="hu">Magyar</a>
+<a href="../nl/index.html" lang="nl" hreflang="nl">Nederlands</a>
+<a href="../nb/index.html" lang="nb" hreflang="nb">Norsk</a>
+<a href="../pl/index.html" lang="pl" hreflang="pl">Polski</a>
+<a href="../pt/index.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ro/index.html" lang="ro" hreflang="ro">Română</a>
+<a href="../sk/index.html" lang="sk" hreflang="sk">Slovenčina</a>
+<a href="../sr/index.html" lang="sr-Latn" hreflang="sr-Latn">Srpski</a>
+<a href="../fi/index.html" lang="fi" hreflang="fi">Suomi</a>
+<a href="../sv/index.html" lang="sv" hreflang="sv">Svenska</a>
+<b lang="el">Ελληνικά</b>
+<a href="../bg/index.html" lang="bg" hreflang="bg">Български</a>
+<a href="../ru/index.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../uk/index.html" lang="uk" hreflang="uk">Українська</a>
+<a href="../th/index.html" lang="th" hreflang="th">ไทย</a>
+<a href="../ko/index.html" lang="ko" hreflang="ko">한국어</a>
+<a href="../ja/index.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../zh/index.html" lang="zh-Hant-TW" hreflang="zh-Hant-TW">繁體中文</a></p>
+</nav>
+<p><a href="index.html">Βοήθεια</a> <a href="privacy-policy.html">Πολιτική απορρήτου</a> <a href="terms-of-use.html">Όροι χρήσης</a> <a href="https://dakasa-app-store.github.io/">Ιστότοπος του εκδότη</a></p>
+<p>© 2026 DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</p>
+</footer>
+</body>
+</html>

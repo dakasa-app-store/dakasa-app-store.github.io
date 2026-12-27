@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="sr-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Pomoć za Streličarstvo: Featherow za iPhone i Android. Piši nam, vrati kupovine, upravljaj pretplatom Featherow Pro ili je otkaži i saznaj kako rade runde i nivoi.">
+<title>Pomoć – Streličarstvo: Featherow</title>
+<meta name="theme-color" content="#F1F3F6">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDI0IDEwMjQiPjxyZWN0IHdpZHRoPSIxMDI0IiBoZWlnaHQ9IjEwMjQiIHJ4PSIyMjAiIGZpbGw9IiMxNjE4MUQiLz48cGF0aCBkPSJNNDc5LjE1IDUyNC42NEw1NDQuODUgNDU4LjkzTDI5Mi4xNCAzOTUuNzVMMjI2LjQ0IDQ2MS40NloiIGZpbGw9IiNGRkM2MjkiLz48cGF0aCBkPSJNNDk5LjM2IDU0NC44NUw1NjUuMDcgNDc5LjE1TDYyOC4yNSA3MzEuODZMNTYyLjU0IDc5Ny41NloiIGZpbGw9IiNGRkM2MjkiLz48cGF0aCBkPSJNNTYwLjAxIDQ0My43N0w2MjUuNzIgMzc4LjA2TDQyNy42IDMyOC41M0wzNjEuODkgMzk0LjI0WiIgZmlsbD0iI0RCMzEyNyIvPjxwYXRoIGQ9Ik01ODAuMjMgNDYzLjk5TDY0NS45NCAzOTguMjhMNjk1LjQ3IDU5Ni40TDYyOS43NiA2NjIuMTFaIiBmaWxsPSIjREIzMTI3Ii8+PHBhdGggZD0iTTY0MC44OCAzNjIuOUw3MDYuNTkgMjk3LjJMNTY3LjA5IDI2Mi4zMkw1MDEuMzkgMzI4LjAzWiIgZmlsbD0iIzQ1QjRFRSIvPjxwYXRoIGQ9Ik02NjEuMSAzODMuMTJMNzI2LjggMzE3LjQxTDc2MS42OCA0NTYuOTFMNjk1Ljk3IDUyMi42MVoiIGZpbGw9IiM0NUI0RUUiLz48L3N2Zz4=">
+<style>
+/* Archery Score Log: Featherow: colors of the design (src/cores.ts): paper, carbon and a darker blue for links. */
+:root {
+  color-scheme: light;
+  --fundo: #F1F3F6;
+  --fundo-marca: #FFFFFF;
+  --cartao: #FFFFFF;
+  --borda: #DCE0E6;
+  --texto: #16181D;
+  --texto-2: #4E5561;
+  --link: #1B5FA8;
+  --marcador: #7C8491;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; background: var(--fundo); color: var(--texto); font: 1.0625rem/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; overflow-wrap: break-word; }
+.marca { border-bottom: 1px solid var(--borda); background: var(--fundo-marca); }
+.marca a { display: flex; align-items: center; gap: .75rem; max-width: 44rem; margin: 0 auto; padding: .875rem 1.25rem; color: var(--texto); text-decoration: none; font-weight: 600; letter-spacing: .01em; }
+.marca a:hover span, .marca a:focus-visible span { text-decoration: underline; text-underline-offset: 3px; }
+.icone { display: block; flex: none; width: 40px; height: 40px; border-radius: 9px; box-shadow: 0 0 0 1px var(--borda); }
+.icone-grande { display: block; width: 88px; height: 88px; border-radius: 20px; box-shadow: 0 0 0 1px var(--borda); margin: 2rem 0 0; }
+header, main, footer { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
+main header { padding: 0; }
+h1 { font-size: 1.875rem; line-height: 1.2; margin: 1.75rem 0 .75rem; letter-spacing: -.01em; }
+h2 { font-size: 1.3rem; line-height: 1.3; margin: 2.5rem 0 .75rem; padding-top: 1.25rem; border-top: 1px solid var(--borda); }
+h3 { font-size: 1.05rem; line-height: 1.4; margin: 1.5rem 0 .4rem; }
+p, ul, ol { margin: 0 0 1rem; }
+ul, ol { padding-left: 1.4rem; }
+li { margin: 0 0 .5rem; }
+li::marker { color: var(--marcador); }
+a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 3px; overflow-wrap: anywhere; }
+a:hover, a:focus-visible { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; border-radius: 2px; }
+b, strong { font-weight: 600; color: var(--texto); }
+sup { line-height: 0; }
+.lead { font-size: 1.15rem; }
+.muted, .meta { color: var(--texto-2); }
+.card, nav.toc, address { background: var(--cartao); border: 1px solid var(--borda); border-radius: 12px; padding: 1rem 1.25rem; margin: 0 0 1rem; font-style: normal; }
+.card > :last-child, nav.toc > :last-child, address > :last-child { margin-bottom: 0; }
+nav.toc { margin: 1.5rem 0; }
+nav.toc h2 { margin: 0 0 .5rem; padding: 0; border: 0; font-size: 1rem; }
+nav.toc ol { margin: 0; padding-left: 1.25rem; }
+nav.toc li { margin: 0 0 .25rem; }
+footer { margin-top: 2.5rem; padding-top: 1rem; padding-bottom: 2.5rem; border-top: 1px solid var(--borda); color: var(--texto-2); font-size: .95rem; }
+footer a { margin-right: 1rem; }
+.linguas b { margin-right: 1rem; }
+</style>
+</head>
+<body>
+<div class="marca"><a href="index.html"><svg class="icone" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><rect width="1024" height="1024" fill="#16181D"/><path d="M479.15 524.64L544.85 458.93L292.14 395.75L226.44 461.46Z" fill="#FFC629"/><path d="M499.36 544.85L565.07 479.15L628.25 731.86L562.54 797.56Z" fill="#FFC629"/><path d="M560.01 443.77L625.72 378.06L427.6 328.53L361.89 394.24Z" fill="#DB3127"/><path d="M580.23 463.99L645.94 398.28L695.47 596.4L629.76 662.11Z" fill="#DB3127"/><path d="M640.88 362.9L706.59 297.2L567.09 262.32L501.39 328.03Z" fill="#45B4EE"/><path d="M661.1 383.12L726.8 317.41L761.68 456.91L695.97 522.61Z" fill="#45B4EE"/></svg><span>Streličarstvo: Featherow</span></a></div>
+<header>
+<svg class="icone-grande" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><rect width="1024" height="1024" fill="#16181D"/><path d="M479.15 524.64L544.85 458.93L292.14 395.75L226.44 461.46Z" fill="#FFC629"/><path d="M499.36 544.85L565.07 479.15L628.25 731.86L562.54 797.56Z" fill="#FFC629"/><path d="M560.01 443.77L625.72 378.06L427.6 328.53L361.89 394.24Z" fill="#DB3127"/><path d="M580.23 463.99L645.94 398.28L695.47 596.4L629.76 662.11Z" fill="#DB3127"/><path d="M640.88 362.9L706.59 297.2L567.09 262.32L501.39 328.03Z" fill="#45B4EE"/><path d="M661.1 383.12L726.8 317.41L761.68 456.91L695.97 522.61Z" fill="#45B4EE"/></svg>
+<h1>Pomoć za Streličarstvo: Featherow</h1>
+<p class="lead">Streličarski dnevnik koji se otvara na meti: dodirni mesto svakog pogotka, čuvaj oznake na nišanu i gledaj kako ti prosek raste.</p>
+<p class="muted">Streličarstvo: Featherow je aplikacija za iPhone i Android, dostupna u App Store-u i na Google Play-u u zemljama u kojima je pojedina prodavnica nudi. Na telefonu se zove Featherow. Izdaje je DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA.</p>
+</header>
+
+<main>
+<section aria-labelledby="help">
+<h2 id="help">Piši nam</h2>
+<div class="card">
+<p>Naša imejl adresa je <a href="mailto:suporte@dakasa.me?subject=Featherow">suporte@dakasa.me</a>.</p>
+<p>U aplikaciji dodirni <b>Podešavanja</b>, pa <b>Piši nam</b>. Otvara se tvoja aplikacija za imejl s našom adresom i verzijom aplikacije.</p>
+</div>
+<p>Da bismo ti lakše pomogli, napiši nam:</p>
+<ul>
+<li>da li koristiš iPhone ili Android telefon;</li>
+<li>verziju aplikacije, koja se nalazi u <b>Podešavanja &gt; O aplikaciji Featherow</b>;</li>
+<li>šta si radio/la i šta se desilo;</li>
+<li>ako je reč o kupovini, broj porudžbine s računa iz App Store-a ili Google Play-a.</li>
+</ul>
+<p>Nedostaje neka runda ili je neki broj pogrešan? Javi nam daljinu, broj strela po seriji, broj serija i metu i gde se runda tako gađa.</p>
+</section>
+
+<section aria-labelledby="restore">
+<h2 id="restore">Vraćanje kupovina</h2>
+<p>Aplikacija nema korisničke naloge. Featherow Pro i „Ukloni reklame“ pripadaju App Store ili Google Play nalogu kojim su kupljeni. Ako si ponovo instalirao/la aplikaciju ili promenio/la telefon, prijavi se na telefonu na isti nalog, a zatim:</p>
+<ol>
+<li>Otvori aplikaciju i dodirni <b>Podešavanja</b>.</li>
+<li>Dodirni <b>Vrati kupovine</b>.</li>
+</ol>
+<p>Isto dugme postoji i na ekranu Featherow Pro, pod nazivom <b>Vrati</b>. Kupovine se ne prenose iz jedne prodavnice u drugu: ono što je kupljeno na iPhone-u ne može da se vrati na Android telefonu, ni obrnuto.</p>
+<p>Ako aplikacija kaže da nema kupovina, proveri da li je telefon na internetu i da li je to nalog kojim si kupio/la. Ako i dalje ne radi, piši nam i pošalji broj porudžbine s računa.</p>
+</section>
+
+<section aria-labelledby="subscription">
+<h2 id="subscription">Upravljanje pretplatom Featherow Pro i otkazivanje</h2>
+<p>Pretplate naplaćuju i vode Apple ili Google. Svoju možeš da promeniš ili otkažeš kad god hoćeš.</p>
+
+<h3>Iz aplikacije</h3>
+<p>Uz aktivnu pretplatu dodirni <b>Podešavanja</b>, pa <b>Featherow Pro</b>, pa <b>Upravljaj pretplatom</b>. Otvoriće se tvoje pretplate u App Store-u ili na Google Play-u.</p>
+
+<h3>Na iPhone-u</h3>
+<ol>
+<li>Otvori <b>Podešavanja</b> na iPhone-u i dodirni svoje ime.</li>
+<li>Dodirni <b>Pretplate</b>.</li>
+<li>Dodirni Featherow Pro, pa <b>Otkaži pretplatu</b>.</li>
+</ol>
+<p>Možeš i direktno na <a href="https://apps.apple.com/account/subscriptions">svoje pretplate u App Store-u</a>.</p>
+
+<h3>Na Android telefonu</h3>
+<ol>
+<li>Otvori <b>Google Play prodavnicu</b>.</li>
+<li>Dodirni ikonicu svog profila, <b>Plaćanja i pretplate</b>, pa <b>Pretplate</b>.</li>
+<li>Izaberi Featherow Pro i dodirni <b>Otkaži pretplatu</b>.</li>
+</ol>
+<p>Možeš i direktno na <a href="https://play.google.com/store/account/subscriptions">svoje pretplate na Google Play-u</a>.</p>
+
+<h3>Dobro je znati</h3>
+<ul>
+<li>Da ti se ne bi naplatio sledeći period, otkaži pre isteka tekućeg: u App Store-u najmanje 24&nbsp;sata ranije, na Google Play-u bilo kada pre obnove. Isto važi za besplatni probni period godišnje pretplate.</li>
+<li>Brisanjem aplikacije pretplata se ne otkazuje.</li>
+<li>Posle otkazivanja Pro ostaje aktivan do kraja plaćenog ili probnog perioda.</li>
+<li>„Ukloni reklame“ je jednokratno plaćanje, a ne pretplata: nema šta da se otkazuje.</li>
+<li>Plaćanja, povraćaj novca i, gde to zakon predviđa, pravo na odustanak rešavaju Apple i Google po svojim pravilima. Za App Store zahtev podnesi na <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. Za Google Play pogledaj <a href="https://support.google.com/googleplay/answer/2479637?hl=sr-Latn">stranicu pomoći o povraćaju novca</a>. Više o tome piše u <a href="terms-of-use.html#withdrawal">uslovima korišćenja</a>.</li>
+</ul>
+</section>
+
+<section aria-labelledby="plans">
+<h2 id="plans">Šta je besplatno i šta donosi Pro</h2>
+<p>Besplatno možeš da upisuješ svaku rundu, na meti ili tastaturom, praviš svoje runde, postavljaš ciljeve, pišeš beleške, dodaš sve svoje lukove i uključiš podsetnike za trening. Besplatna verzija prikazuje poslednjih 10 rundi u dnevniku, na grafikonu i u prosecima, čuva 3 oznake na nišanu i prikazuje Google AdMob reklame. Starije runde se nikad ne brišu: ostaju na tvom telefonu.</p>
+<ul>
+<li><b>Featherow Pro</b> je mesečna ili godišnja pretplata. Otvara sve runde od prve, sve oznake na nišanu s procenom između dve oznake, nivoe za svaku rundu i luk i zapisnik u PDF-u i uklanja reklame. Godišnja pretplata dolazi sa 7 besplatnih dana za nove pretplatnike, ako prodavnica to dozvoljava.</li>
+<li><b>Ukloni reklame</b> je jednokratno plaćanje koje uklanja samo reklame.</li>
+</ul>
+<p>App Store ili Google Play prikazuju cenu pre potvrde. Ponudu vidiš tako što dodirneš <b>Podešavanja</b>, pa <b>Featherow Pro</b>.</p>
+</section>
+
+<section aria-labelledby="questions">
+<h2 id="questions">Česta pitanja</h2>
+<h3>Kako se upisuje strela?</h3>
+<p>Dodirni na meti mesto pogotka. Dok držiš prst, lupa pokazuje tačno mesto i vrednost. Možeš da dodirneš i <b>Tastatura</b> i uneseš vrednosti. Ako pogrešiš, dodirni <b>Poništi</b> ili vrednost strele da je promeniš.</p>
+<h3>Šta ako zatvorim aplikaciju usred runde?</h3>
+<p>Ništa se ne gubi. Svaka strela se čuva čim je upišeš, a runda te čeka u <b>Gađanju</b>.</p>
+<h3>Moje runde nema na spisku. Šta da radim?</h3>
+<p>U <b>Gađanju</b> dodirni <b>Promeni rundu</b>, pa <b>Napravi svoju rundu</b>. Namesti daljinu, strele, serije i metu i runda ulazi na tvoj spisak.</p>
+<h3>Kako se boduje strela koja dodiruje liniju?</h3>
+<p>Dobija viši krug. Meta računa sa prečnikom strele tvog luka, koji upisuješ u <b>Podešavanja &gt; Lukovi</b>. Ako se u tvom klubu ili na takmičenju odlučuje drugačije, promeni vrednost strele.</p>
+<h3>Kako da promenim izbor u vezi s reklamama?</h3>
+<p>U Evropskom ekonomskom prostoru, Ujedinjenom Kraljevstvu i Švajcarskoj o tome te pita Google-ova poruka. Da ga promeniš, dodirni <b>Podešavanja</b>, pa <b>Privatnost reklama</b>, što se vidi ako tamo gde živiš postoje mogućnosti izbora. Na Androidu možeš u svakoj zemlji i da obrišeš oglašivački ID u podešavanjima telefona. Na iPhone-u reklame nikad nisu personalizovane. Detalji su u <a href="privacy-policy.html#choices">politici privatnosti</a>.</p>
+</section>
+
+<section aria-labelledby="rounds">
+<h2 id="rounds">Runde i nivoi</h2>
+<p>Formati rundi su činjenice: strele, serije, daljina, meta i najveći rezultat. Proverili smo ih prema pravilima na snazi, a nazivi, opisi i crteži su naši. I nivoi su naši: svaki je udeo najvećeg rezultata runde.</p>
+<p><b>Nezavisna aplikacija. Nije povezana ni sa jednim streličarskim savezom ni takmičenjem, niti je oni sponzorišu ili preporučuju. Nazivi pripadaju svojim vlasnicima. Nivoi su lične procene, a ne zvanični rezultati.</b></p>
+</section>
+
+<section aria-labelledby="data">
+<h2 id="data">Tvoji podaci</h2>
+<ul>
+<li>Tvoje runde, lukovi, oznake na nišanu i podešavanja čuvaju se samo na tvom telefonu i u njegovoj rezervnoj kopiji. Mi ne možemo da ih vidimo ni vratimo.</li>
+<li>Upis rezultata radi bez interneta. Aplikacija koristi internet za reklame, proveru kupovina i otvaranje linkova.</li>
+<li><a href="privacy-policy.html">Politika privatnosti</a> objašnjava šta dobijaju Google i RevenueCat i kako da ostvariš svoja prava.</li>
+</ul>
+</section>
+
+<section aria-labelledby="publisher">
+<h2 id="publisher">Izdavač</h2>
+<address>
+<b>DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</b><br>
+Estr. João Ducim 12, Jardim Jamaica<br>
+Santo André – SP, 09185-000<br>
+Brazil<br>
+Imejl: <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a>
+</address>
+</section>
+</main>
+
+<footer>
+<nav class="linguas" aria-label="Jezik">
+<p><a href="../index.html" lang="en" hreflang="en">English</a>
+<a href="../cs/index.html" lang="cs" hreflang="cs">Čeština</a>
+<a href="../da/index.html" lang="da" hreflang="da">Dansk</a>
+<a href="../de/index.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/index.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/index.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hr/index.html" lang="hr" hreflang="hr">Hrvatski</a>
+<a href="../it/index.html" lang="it" hreflang="it">Italiano</a>
+<a href="../lt/index.html" lang="lt" hreflang="lt">Lietuvių</a>
+<a href="../hu/index.html" lang="hu" hreflang="hu">Magyar</a>
+<a href="../nl/index.html" lang="nl" hreflang="nl">Nederlands</a>
+<a href="../nb/index.html" lang="nb" hreflang="nb">Norsk</a>
+<a href="../pl/index.html" lang="pl" hreflang="pl">Polski</a>
+<a href="../pt/index.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ro/index.html" lang="ro" hreflang="ro">Română</a>
+<a href="../sk/index.html" lang="sk" hreflang="sk">Slovenčina</a>
+<b lang="sr-Latn">Srpski</b>
+<a href="../fi/index.html" lang="fi" hreflang="fi">Suomi</a>
+<a href="../sv/index.html" lang="sv" hreflang="sv">Svenska</a>
+<a href="../el/index.html" lang="el" hreflang="el">Ελληνικά</a>
+<a href="../bg/index.html" lang="bg" hreflang="bg">Български</a>
+<a href="../ru/index.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../uk/index.html" lang="uk" hreflang="uk">Українська</a>
+<a href="../th/index.html" lang="th" hreflang="th">ไทย</a>
+<a href="../ko/index.html" lang="ko" hreflang="ko">한국어</a>
+<a href="../ja/index.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../zh/index.html" lang="zh-Hant-TW" hreflang="zh-Hant-TW">繁體中文</a></p>
+</nav>
+<p><a href="index.html">Pomoć</a> <a href="privacy-policy.html">Politika privatnosti</a> <a href="terms-of-use.html">Uslovi korišćenja</a> <a href="https://dakasa-app-store.github.io/">Sajt izdavača</a></p>
+<p>© 2026 DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</p>
+</footer>
+</body>
+</html>
