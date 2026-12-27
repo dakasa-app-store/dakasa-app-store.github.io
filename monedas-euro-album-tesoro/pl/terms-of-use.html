@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Warunki korzystania z aplikacji Monety euro: Album Tesoro na iOS i Androida, wydawanej przez DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA.">
+<title>Warunki korzystania – Monety euro: Album Tesoro</title>
+<meta name="theme-color" content="#F1F6F3">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDI0IDEwMjQiPjxnIGlkPSJmdW5kbyI+PHJlY3Qgd2lkdGg9IjEwMjQiIGhlaWdodD0iMTAyNCIgcng9IjIyMCIgZmlsbD0iIzE3Njk0QSIvPjwvZz4gPGcgaWQ9ImRlc2VuaG8iIGZpbGw9IiNGRkZGRkYiPiA8cGF0aCBkPSJNMjgyIDQ4NVY0NDNDMjgyIDM1NC44IDM2MC4yIDMxNyA0MzguNCAzMTdINTg1LjZDNjYzLjggMzE3IDc0MiAzNTQuOCA3NDIgNDQzVjQ4NUg2NjEuNDRBMTUwIDE1MCAwIDAgMCAzNjIuNTYgNDg1WiIgZmlsbD0iI0ZGRkZGRiIvPiA8cGF0aCBkPSJNMjgyIDUxMUgzNjIuNTZBMTUwIDE1MCAwIDAgMCA2NjEuNDQgNTExSDc0MlY2NzNBMzQgMzQgMCAwIDEgNzA4IDcwN0gzMTZBMzQgMzQgMCAwIDEgMjgyIDY3M1oiIGZpbGw9IiNGRkZGRkYiLz4gPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMzg4IDQ5OGExMjQgMTI0IDAgMSAwIDI0OCAwYTEyNCAxMjQgMCAxIDAgLTI0OCAwWk00ODkuMSA1MDAuMDFBMzcuMiAzNy4yIDAgMSAxIDUzNC45IDUwMC4wMUw1NTQuMiA1NjkuOUg0NjkuOFoiIGZpbGw9IiNFOUI5M0UiLz4gPC9nPjwvc3ZnPg==">
+<style>
+/* Monety euro: Album Tesoro: colores del diseño (docs/design, prancheta Sistema): papel, tinta y el verde de la hoja para los enlaces.
+   Contraste sobre --fundo: texto 14,8:1; texto-2 7,4:1; link 6,1:1; marcador 3,7:1. */
+:root {
+  color-scheme: light;
+  --fundo: #F1F6F3;
+  --fundo-marca: #FFFFFF;
+  --cartao: #FFFFFF;
+  --borda: #D7E2DC;
+  --texto: #12241C;
+  --texto-2: #40544A;
+  --link: #17694A;
+  --marcador: #6F8379;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; background: var(--fundo); color: var(--texto); font: 1.0625rem/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; overflow-wrap: break-word; }
+.marca { border-bottom: 1px solid var(--borda); background: var(--fundo-marca); }
+.marca a { display: flex; align-items: center; gap: .75rem; max-width: 44rem; margin: 0 auto; padding: .875rem 1.25rem; color: var(--texto); text-decoration: none; font-weight: 600; letter-spacing: .01em; }
+.marca a:hover span, .marca a:focus-visible span { text-decoration: underline; text-underline-offset: 3px; }
+.icone { display: block; flex: none; width: 40px; height: 40px; border-radius: 9px; box-shadow: 0 0 0 1px var(--borda); }
+.icone-grande { display: block; width: 88px; height: 88px; border-radius: 20px; box-shadow: 0 0 0 1px var(--borda); margin: 2rem 0 0; }
+header, main, footer { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
+main header { padding: 0; }
+h1 { font-size: 1.875rem; line-height: 1.2; margin: 1.75rem 0 .75rem; letter-spacing: -.01em; }
+h2 { font-size: 1.3rem; line-height: 1.3; margin: 2.5rem 0 .75rem; padding-top: 1.25rem; border-top: 1px solid var(--borda); }
+h3 { font-size: 1.05rem; line-height: 1.4; margin: 1.5rem 0 .4rem; }
+p, ul, ol { margin: 0 0 1rem; }
+ul, ol { padding-left: 1.4rem; }
+li { margin: 0 0 .5rem; }
+li::marker { color: var(--marcador); }
+a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 3px; overflow-wrap: anywhere; }
+a:hover, a:focus-visible { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; border-radius: 2px; }
+b, strong { font-weight: 600; color: var(--texto); }
+sup { line-height: 0; }
+.lead { font-size: 1.15rem; }
+.muted, .meta { color: var(--texto-2); }
+.card, nav.toc, address { background: var(--cartao); border: 1px solid var(--borda); border-radius: 12px; padding: 1rem 1.25rem; margin: 0 0 1rem; font-style: normal; }
+.card > :last-child, nav.toc > :last-child, address > :last-child { margin-bottom: 0; }
+nav.toc { margin: 1.5rem 0; }
+nav.toc h2 { margin: 0 0 .5rem; padding: 0; border: 0; font-size: 1rem; }
+nav.toc ol { margin: 0; padding-left: 1.25rem; }
+nav.toc li { margin: 0 0 .25rem; }
+footer { margin-top: 2.5rem; padding-top: 1rem; padding-bottom: 2.5rem; border-top: 1px solid var(--borda); color: var(--texto-2); font-size: .95rem; }
+footer a { margin-right: 1rem; }
+.linguas b { margin-right: 1rem; }
+</style>
+</head>
+<body>
+<div class="marca"><a href="index.html"><svg class="icone" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><g id="fundo"><rect width="1024" height="1024" fill="#17694A"/></g> <g id="desenho" fill="#FFFFFF"> <path d="M282 485V443C282 354.8 360.2 317 438.4 317H585.6C663.8 317 742 354.8 742 443V485H661.44A150 150 0 0 0 362.56 485Z" fill="#FFFFFF"/> <path d="M282 511H362.56A150 150 0 0 0 661.44 511H742V673A34 34 0 0 1 708 707H316A34 34 0 0 1 282 673Z" fill="#FFFFFF"/> <path fill-rule="evenodd" d="M388 498a124 124 0 1 0 248 0a124 124 0 1 0 -248 0ZM489.1 500.01A37.2 37.2 0 1 1 534.9 500.01L554.2 569.9H469.8Z" fill="#E9B93E"/> </g></svg><span>Monety euro: Album Tesoro</span></a></div>
+<main>
+<h1>Warunki korzystania z aplikacji Monety euro: Album Tesoro</h1>
+<p class="meta"><strong>Obowiązują od:</strong> 24 grudnia 2026 r.</p>
+
+<p>Niniejsze warunki dotyczą aplikacji Monety euro: Album Tesoro na iOS i Androida („aplikacja”), która w telefonie nazywa się Album Tesoro, a także Album Tesoro Pro i „Usuń reklamy”. Wydaje ją DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA, brazylijska spółka z ograniczoną odpowiedzialnością („my”), i jest oferowana w App Store i Google Play w krajach, w których dany sklep ją udostępnia. Korzystając z aplikacji, akceptujesz te warunki.</p>
+<p>Jeśli pobierasz aplikację z App Store, obowiązuje także standardowa umowa licencyjna Apple (Licensed Application End User License Agreement, <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">https://www.apple.com/legal/internet-services/itunes/dev/stdeula/</a>), a niniejsze warunki ją uzupełniają. Jeśli pobierasz ją z Google Play, obowiązują także warunki Google Play (<a href="https://play.google.com/about/play-terms/">https://play.google.com/about/play-terms/</a>).</p>
+
+<h2 id="independiente">Niezależna aplikacja</h2>
+<p><strong>Monety euro: Album Tesoro to nieoficjalna aplikacja. Nie należy do Europejskiego Banku Centralnego, Komisji Europejskiej ani żadnego rządu i żaden z nich jej nie zatwierdził ani nie sponsoruje.</strong></p>
+<p><strong>Źródła.</strong> Informacje o monetach pochodzą z ogłoszeń w Dzienniku Urzędowym Unii Europejskiej oraz z publicznych stron Europejskiego Banku Centralnego i Komisji Europejskiej. Dane o najnowszych monetach pochodzą od kraju, który je wydaje. Aplikacja podaje, kiedy katalog sprawdzono po raz ostatni.</p>
+<p><strong>Rysunki.</strong> Rysunki, krótkie nazwy i opisy są nasze. Nie odtwarzają stron narodowych, do których prawa należą do poszczególnych krajów emitujących.</p>
+<p><strong>Bez cen i wycen.</strong> Aplikacja nie mówi, ile można dostać za monetę, i nie doradza kupna ani sprzedaży. „Nominał” to suma kwot widniejących na zaznaczonych przez Ciebie monetach. Nakład jest daną publiczną i może się zmienić.</p>
+<p><strong>Mogą zdarzyć się błędy.</strong> Staramy się, by katalog był kompletny i aktualny, ale może brakować emisji albo jakiś szczegół może być błędny. Jeśli to zauważysz, daj nam znać.</p>
+
+<h2 id="gratis">Co jest za darmo i reklamy</h2>
+<p>Za darmo masz cały katalog, nieograniczone zaznaczanie, licznik według krajów i lat, wyszukiwarkę oraz powiadomienia o nowych monetach. Bezpłatna wersja wyświetla reklamy Google AdMob, jak opisuje <a href="privacy-policy.html">polityka prywatności</a>.</p>
+
+<h2 id="pro">Subskrypcje Album Tesoro Pro</h2>
+<ul>
+<li><strong>Plany.</strong> Album Tesoro Pro to subskrypcja odnawiana automatycznie, w planie miesięcznym i rocznym. Dodaje pełną listę brakujących monet, dublety, udostępnianie i eksport list oraz liczby w <strong>Mojej kolekcji</strong>, a także usuwa reklamy. Sklep pokazuje cenę i okres przed potwierdzeniem.</li>
+<li><strong>Płatność.</strong> Apple lub Google obciążają Twoje konto, gdy potwierdzisz zakup, albo, jeśli zaczniesz bezpłatny okres próbny, po jego zakończeniu.</li>
+<li><strong>Okres próbny.</strong> Plan roczny ma 7 dni za darmo dla nowych subskrybentów; o tym, kto się kwalifikuje, decydują Apple lub Google. Plan miesięczny nie ma okresu próbnego. Jeśli nie anulujesz przed jego końcem (w App Store najpóźniej 24 godziny wcześniej), rozpocznie się subskrypcja roczna i zostanie pobrana jej cena.</li>
+<li><strong>Odnawianie.</strong> Subskrypcja odnawia się na taki sam okres, dopóki jej nie anulujesz: w App Store najpóźniej 24 godziny przed końcem okresu, w Google Play w dowolnym momencie przed odnowieniem. Jeśli cena się zmieni, sklep Cię o tym poinformuje i, gdy to konieczne, poprosi o zgodę.</li>
+<li><strong>Anulowanie.</strong> Anuluj, kiedy chcesz, na swoim koncie App Store lub Google Play albo w <strong>Ustawienia &gt; Zarządzaj subskrypcją</strong>. Usunięcie aplikacji nie anuluje subskrypcji. Pro działa do końca opłaconego okresu lub okresu próbnego.</li>
+</ul>
+
+<h2 id="anuncios">Usuń reklamy</h2>
+<p>To jednorazowa płatność, a nie subskrypcja. Usuwa reklamy z aplikacji dla konta, z którego ją kupiono, i nie obejmuje pozostałych funkcji Pro. Sklep pokazuje cenę przed potwierdzeniem.</p>
+
+<h2 id="restaurar">Przywracanie zakupów</h2>
+<p>Aplikacja nie ma kont. Aby odzyskać zakupy na innym telefonie lub po ponownej instalacji, użyj tego samego konta w sklepie i dotknij <strong>Przywróć zakupy</strong> w <strong>Ustawieniach</strong> albo na ekranie Pro. Zakupy nie przechodzą z jednego sklepu do drugiego.</p>
+
+<h2 id="desistimiento">Prawo odstąpienia od umowy</h2>
+<p>Zakupy są realizowane i rozliczane przez App Store (Apple) lub Google Play (Google), które w Europejskim Obszarze Gospodarczym stosują prawo odstąpienia zgodne z przepisami europejskimi na własnych warunkach. Album Tesoro Pro i „Usuń reklamy” są aktywowane od razu po zakupie, ponieważ o to prosisz. Zgodnie z art. 16 lit. m) dyrektywy 2011/83/UE w sprawie praw konsumentów oraz krajowymi przepisami wdrażającymi, takimi jak art. 38 ust. 1 pkt 13 ustawy z dnia 30 maja 2014 r. o prawach konsumenta w Polsce, 14-dniowy termin nie ma zastosowania do treści cyfrowych niedostarczanych na nośniku materialnym, jeśli ich dostarczanie rozpoczęło się za Twoją uprzednią wyraźną zgodą, po przyjęciu przez Ciebie do wiadomości, że tracisz to prawo, i po wysłaniu Ci potwierdzenia. Sposób skorzystania z tego prawa określają warunki poszczególnych sklepów.</p>
+<p>W Wielkiej Brytanii masz również 14 dni na odstąpienie. W przypadku treści cyfrowych prawo to wygasa z chwilą rozpoczęcia dostarczania, na podobnych warunkach: tak stanowi przepis 37 Consumer Contracts (Information, Cancellation and Additional Charges) Regulations 2013, a w przypadku subskrypcji zawartych od 1 stycznia 2027 r. przepis 7 Consumer Subscription Contracts (Cancellation and Information) Regulations 2026. Takie subskrypcje dają też kolejne 14 dni na odstąpienie po zakończeniu okresu próbnego i przy każdym odnowieniu planu rocznego.</p>
+<p>W pozostałych krajach o tym, czy możesz odstąpić od zakupu, decyduje prawo kraju, stanu lub prowincji, w której mieszkasz. Daje Ci ono prawa, których niniejsze warunki nie ograniczają.</p>
+
+<h2 id="reembolsos">Zwroty pieniędzy</h2>
+<p>Apple i Google obsługują je według własnych zasad. W App Store zwrot zgłosisz na <a href="https://reportaproblem.apple.com">https://reportaproblem.apple.com</a>. W Google Play zajrzyj na <a href="https://support.google.com/googleplay/answer/2479637?hl=pl">https://support.google.com/googleplay/answer/2479637?hl=pl</a>. Jeśli potrzebujesz pomocy, napisz na <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a>. Nic z powyższego nie ogranicza zwrotów, które należą Ci się z mocy prawa.</p>
+
+<h2 id="coleccion">Twoja kolekcja</h2>
+<p>Jest zapisana tylko w telefonie i w jego kopii zapasowej. Nie widzimy jej i nie możemy jej odzyskać. Usunięcie aplikacji usuwa kolekcję, chyba że została w kopii zapasowej telefonu. Jeśli zrezygnujesz z Pro, kolekcja pozostanie w całości i nadal możesz zaznaczać monety; znikną tylko listy i liczby z Pro.</p>
+
+<h2 id="uso">Korzystanie z aplikacji</h2>
+<p>Udzielamy Ci osobistej, niewyłącznej i niezbywalnej licencji na korzystanie z aplikacji na Twoich urządzeniach, w granicach zasad sklepu. Rysunki i teksty aplikacji chroni prawo autorskie. Nie wolno kopiować, zmieniać, dekompilować ani odsprzedawać aplikacji i jej treści, z wyjątkiem przypadków dozwolonych przez prawo. Listami i arkuszami wyeksportowanymi z kolekcji możesz dysponować i dzielić się, jak chcesz.</p>
+
+<h2 id="responsabilidad">Gwarancje i odpowiedzialność</h2>
+<p>Robimy, co możemy, by aplikacja działała dobrze, ale nie obiecujemy, że jest wolna od błędów. Nie odpowiadamy za kupno, sprzedaż ani wymianę monet z innymi osobami. Nasza odpowiedzialność jest taka, jaką przewiduje prawo. Nic w tych warunkach nie wyłącza ani nie ogranicza odpowiedzialności, której ograniczyć nie wolno, ani Twoich praw jako konsumenta według prawa miejsca zamieszkania, w tym w Unii Europejskiej ustawowej rękojmi zgodności treści i usług cyfrowych z umową, a w Australii gwarancji konsumenckich.</p>
+
+<h2 id="cambios">Zmiany warunków</h2>
+<p>Jeśli je zmienimy, opublikujemy tutaj nową wersję z datą. Jeśli zmiana istotnie wpływa na coś, za co płacisz, wspomnimy o niej także w opisie nowej wersji aplikacji, a Ty będziesz mieć możliwość anulowania subskrypcji na swoim koncie w sklepie.</p>
+
+<h2 id="ley">Prawo właściwe i reklamacje</h2>
+<p>Niniejsze warunki podlegają prawu brazylijskiemu. Nie pozbawia to Cię ochrony wynikającej z bezwzględnie obowiązujących przepisów kraju, w którym mieszkasz, takich jak przepisy o ochronie konsumentów (w Unii Europejskiej na podstawie art. 6 rozporządzenia (WE) nr 593/2008, „Rzym I”). Prawo kraju zamieszkania daje Ci prawa, których te warunki nie ograniczają.</p>
+<p>Jeśli pojawi się problem, napisz najpierw na <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a>, a poszukamy rozwiązania. Jeśli go nie znajdziemy, możesz zwrócić się do sądu kraju, w którym mieszkasz: w Unii Europejskiej na podstawie art. 18 rozporządzenia (UE) nr 1215/2012, a w pozostałych krajach według ich prawa. Mamy siedzibę w Brazylii. Na razie nie przystąpiliśmy do żadnego podmiotu pozasądowego rozstrzygania sporów.</p>
+
+<h2 id="contacto">Kontakt</h2>
+<address>
+DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA<br>
+Estr. João Ducim 12, Jardim Jamaica<br>
+Santo André – SP, 09185-000<br>
+Brazylia<br>
+E-mail: <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a>
+</address>
+</main>
+
+<footer>
+<nav class="linguas" aria-label="Język">
+<p><a href="../terms-of-use.html" lang="en" hreflang="en">English</a>
+<a href="../cs/terms-of-use.html" lang="cs" hreflang="cs">Čeština</a>
+<a href="../da/terms-of-use.html" lang="da" hreflang="da">Dansk</a>
+<a href="../de/terms-of-use.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../et/terms-of-use.html" lang="et" hreflang="et">Eesti</a>
+<a href="../es/terms-of-use.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/terms-of-use.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hr/terms-of-use.html" lang="hr" hreflang="hr">Hrvatski</a>
+<a href="../it/terms-of-use.html" lang="it" hreflang="it">Italiano</a>
+<a href="../lv/terms-of-use.html" lang="lv" hreflang="lv">Latviešu</a>
+<a href="../lt/terms-of-use.html" lang="lt" hreflang="lt">Lietuvių</a>
+<a href="../hu/terms-of-use.html" lang="hu" hreflang="hu">Magyar</a>
+<a href="../nl/terms-of-use.html" lang="nl" hreflang="nl">Nederlands</a>
+<a href="../nb/terms-of-use.html" lang="nb" hreflang="nb">Norsk</a>
+<b lang="pl">Polski</b>
+<a href="../pt/terms-of-use.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ro/terms-of-use.html" lang="ro" hreflang="ro">Română</a>
+<a href="../sk/terms-of-use.html" lang="sk" hreflang="sk">Slovenčina</a>
+<a href="../sl/terms-of-use.html" lang="sl" hreflang="sl">Slovenščina</a>
+<a href="../sr/terms-of-use.html" lang="sr" hreflang="sr">Srpski</a>
+<a href="../fi/terms-of-use.html" lang="fi" hreflang="fi">Suomi</a>
+<a href="../sv/terms-of-use.html" lang="sv" hreflang="sv">Svenska</a>
+<a href="../el/terms-of-use.html" lang="el" hreflang="el">Ελληνικά</a>
+<a href="../bg/terms-of-use.html" lang="bg" hreflang="bg">Български</a>
+<a href="../ru/terms-of-use.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../uk/terms-of-use.html" lang="uk" hreflang="uk">Українська</a>
+<a href="../th/terms-of-use.html" lang="th" hreflang="th">ไทย</a>
+<a href="../ko/terms-of-use.html" lang="ko" hreflang="ko">한국어</a>
+<a href="../ja/terms-of-use.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../zh/terms-of-use.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></p>
+</nav>
+<p><a href="index.html">Pomoc</a> <a href="privacy-policy.html">Polityka prywatności</a> <a href="terms-of-use.html">Warunki korzystania</a> <a href="https://dakasa-app-store.github.io/">Strona wydawcy</a></p>
+<p>© 2026 DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</p>
+</footer>
+</body>
+</html>

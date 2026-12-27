@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="sr-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Pomoć za aplikaciju Evro kovanice: Album Tesoro za iPhone i Android. Pišite nam, vratite kupovine, upravljajte pretplatom Album Tesoro Pro ili je otkažite i pogledajte odakle su podaci.">
+<title>Pomoć – Evro kovanice: Album Tesoro</title>
+<meta name="theme-color" content="#F1F6F3">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDI0IDEwMjQiPjxnIGlkPSJmdW5kbyI+PHJlY3Qgd2lkdGg9IjEwMjQiIGhlaWdodD0iMTAyNCIgcng9IjIyMCIgZmlsbD0iIzE3Njk0QSIvPjwvZz4gPGcgaWQ9ImRlc2VuaG8iIGZpbGw9IiNGRkZGRkYiPiA8cGF0aCBkPSJNMjgyIDQ4NVY0NDNDMjgyIDM1NC44IDM2MC4yIDMxNyA0MzguNCAzMTdINTg1LjZDNjYzLjggMzE3IDc0MiAzNTQuOCA3NDIgNDQzVjQ4NUg2NjEuNDRBMTUwIDE1MCAwIDAgMCAzNjIuNTYgNDg1WiIgZmlsbD0iI0ZGRkZGRiIvPiA8cGF0aCBkPSJNMjgyIDUxMUgzNjIuNTZBMTUwIDE1MCAwIDAgMCA2NjEuNDQgNTExSDc0MlY2NzNBMzQgMzQgMCAwIDEgNzA4IDcwN0gzMTZBMzQgMzQgMCAwIDEgMjgyIDY3M1oiIGZpbGw9IiNGRkZGRkYiLz4gPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMzg4IDQ5OGExMjQgMTI0IDAgMSAwIDI0OCAwYTEyNCAxMjQgMCAxIDAgLTI0OCAwWk00ODkuMSA1MDAuMDFBMzcuMiAzNy4yIDAgMSAxIDUzNC45IDUwMC4wMUw1NTQuMiA1NjkuOUg0NjkuOFoiIGZpbGw9IiNFOUI5M0UiLz4gPC9nPjwvc3ZnPg==">
+<style>
+/* Monedas Euro: Álbum Tesoro: colores del diseño (docs/design, prancheta Sistema): papel, tinta y el verde de la hoja para los enlaces.
+   Contraste sobre --fundo: texto 14,8:1; texto-2 7,4:1; link 6,1:1; marcador 3,7:1. */
+:root {
+  color-scheme: light;
+  --fundo: #F1F6F3;
+  --fundo-marca: #FFFFFF;
+  --cartao: #FFFFFF;
+  --borda: #D7E2DC;
+  --texto: #12241C;
+  --texto-2: #40544A;
+  --link: #17694A;
+  --marcador: #6F8379;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; background: var(--fundo); color: var(--texto); font: 1.0625rem/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; overflow-wrap: break-word; }
+.marca { border-bottom: 1px solid var(--borda); background: var(--fundo-marca); }
+.marca a { display: flex; align-items: center; gap: .75rem; max-width: 44rem; margin: 0 auto; padding: .875rem 1.25rem; color: var(--texto); text-decoration: none; font-weight: 600; letter-spacing: .01em; }
+.marca a:hover span, .marca a:focus-visible span { text-decoration: underline; text-underline-offset: 3px; }
+.icone { display: block; flex: none; width: 40px; height: 40px; border-radius: 9px; box-shadow: 0 0 0 1px var(--borda); }
+.icone-grande { display: block; width: 88px; height: 88px; border-radius: 20px; box-shadow: 0 0 0 1px var(--borda); margin: 2rem 0 0; }
+header, main, footer { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
+main header { padding: 0; }
+h1 { font-size: 1.875rem; line-height: 1.2; margin: 1.75rem 0 .75rem; letter-spacing: -.01em; }
+h2 { font-size: 1.3rem; line-height: 1.3; margin: 2.5rem 0 .75rem; padding-top: 1.25rem; border-top: 1px solid var(--borda); }
+h3 { font-size: 1.05rem; line-height: 1.4; margin: 1.5rem 0 .4rem; }
+p, ul, ol { margin: 0 0 1rem; }
+ul, ol { padding-left: 1.4rem; }
+li { margin: 0 0 .5rem; }
+li::marker { color: var(--marcador); }
+a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 3px; overflow-wrap: anywhere; }
+a:hover, a:focus-visible { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; border-radius: 2px; }
+b, strong { font-weight: 600; color: var(--texto); }
+sup { line-height: 0; }
+.lead { font-size: 1.15rem; }
+.muted, .meta { color: var(--texto-2); }
+.card, nav.toc, address { background: var(--cartao); border: 1px solid var(--borda); border-radius: 12px; padding: 1rem 1.25rem; margin: 0 0 1rem; font-style: normal; }
+.card > :last-child, nav.toc > :last-child, address > :last-child { margin-bottom: 0; }
+nav.toc { margin: 1.5rem 0; }
+nav.toc h2 { margin: 0 0 .5rem; padding: 0; border: 0; font-size: 1rem; }
+nav.toc ol { margin: 0; padding-left: 1.25rem; }
+nav.toc li { margin: 0 0 .25rem; }
+footer { margin-top: 2.5rem; padding-top: 1rem; padding-bottom: 2.5rem; border-top: 1px solid var(--borda); color: var(--texto-2); font-size: .95rem; }
+footer a { margin-right: 1rem; }
+.linguas b { margin-right: 1rem; }
+</style>
+</head>
+<body>
+<div class="marca"><a href="index.html"><svg class="icone" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><g id="fundo"><rect width="1024" height="1024" fill="#17694A"/></g> <g id="desenho" fill="#FFFFFF"> <path d="M282 485V443C282 354.8 360.2 317 438.4 317H585.6C663.8 317 742 354.8 742 443V485H661.44A150 150 0 0 0 362.56 485Z" fill="#FFFFFF"/> <path d="M282 511H362.56A150 150 0 0 0 661.44 511H742V673A34 34 0 0 1 708 707H316A34 34 0 0 1 282 673Z" fill="#FFFFFF"/> <path fill-rule="evenodd" d="M388 498a124 124 0 1 0 248 0a124 124 0 1 0 -248 0ZM489.1 500.01A37.2 37.2 0 1 1 534.9 500.01L554.2 569.9H469.8Z" fill="#E9B93E"/> </g></svg><span>Evro kovanice: Album Tesoro</span></a></div>
+<header>
+<svg class="icone-grande" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><g id="fundo"><rect width="1024" height="1024" fill="#17694A"/></g> <g id="desenho" fill="#FFFFFF"> <path d="M282 485V443C282 354.8 360.2 317 438.4 317H585.6C663.8 317 742 354.8 742 443V485H661.44A150 150 0 0 0 362.56 485Z" fill="#FFFFFF"/> <path d="M282 511H362.56A150 150 0 0 0 661.44 511H742V673A34 34 0 0 1 708 707H316A34 34 0 0 1 282 673Z" fill="#FFFFFF"/> <path fill-rule="evenodd" d="M388 498a124 124 0 1 0 248 0a124 124 0 1 0 -248 0ZM489.1 500.01A37.2 37.2 0 1 1 534.9 500.01L554.2 569.9H469.8Z" fill="#E9B93E"/> </g></svg>
+<h1>Pomoć za aplikaciju Evro kovanice: Album Tesoro</h1>
+<p class="lead">Album za prigodne kovanice od 2 evra i opticajne kovanice: označite one koje imate, duplikate i one koje vam nedostaju.</p>
+<p class="muted">Evro kovanice: Album Tesoro je aplikacija za iPhone i Android, dostupna u prodavnicama App Store i Google Play u državama u kojima je svaka od njih nudi. Na telefonu se zove Album Tesoro. Objavljuje je DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA.</p>
+</header>
+
+<main>
+<section aria-labelledby="ayuda">
+<h2 id="ayuda">Pišite nam</h2>
+<div class="card">
+<p>Naša e-adresa je <a href="mailto:suporte@dakasa.me?subject=Tesoro%20Album">suporte@dakasa.me</a>.</p>
+<p>U aplikaciji dodirnite <b>Podešavanja</b>, pa <b>Pišite nam</b>. Otvara se vaša aplikacija za e-poštu s našom adresom i verzijom aplikacije.</p>
+</div>
+<p>Da bismo vam lakše pomogli, navedite:</p>
+<ul>
+<li>da li koristite iPhone ili Android telefon;</li>
+<li>verziju aplikacije, koja piše na dnu <b>Podešavanja</b>;</li>
+<li>šta ste radili i šta se dogodilo;</li>
+<li>ako je reč o kupovini, broj porudžbine sa računa iz prodavnice App Store ili Google Play.</li>
+</ul>
+<p>Nedostaje neka kovanica ili nešto nije tačno? Recite nam državu, godinu i šta ste videli. Možete i da dodirnete <b>Prijavi grešku</b> u <b>Podešavanja &gt; O katalogu</b>.</p>
+</section>
+
+<section aria-labelledby="restaurar">
+<h2 id="restaurar">Vraćanje kupovina</h2>
+<p>Aplikacija nema naloge. Album Tesoro Pro i „Ukloni oglase“ pripadaju nalogu prodavnice App Store ili Google Play kojim su kupljeni. Ako ste ponovo instalirali aplikaciju ili promenili telefon, prijavite se na telefonu na isti nalog, a zatim:</p>
+<ol>
+<li>Otvorite aplikaciju i dodirnite <b>Podešavanja</b>.</li>
+<li>Dodirnite <b>Vrati kupovine</b>.</li>
+</ol>
+<p><b>Vrati kupovine</b> postoji i na ekranu Album Tesoro Pro. Kupovine se ne prenose iz jedne prodavnice u drugu: ono što ste kupili na iPhone-u ne može se vratiti na Android telefonu, i obratno.</p>
+<p>Ako aplikacija javi da nema kupovina, proverite da li je telefon povezan na internet i da li je to nalog kojim ste kupili. Ako i dalje ne radi, pišite nam i navedite broj porudžbine sa računa.</p>
+</section>
+
+<section aria-labelledby="suscripcion">
+<h2 id="suscripcion">Upravljanje pretplatom Album Tesoro Pro i otkazivanje</h2>
+<p>Pretplate naplaćuju i njima upravljaju Apple ili Google. Svoju možete promeniti ili otkazati kad god želite.</p>
+
+<h3>Iz aplikacije</h3>
+<p>Uz aktivnu pretplatu dodirnite <b>Podešavanja</b>, pa <b>Upravljaj pretplatom</b>. Otvoriće se vaše pretplate u prodavnici App Store ili Google Play.</p>
+
+<h3>Na iPhone-u</h3>
+<ol>
+<li>Otvorite <b>Podešavanja</b> na iPhone-u i dodirnite svoje ime.</li>
+<li>Dodirnite <b>Pretplate</b>.</li>
+<li>Dodirnite Album Tesoro Pro, pa <b>Otkaži pretplatu</b>.</li>
+</ol>
+<p>Možete otići i pravo na <a href="https://apps.apple.com/account/subscriptions">svoje pretplate u prodavnici App Store</a>.</p>
+
+<h3>Na Android telefonu</h3>
+<ol>
+<li>Otvorite <b>Google Play prodavnicu</b>.</li>
+<li>Dodirnite ikonu profila, <b>Plaćanja i pretplate</b>, pa <b>Pretplate</b>.</li>
+<li>Izaberite Album Tesoro Pro i dodirnite <b>Otkaži pretplatu</b>.</li>
+</ol>
+<p>Možete otići i pravo na <a href="https://play.google.com/store/account/subscriptions">svoje Google Play pretplate</a>.</p>
+
+<h3>Dobro je znati</h3>
+<ul>
+<li>Da vam sledeći period ne bi bio naplaćen, otkažite pre kraja tekućeg: u prodavnici App Store najmanje 24 sata ranije, a u Google Play-u bilo kada pre obnove. Isto važi za besplatni probni period godišnjeg plana.</li>
+<li>Brisanjem aplikacije pretplata se ne otkazuje.</li>
+<li>Posle otkazivanja Pro ostaje aktivan do kraja plaćenog ili probnog perioda.</li>
+<li>„Ukloni oglase“ je jednokratna uplata, a ne pretplata: nema šta da se otkazuje.</li>
+<li>Plaćanja, povraćaj novca i, gde zakon to predviđa, pravo na odustanak Apple i Google rešavaju po svojim pravilima. Za App Store zahtev se podnosi na <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. Za Google Play pogledajte <a href="https://support.google.com/googleplay/answer/2479637?hl=sr-Latn">stranicu pomoći o povraćaju novca</a>. Više o tome piše u <a href="terms-of-use.html#desistimiento">uslovima korišćenja</a>.</li>
+</ul>
+</section>
+
+<section aria-labelledby="planes">
+<h2 id="planes">Šta je besplatno, a šta dodaje Pro</h2>
+<p>Besplatno dobijate ceo katalog, neograničeno označavanje kovanica koje imate, duplikate i one koje vam nedostaju, pregled po državama i godinama, pretragu i obaveštenja o novim kovanicama. Besplatna verzija prikazuje Google AdMob oglase.</p>
+<ul>
+<li><b>Album Tesoro Pro</b> je mesečna ili godišnja pretplata. Dodaje celu listu kovanica koje vam nedostaju, duplikate za razmenu, deljenje lista, izvoz kolekcije i podatke u delu <b>Moja kolekcija</b> i uklanja oglase. Godišnji plan uključuje 7 dana besplatno za nove pretplatnike, ako prodavnica to dozvoljava.</li>
+<li><b>Ukloni oglase</b> je jednokratna uplata koja uklanja oglase i ništa drugo.</li>
+</ul>
+<p>App Store ili Google Play pokazuje cenu pre nego što potvrdite. Planovi su u <b>Podešavanjima</b>.</p>
+</section>
+
+<section aria-labelledby="preguntas">
+<h2 id="preguntas">Česta pitanja</h2>
+<h3>Kako da označim kovanicu?</h3>
+<p>Na strani države dodirnite mesto te kovanice. Da biste pročitali o njoj, dodirnite njen naziv. Ako pogrešite, dodirnite <b>Opozovi</b>.</p>
+<h3>Kako da dodam duplikat?</h3>
+<p>Otvorite kovanicu i dodirnite <b>+</b> ili dugo pritisnite kovanicu na njenoj strani.</p>
+<h3>Zašto nema fotografija kovanica?</h3>
+<p>Prava na svaku nacionalnu stranu pripadaju državi koja kovanicu izdaje. Zato su crteži naši i pokazuju ono što se na kovanici vidi. <b>Pogledaj zvaničnu fotografiju</b> otvara sajt Evropske centralne banke.</p>
+<h3>Koliko mogu da dobijem za svoju kovanicu?</h3>
+<p>Aplikacija ne navodi cene i ne procenjuje kovanice. Prikazuje tiraž, koji je javan podatak.</p>
+<h3>Kako da promenim izbore za oglase?</h3>
+<p>U Evropskom ekonomskom prostoru, Ujedinjenom Kraljevstvu i Švajcarskoj o tome vas pita Google-ova poruka. Da biste promenili izbor, dodirnite <b>Podešavanja</b>, pa <b>Privatnost u oglasima</b>; ta opcija se pojavljuje ako tamo gde živite ima nešto da se bira. Na Androidu možete u bilo kojoj državi i izbrisati reklamni ID u podešavanjima telefona. Na iPhone-u oglasi nikada nisu personalizovani. <a href="privacy-policy.html#opciones">Politika privatnosti</a> to objašnjava detaljno.</p>
+</section>
+
+<section aria-labelledby="fuentes">
+<h2 id="fuentes">Odakle su podaci</h2>
+<p>Katalog potiče iz objava u <a href="https://eur-lex.europa.eu/oj/direct-access.html?locale=en">Službenom listu Evropske unije</a> i sa sajtova <a href="https://www.ecb.europa.eu/euro/coins/comm/html/index.en.html">Evropske centralne banke</a> i <a href="https://economy-finance.ec.europa.eu/euro/euro-coins-and-notes/euro-coins/national-sides-euro-coins_en">Evropske komisije</a>. Podaci o najnovijim kovanicama dolaze od države koja ih izdaje. Kratki nazivi, opisi i crteži su naši.</p>
+<p><b>Evro kovanice: Album Tesoro je nezavisna, nezvanična aplikacija. Ne pripada Evropskoj centralnoj banci, Evropskoj komisiji niti bilo kojoj vladi i nijedna od njih je nije odobrila.</b></p>
+</section>
+
+<section aria-labelledby="datos">
+<h2 id="datos">Vaši podaci</h2>
+<ul>
+<li>Kolekcija i podešavanja čuvaju se samo na telefonu i u njegovoj rezervnoj kopiji. Ne možemo ih ni videti ni vratiti.</li>
+<li>Album radi i bez interneta. Aplikacija koristi internet za oglase, proveru kupovina i otvaranje linkova.</li>
+<li><a href="privacy-policy.html">Politika privatnosti</a> objašnjava šta dobijaju Google i RevenueCat i kako da ostvarite svoja prava.</li>
+</ul>
+</section>
+
+<section aria-labelledby="editor">
+<h2 id="editor">Izdavač</h2>
+<address>
+<b>DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</b><br>
+Estr. João Ducim 12, Jardim Jamaica<br>
+Santo André – SP, 09185-000<br>
+Brazil<br>
+Email: <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a>
+</address>
+</section>
+</main>
+
+<footer>
+<nav class="linguas" aria-label="Jezik">
+<p><a href="../index.html" lang="en" hreflang="en">English</a>
+<a href="../cs/index.html" lang="cs" hreflang="cs">Čeština</a>
+<a href="../da/index.html" lang="da" hreflang="da">Dansk</a>
+<a href="../de/index.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../et/index.html" lang="et" hreflang="et">Eesti</a>
+<a href="../es/index.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/index.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hr/index.html" lang="hr" hreflang="hr">Hrvatski</a>
+<a href="../it/index.html" lang="it" hreflang="it">Italiano</a>
+<a href="../lv/index.html" lang="lv" hreflang="lv">Latviešu</a>
+<a href="../lt/index.html" lang="lt" hreflang="lt">Lietuvių</a>
+<a href="../hu/index.html" lang="hu" hreflang="hu">Magyar</a>
+<a href="../nl/index.html" lang="nl" hreflang="nl">Nederlands</a>
+<a href="../nb/index.html" lang="nb" hreflang="nb">Norsk</a>
+<a href="../pl/index.html" lang="pl" hreflang="pl">Polski</a>
+<a href="../pt/index.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ro/index.html" lang="ro" hreflang="ro">Română</a>
+<a href="../sk/index.html" lang="sk" hreflang="sk">Slovenčina</a>
+<a href="../sl/index.html" lang="sl" hreflang="sl">Slovenščina</a>
+<b lang="sr">Srpski</b>
+<a href="../fi/index.html" lang="fi" hreflang="fi">Suomi</a>
+<a href="../sv/index.html" lang="sv" hreflang="sv">Svenska</a>
+<a href="../el/index.html" lang="el" hreflang="el">Ελληνικά</a>
+<a href="../bg/index.html" lang="bg" hreflang="bg">Български</a>
+<a href="../ru/index.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../uk/index.html" lang="uk" hreflang="uk">Українська</a>
+<a href="../th/index.html" lang="th" hreflang="th">ไทย</a>
+<a href="../ko/index.html" lang="ko" hreflang="ko">한국어</a>
+<a href="../ja/index.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../zh/index.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></p>
+</nav>
+<p><a href="index.html">Pomoć</a> <a href="privacy-policy.html">Politika privatnosti</a> <a href="terms-of-use.html">Uslovi korišćenja</a> <a href="https://dakasa-app-store.github.io/">Sajt izdavača</a></p>
+<p>© 2026 DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</p>
+</footer>
+</body>
+</html>

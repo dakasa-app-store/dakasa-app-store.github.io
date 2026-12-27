@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="sr-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Kako aplikacija Evro kovanice: Album Tesoro postupa s podacima: šta ostaje na telefonu, šta prikupljaju Google AdMob i RevenueCat i koja su vaša prava.">
+<title>Politika privatnosti – Evro kovanice: Album Tesoro</title>
+<meta name="theme-color" content="#F1F6F3">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDI0IDEwMjQiPjxnIGlkPSJmdW5kbyI+PHJlY3Qgd2lkdGg9IjEwMjQiIGhlaWdodD0iMTAyNCIgcng9IjIyMCIgZmlsbD0iIzE3Njk0QSIvPjwvZz4gPGcgaWQ9ImRlc2VuaG8iIGZpbGw9IiNGRkZGRkYiPiA8cGF0aCBkPSJNMjgyIDQ4NVY0NDNDMjgyIDM1NC44IDM2MC4yIDMxNyA0MzguNCAzMTdINTg1LjZDNjYzLjggMzE3IDc0MiAzNTQuOCA3NDIgNDQzVjQ4NUg2NjEuNDRBMTUwIDE1MCAwIDAgMCAzNjIuNTYgNDg1WiIgZmlsbD0iI0ZGRkZGRiIvPiA8cGF0aCBkPSJNMjgyIDUxMUgzNjIuNTZBMTUwIDE1MCAwIDAgMCA2NjEuNDQgNTExSDc0MlY2NzNBMzQgMzQgMCAwIDEgNzA4IDcwN0gzMTZBMzQgMzQgMCAwIDEgMjgyIDY3M1oiIGZpbGw9IiNGRkZGRkYiLz4gPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMzg4IDQ5OGExMjQgMTI0IDAgMSAwIDI0OCAwYTEyNCAxMjQgMCAxIDAgLTI0OCAwWk00ODkuMSA1MDAuMDFBMzcuMiAzNy4yIDAgMSAxIDUzNC45IDUwMC4wMUw1NTQuMiA1NjkuOUg0NjkuOFoiIGZpbGw9IiNFOUI5M0UiLz4gPC9nPjwvc3ZnPg==">
+<style>
+/* Monedas Euro: Álbum Tesoro: colores del diseño (docs/design, prancheta Sistema): papel, tinta y el verde de la hoja para los enlaces.
+   Contraste sobre --fundo: texto 14,8:1; texto-2 7,4:1; link 6,1:1; marcador 3,7:1. */
+:root {
+  color-scheme: light;
+  --fundo: #F1F6F3;
+  --fundo-marca: #FFFFFF;
+  --cartao: #FFFFFF;
+  --borda: #D7E2DC;
+  --texto: #12241C;
+  --texto-2: #40544A;
+  --link: #17694A;
+  --marcador: #6F8379;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; background: var(--fundo); color: var(--texto); font: 1.0625rem/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; overflow-wrap: break-word; }
+.marca { border-bottom: 1px solid var(--borda); background: var(--fundo-marca); }
+.marca a { display: flex; align-items: center; gap: .75rem; max-width: 44rem; margin: 0 auto; padding: .875rem 1.25rem; color: var(--texto); text-decoration: none; font-weight: 600; letter-spacing: .01em; }
+.marca a:hover span, .marca a:focus-visible span { text-decoration: underline; text-underline-offset: 3px; }
+.icone { display: block; flex: none; width: 40px; height: 40px; border-radius: 9px; box-shadow: 0 0 0 1px var(--borda); }
+.icone-grande { display: block; width: 88px; height: 88px; border-radius: 20px; box-shadow: 0 0 0 1px var(--borda); margin: 2rem 0 0; }
+header, main, footer { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
+main header { padding: 0; }
+h1 { font-size: 1.875rem; line-height: 1.2; margin: 1.75rem 0 .75rem; letter-spacing: -.01em; }
+h2 { font-size: 1.3rem; line-height: 1.3; margin: 2.5rem 0 .75rem; padding-top: 1.25rem; border-top: 1px solid var(--borda); }
+h3 { font-size: 1.05rem; line-height: 1.4; margin: 1.5rem 0 .4rem; }
+p, ul, ol { margin: 0 0 1rem; }
+ul, ol { padding-left: 1.4rem; }
+li { margin: 0 0 .5rem; }
+li::marker { color: var(--marcador); }
+a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 3px; overflow-wrap: anywhere; }
+a:hover, a:focus-visible { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; border-radius: 2px; }
+b, strong { font-weight: 600; color: var(--texto); }
+sup { line-height: 0; }
+.lead { font-size: 1.15rem; }
+.muted, .meta { color: var(--texto-2); }
+.card, nav.toc, address { background: var(--cartao); border: 1px solid var(--borda); border-radius: 12px; padding: 1rem 1.25rem; margin: 0 0 1rem; font-style: normal; }
+.card > :last-child, nav.toc > :last-child, address > :last-child { margin-bottom: 0; }
+nav.toc { margin: 1.5rem 0; }
+nav.toc h2 { margin: 0 0 .5rem; padding: 0; border: 0; font-size: 1rem; }
+nav.toc ol { margin: 0; padding-left: 1.25rem; }
+nav.toc li { margin: 0 0 .25rem; }
+footer { margin-top: 2.5rem; padding-top: 1rem; padding-bottom: 2.5rem; border-top: 1px solid var(--borda); color: var(--texto-2); font-size: .95rem; }
+footer a { margin-right: 1rem; }
+.linguas b { margin-right: 1rem; }
+</style>
+</head>
+<body>
+<div class="marca"><a href="index.html"><svg class="icone" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><g id="fundo"><rect width="1024" height="1024" fill="#17694A"/></g> <g id="desenho" fill="#FFFFFF"> <path d="M282 485V443C282 354.8 360.2 317 438.4 317H585.6C663.8 317 742 354.8 742 443V485H661.44A150 150 0 0 0 362.56 485Z" fill="#FFFFFF"/> <path d="M282 511H362.56A150 150 0 0 0 661.44 511H742V673A34 34 0 0 1 708 707H316A34 34 0 0 1 282 673Z" fill="#FFFFFF"/> <path fill-rule="evenodd" d="M388 498a124 124 0 1 0 248 0a124 124 0 1 0 -248 0ZM489.1 500.01A37.2 37.2 0 1 1 534.9 500.01L554.2 569.9H469.8Z" fill="#E9B93E"/> </g></svg><span>Evro kovanice: Album Tesoro</span></a></div>
+<main>
+<header>
+<h1>Politika privatnosti aplikacije Evro kovanice: Album Tesoro</h1>
+<p class="meta"><strong>Važi od:</strong> 24. decembra 2026.</p>
+</header>
+
+<p>Ova politika objašnjava kako aplikacija Evro kovanice: Album Tesoro za iOS i Android („aplikacija“), koja se na telefonu zove Album Tesoro, postupa s informacijama. U prodavnicama App Store i Google Play, u državama u kojima je svaka od njih nudi, objavljuje je DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA, brazilsko društvo s ograničenom odgovornošću („mi“).</p>
+
+<nav class="toc" aria-labelledby="toc">
+<h2 id="toc">Sadržaj</h2>
+<ol>
+<li><a href="#resumen">Ukratko</a></li>
+<li><a href="#movil">Šta se čuva na telefonu</a></li>
+<li><a href="#recogida">Šta prikupljamo</a></li>
+<li><a href="#admob">Google AdMob oglasi</a></li>
+<li><a href="#compras">Kupovine</a></li>
+<li><a href="#opciones">Pristanak i izbori za oglase</a></li>
+<li><a href="#menores">Deca</a></li>
+<li><a href="#conservacion">Čuvanje i brisanje</a></li>
+<li><a href="#rgpd">Vaša prava i zaštita podataka</a></li>
+<li><a href="#seguridad">Bezbednost</a></li>
+<li><a href="#cambios">Izmene ove politike</a></li>
+<li><a href="#contacto">Kontakt</a></li>
+</ol>
+</nav>
+
+<section id="resumen">
+<h2>Ukratko</h2>
+<ul>
+<li>Nema naloga ni registracije. Nemamo servere za aplikaciju i nikada ne dobijamo vašu kolekciju.</li>
+<li>Kovanice koje označite i vaša podešavanja čuvaju se samo na vašem telefonu.</li>
+<li>Obaveštenja o novim kovanicama, ako ih uključite, aplikacija zakazuje na samom telefonu. Ne dobijamo nikakav identifikator za obaveštenja.</li>
+<li>Ne koristimo sopstvene alate za analitiku ni za izveštaje o rušenju aplikacije.</li>
+<li>Besplatna verzija prikazuje Google AdMob oglase. Google prikuplja neke podatke o telefonu i o tome kako koristite aplikaciju da bi oglase prikazao i merio. U Evropskom ekonomskom prostoru, Ujedinjenom Kraljevstvu i Švajcarskoj Google-ova poruka traži vašu dozvolu za personalizovane oglase i za čuvanje informacija na telefonu. Na iPhone-u vas aplikacija ne prati, u smislu koji toj reči daje Apple. Uz Album Tesoro Pro ili „Ukloni oglase“ aplikacija prestaje da traži oglase.</li>
+<li>Kupovine idu preko Apple-a ili Google-a. Pri otvaranju aplikacija preko servisa RevenueCat proverava šta ste kupili, koristeći nasumični identifikator koji nije povezan s vašim imenom ni nalogom.</li>
+<li>Imate prava koja daje zakon mesta u kom živite, na primer ona iz Opšte uredbe o zaštiti podataka (GDPR) u Evropskom ekonomskom prostoru, i možete se žaliti organu nadležnom za zaštitu podataka.</li>
+</ul>
+</section>
+
+<section id="movil">
+<h2>Šta se čuva na telefonu</h2>
+<p>Aplikacija koristi prostor koji sistem dodeljuje svakoj aplikaciji da bi sačuvala:</p>
+<ul>
+<li><strong>Vašu kolekciju:</strong> koje ste kovanice označili i koliko komada svake imate.</li>
+<li><strong>Vaša podešavanja:</strong> jezik, vašu državu, prikaz sadržaja i, ako ih uključite, države za obaveštenja. Prvi put aplikacija predlaže jezik i državu prema jeziku i regionu telefona; ne koristi vašu lokaciju.</li>
+<li><strong>Koliko je često koristite:</strong> koliko ste puta i koliko dana otvarali aplikaciju i da li su ponuda za Pro i molba za ocenu već prikazane, da se ne bi ponavljale.</li>
+<li><strong>Stanje kupovina:</strong> da li su Pro ili „Ukloni oglase“ aktivni, da bi aplikacija radila bez interneta. RevenueCat SDK čuva i vaš nasumični identifikator i kopiju vaših kupovina.</li>
+</ul>
+<p>Osim onoga što RevenueCat SDK šalje servisu RevenueCat (videti „<a href="#compras">Kupovine</a>“), ove informacije ne napuštaju vaš telefon: ne možemo ih ni videti ni vratiti.</p>
+<p>Ako telefon pravi rezervnu kopiju aplikacija (preko iCloud-a ili vašeg Google naloga), one mogu biti u toj kopiji. Njima upravljaju Apple ili Google po svojim uslovima.</p>
+<p><strong>Deljenje i izvoz.</strong> Liste i tabele prave se na vašem telefonu i idu samo u aplikaciju ili osobi koju sami izaberete.</p>
+<p><strong>Obaveštenja.</strong> Isključena su dok ih ne uključite. Šalje ih sam telefon, najviše jedno mesečno, a možete ih isključiti u aplikaciji ili u podešavanjima telefona.</p>
+<p id="correo"><strong>Kada nam pišete.</strong> Ako nam pošaljete e-poruku, dobijamo vašu adresu i ono što napišete. Koristimo to samo da vam odgovorimo i čuvamo najduže 24 meseca.</p>
+</section>
+
+<section id="recogida">
+<h2>Šta prikupljamo</h2>
+<p>Mi sami iz aplikacije ne dobijamo niti čuvamo lične podatke i ne prodajemo podatke za novac. Aplikacija sadrži dve usluge drugih firmi koje prikupljaju podatke s telefona: Google AdMob i RevenueCat. Pošto se prikupljanje odvija unutar aplikacije, stranice u prodavnicama App Store i Google Play prikazuju ga kao da ga vrši aplikacija. Od AdMob-a dobijamo samo zbirne izveštaje, na primer broj prikazanih oglasa po državi, iz kojih se ne možete prepoznati.</p>
+</section>
+
+<section id="admob">
+<h2>Google AdMob oglasi</h2>
+<p>Za prikazivanje oglasa aplikacija koristi Google Mobile Ads SDK (AdMob), a za poruku o pristanku Google-ov User Messaging Platform (UMP) SDK, koji prati okvir IAB Europe TCF. Prema informacijama koje Google objavljuje, kada aplikacija zatraži ili prikaže oglas, SDK prikuplja i šalje Google-u:</p>
+<ul>
+<li><strong>vašu IP adresu,</strong> iz koje se može proceniti približna lokacija;</li>
+<li><strong>vašu interakciju s aplikacijom,</strong> na primer pokretanja, dodire i pregledane oglase;</li>
+<li><strong>dijagnostičke podatke,</strong> na primer o performansama i rušenjima;</li>
+<li><strong>identifikatore uređaja.</strong> Na Androidu to su reklamni ID, ID skupa aplikacija i drugi, gde je primenljivo. Na iOS-u to su identifikatori ograničeni na jednu aplikaciju ili jednog izdavača; reklamni identifikator (IDFA) šalje se samo ako dozvolite praćenje, a ova aplikacija to ne traži;</li>
+<li><strong>podatke o oglašavanju,</strong> na primer koje ste oglase videli.</li>
+</ul>
+<p>Google ih koristi da prikazuje oglase, meri ih, pravi statistiku i sprečava prevare. Na Androidu, zavisno od toga gde živite i šta izaberete, oglasi mogu biti personalizovani (na osnovu vaše aktivnosti u ovoj i drugim aplikacijama i na sajtovima) ili nepersonalizovani (na osnovu konteksta, na primer ove aplikacije i približne lokacije).</p>
+<p>Na iPhone-u aplikacija ne traži dozvolu za praćenje i od Google-a zahteva samo nepersonalizovane oglase. Google ih bira prema kontekstu i može koristiti podatke s uređaja da ograniči koliko puta vidite isti oglas, da broji oglase i sprečava prevare. Da bi brojao instalacije koje dolaze iz oglasa, Google može koristiti Apple-ov SKAdNetwork, koji vas ne identifikuje.</p>
+<p>Više informacija od Google-a:</p>
+<ul>
+<li>politika privatnosti: <a href="https://policies.google.com/privacy?hl=sr-Latn">https://policies.google.com/privacy?hl=sr-Latn</a></li>
+<li>kako koristi podatke iz aplikacija koje koriste njegove usluge: <a href="https://policies.google.com/technologies/partner-sites?hl=sr-Latn">https://policies.google.com/technologies/partner-sites?hl=sr-Latn</a></li>
+<li>podaci koje SDK prikuplja na Androidu: <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">https://developers.google.com/admob/android/privacy/play-data-disclosure</a></li>
+<li>podaci koje SDK prikuplja na iOS-u: <a href="https://developers.google.com/admob/ios/privacy/data-disclosure">https://developers.google.com/admob/ios/privacy/data-disclosure</a></li>
+</ul>
+<p>Google je jedina reklamna usluga ugrađena u aplikaciju. Da bi popunio oglasni prostor, može sarađivati s drugim firmama, a oglas se može učitati s njihovih servera. Tamo gde se prikazuje, poruka o pristanku sadrži njihov spisak. Google-ovo korišćenje podataka uređuju njegova politika privatnosti i ugovori s izdavačima, koji zahtevaju zaštitu najmanje jednaku onoj iz ove politike.</p>
+</section>
+
+<section id="compras">
+<h2>Kupovine</h2>
+<p>Album Tesoro Pro (mesečna ili godišnja pretplata) i „Ukloni oglase“ (jednokratna uplata) prodaju se u prodavnicama App Store i Google Play. Plaćanje obrađuju Apple ili Google; mi nikada ne vidimo vašu karticu, ime ni nalog.</p>
+<p>Da bi se ono što kupite aktiviralo i vratilo na drugom telefonu, aplikacija koristi RevenueCat, Inc., koji u naše ime deluje kao obrađivač podataka. Kada otvorite aplikaciju, kupite nešto ili vratite kupovine, njegov SDK šalje servisu RevenueCat:</p>
+<ul>
+<li><strong>nasumični identifikator</strong> napravljen na vašem telefonu, koji nije povezan s vašim imenom, e-adresom ni nalogom;</li>
+<li><strong>na iPhone-u, identifikator za dobavljača (IDFV),</strong> koji Apple dodeljuje svim aplikacijama istog izdavača na uređaju. To nije reklamni identifikator;</li>
+<li><strong>istoriju kupovina:</strong> proizvod, cenu i valutu, identifikator transakcije i datume kupovine, obnove, probnog perioda i otkazivanja. O izmenama ga obaveštavaju i Apple i Google;</li>
+<li><strong>tehničke podatke,</strong> na primer verziju aplikacije i sistema, državu prodavnice i vašu IP adresu, iz koje može odrediti državu.</li>
+</ul>
+<p>Ove informacije koristimo samo da bismo vam dali ono što ste platili, vratili to, rešili pitanja naplate i videli zbirne izveštaje o prodaji. RevenueCat ih ne koristi za prikazivanje oglasa, a naš ugovor ga obavezuje da ih štiti najmanje onoliko koliko propisuje ova politika. Njegova politika privatnosti: <a href="https://www.revenuecat.com/privacy/">https://www.revenuecat.com/privacy/</a></p>
+<p>Planovi, besplatni probni period, obnove i pravo na odustanak opisani su u <a href="terms-of-use.html">uslovima korišćenja</a>.</p>
+</section>
+
+<section id="opciones">
+<h2>Pristanak i izbori za oglase</h2>
+<ul>
+<li><strong>Poruka o pristanku.</strong> U Evropskom ekonomskom prostoru, Ujedinjenom Kraljevstvu i Švajcarskoj zakon ili pravila samog Google-a zahtevaju vaš pristanak za personalizovane oglase i za čuvanje ili čitanje informacija na telefonu u reklamne svrhe. Aplikacija prikazuje Google-ovu poruku pre prvog oglasa i ponovo kada odgovor treba obnoviti. UMP SDK čuva vaš odgovor na telefonu.</li>
+<li><strong>Druge države.</strong> Tamo aplikacija obično ne prikazuje tu poruku i na Androidu oglasi mogu biti personalizovani bez prethodnog pitanja. To možete ograničiti pomoću reklamnog ID-a i Google-ovih podešavanja opisanih u nastavku. U saveznim državama SAD sa zakonom o privatnosti potrošača, ako Google nudi izbor o prodaji ili deljenju vaših podataka, on je u <strong>Podešavanja &gt; Privatnost u oglasima</strong>.</li>
+<li><strong>Promena ili povlačenje odgovora.</strong> Dodirnite <strong>Podešavanja &gt; Privatnost u oglasima</strong>. Ta opcija postoji dok aplikacija prikazuje oglase, ako tamo gde živite ima nešto da se bira. Povlačenje pristanka ne utiče na ono što je ranije urađeno.</li>
+<li><strong>Praćenje na iPhone-u.</strong> Aplikacija ne traži dozvolu za praćenje, a ni ona ni Google ne pristupaju IDFA identifikatoru.</li>
+<li><strong>Reklamni ID na Androidu.</strong> Možete ga resetovati ili izbrisati u podešavanjima telefona, pod Privatnost &gt; Oglasi ili Google &gt; Oglasi.</li>
+<li><strong>Google-ova podešavanja.</strong> Uz Google nalog personalizacijom upravljate na <a href="https://myadcenter.google.com/">https://myadcenter.google.com/</a>.</li>
+</ul>
+<p>Ako ne prihvatite personalizovane oglase, i dalje ćete videti oglase, ali nepersonalizovane ili ograničene.</p>
+</section>
+
+<section id="menores">
+<h2>Deca</h2>
+<p>Aplikacija je primerena svim uzrastima i namenjena pre svega onima koji skupljaju kovanice. Nije usmerena na decu mlađu od 13 godina i ne prikupljamo svesno njihove lične podatke.</p>
+<p>U Evropskom ekonomskom prostoru svaka država određuje od kog uzrasta dete može samo pristati na obradu svojih podataka, između 13 i 16 godina. U Irskoj je to 16 (član 31 zakona Data Protection Act 2018). U Ujedinjenom Kraljevstvu to je 13 (član 8 UK GDPR), a u ostalim državama odlučuje zakon mesta u kom živite. Ispod tog uzrasta potreban je pristanak nosioca roditeljskog prava ili staratelja. Ako ste mlađi od uzrasta propisanog tamo gde živite, nemojte sami prihvatati Google-ovu poruku: odbijte je ili odlučite zajedno.</p>
+<p>Ako mislite da nam je dete poslalo lične podatke, na primer e-poštom, pišite nam na <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a> i izbrisaćemo ih.</p>
+</section>
+
+<section id="conservacion">
+<h2 id="retention">Čuvanje i brisanje</h2>
+<ul>
+<li><strong>Ono što je na telefonu</strong> ostaje tamo dok to ne promenite ili ne deinstalirate aplikaciju. Deinstaliranjem se brišu kolekcija, podešavanja i vaš odgovor o oglasima, osim ako ih čuva rezervna kopija telefona. Ako prestanete da koristite Pro, kolekcija ostaje na telefonu.</li>
+<li><strong>Nemamo kopiju</strong> vaše kolekcije, pa je ne možemo vratiti.</li>
+<li><strong>RevenueCat podaci</strong> čuvaju se dok su potrebni za proveru, vraćanje ili dokazivanje kupovina, a dokazi o kupovini onoliko koliko zahtevaju poreski i računovodstveni propisi. Da biste zatražili brisanje, pišite nam i navedite broj porudžbine sa računa; posle brisanja možda nećete moći da vratite kupovinu. Ako nikada ništa niste kupili, ne možemo znati koji su podaci vaši; deinstaliranjem se identifikator briše s telefona.</li>
+<li><strong>Podaci koje Google prikuplja preko AdMob-a</strong> podležu njegovim pravilima: <a href="https://policies.google.com/technologies/retention?hl=sr-Latn">https://policies.google.com/technologies/retention?hl=sr-Latn</a>.</li>
+<li><strong>E-poruke</strong> čuvamo najduže 24 meseca, a kraće ako to zatražite.</li>
+</ul>
+</section>
+
+<section id="rgpd">
+<h2>Vaša prava i zaštita podataka</h2>
+<p>U Evropskom ekonomskom prostoru primenjuje se Uredba (EU) 2016/679 (GDPR) zajedno sa zakonom o zaštiti podataka vaše države: u Irskoj, na primer, Data Protection Act 2018. U ostalim državama primenjuje se zakon mesta u kom živite: videti „<a href="#paises">Izvan Evropskog ekonomskog prostora</a>“.</p>
+
+<h3 id="responsable">Rukovalac podacima</h3>
+<p>DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA, Estr. João Ducim 12, Jardim Jamaica, Santo André – SP, 09185-000, Brazil, <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a>. RevenueCat obrađuje podatke o kupovini u naše ime. Google je zaseban rukovalac podacima koje prikuplja svojim SDK-om; mi odgovaramo za to što je ugrađen u aplikaciju i što tražimo vaš pristanak tamo gde je potreban. Za plaćanja su rukovaoci Apple i Google.</p>
+
+<h3 id="finalidades">Svrhe i pravni osnovi</h3>
+<ul>
+<li><strong>Personalizovani oglasi i čuvanje ili čitanje informacija na telefonu radi oglašavanja:</strong> vaš pristanak, u Evropskom ekonomskom prostoru, Ujedinjenom Kraljevstvu i Švajcarskoj (GDPR, čl. 6 st. 1 tač. a i nacionalni propisi kojima se primenjuje član 5 stav 3 Direktive 2002/58/EZ, na primer pravilo 5 propisa ePrivacy Regulations, S.I. br. 336/2011, u Irskoj). Možete ga povući kad god želite.</li>
+<li><strong>Nepersonalizovani oglasi, merenje i sprečavanje prevara:</strong> naš legitimni interes da izdržavamo besplatnu verziju i zaštitimo aplikaciju (GDPR, čl. 6 st. 1 tač. f).</li>
+<li><strong>Provera, aktiviranje i vraćanje kupovina:</strong> izvršenje ugovora (GDPR, čl. 6 st. 1 tač. b) i, za proveru pri otvaranju aplikacije, naš legitimni interes da znamo da li ima šta da se aktivira (GDPR, čl. 6 st. 1 tač. f).</li>
+<li><strong>Čuvanje dokaza o kupovini:</strong> naš legitimni interes da poštujemo poreske i računovodstvene propise koji nas obavezuju i da branimo svoja prava (GDPR, čl. 6 st. 1 tač. f).</li>
+<li><strong>Odgovaranje na vaše e-poruke:</strong> naš legitimni interes da vam odgovorimo (GDPR, čl. 6 st. 1 tač. f).</li>
+<li><strong>Podaci koji su samo na telefonu:</strong> ne stižu do nas, a njihovo čuvanje neophodno je za uslugu koju tražite.</li>
+</ul>
+<p>U Ujedinjenom Kraljevstvu pravni osnovi su isti, u istim članovima UK GDPR, a pristanak za čuvanje ili čitanje informacija na telefonu zahteva pravilo 6 propisa Privacy and Electronic Communications (EC Directive) Regulations 2003. Izvan Evropskog ekonomskog prostora i Ujedinjenog Kraljevstva podatke koristimo u iste ove svrhe, u granicama zakona mesta u kom živite.</p>
+<p>Niste obavezni da nam date lične podatke: aplikacija radi bez naloga. Ne donosimo automatizovane odluke koje bi na vas značajno uticale.</p>
+
+<h3 id="destinatarios">Ko dobija podatke</h3>
+<p>Google i reklamne firme s kojima sarađuje (tamo gde se prikazuje, poruka o pristanku ih navodi); RevenueCat, Inc. (Sjedinjene Američke Države); Apple i Google, za plaćanja; i mi, za e-poruke koje nam šaljete. Ne prodajemo vaše podatke za novac niti ih dajemo drugima, osim kada to zakon zahteva.</p>
+
+<h3 id="transferencias">Prenos u druge države</h3>
+<p>Google i RevenueCat mogu obrađivati podatke u Sjedinjenim Američkim Državama i drugim državama, gde im sudovi i organi vlasti mogu pristupiti po svojim zakonima. Prema onome što objavljuju, za podatke iz Evropskog ekonomskog prostora, Ujedinjenog Kraljevstva i Švajcarske to čine na osnovu standardnih ugovornih klauzula Evropske komisije, prilagođenih za Ujedinjeno Kraljevstvo i Švajcarsku; na osnovu okvira EU-US Data Privacy Framework, njegovog proširenja za Ujedinjeno Kraljevstvo i okvira Švajcarska-SAD; ili na osnovu oba sistema. Ako nam pišete, poruka stiže u Brazil, gde nam je sedište.</p>
+
+<h3 id="derechos">Vaša prava</h3>
+<p>U Evropskom ekonomskom prostoru i Ujedinjenom Kraljevstvu možete tražiti pristup svojim podacima, njihovu ispravku, brisanje, ograničenje obrade i prenosivost, prigovoriti obradi zasnovanoj na našem legitimnom interesu i u svakom trenutku povući pristanak, bez uticaja na ono što je ranije urađeno.</p>
+<p>Pišite na <a href="mailto:suporte@dakasa.me?subject=Za%C5%A1tita%20podataka">suporte@dakasa.me</a> s naslovom „Zaštita podataka“ i recite nam koje pravo želite da ostvarite. Obično imamo samo vaše e-poruke i podatke koje RevenueCat čuva u naše ime; da bismo ih našli, navedite broj porudžbine sa računa. Pomoći ćemo vam i da se obratite Google-u. Odgovaramo u roku od mesec dana, koji se može produžiti za još dva ako je zahtev složen; o tome bismo vas obavestili u prvom mesecu. Ako zakon mesta u kom živite propisuje kraće rokove, pridržavamo ih se. To je besplatno. Ako opravdano sumnjamo u vaš identitet, možemo tražiti dodatne informacije.</p>
+
+<h3 id="paises">Izvan Evropskog ekonomskog prostora</h3>
+<ul>
+<li><strong>Ujedinjeno Kraljevstvo.</strong> Imate upravo navedena prava, po UK GDPR i zakonu Data Protection Act 2018.</li>
+<li><strong>Švajcarska.</strong> Savezni zakon o zaštiti podataka (FADP) omogućava vam da pitate da li obrađujemo podatke o vama i koje, da tražite njihovu ispravku ili brisanje, da prigovorite obradi i, u slučajevima predviđenim zakonom, da ih dobijete u uobičajenom elektronskom formatu.</li>
+<li><strong>Kanada.</strong> Zakon o zaštiti ličnih informacija i elektronskim dokumentima (PIPEDA) ili zakon vaše provincije, na primer kvebečki zakon o zaštiti ličnih informacija u privatnom sektoru, omogućava vam da pitate koje informacije o vama imamo, kako ih koristimo i kome su otkrivene, da tražite njihovu ispravku i povučete pristanak, u granicama zakona. Osobi odgovornoj za zaštitu ličnih informacija u društvu DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA možete pisati na <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a>.</li>
+<li><strong>Sjedinjene Američke Države.</strong> Ako vaša savezna država ima zakon o privatnosti potrošača, kao Kalifornija, možda imate pravo da znate koje se lične informacije o vama prikupljaju i da dobijete kopiju, da ih ispravite, izbrišete, odbijete njihovu prodaju ili deljenje i ciljano oglašavanje i da zbog ostvarivanja tih prava ne budete u lošijem položaju. Ne prodajemo lične informacije za novac, ali neki od tih zakona mogu smatrati „prodajom“, „deljenjem“ ili „ciljanim oglašavanjem“ to što Google dobija identifikatore telefona, IP adresu i vašu aktivnost da bi prikazao i merio oglase. „<a href="#opciones">Pristanak i izbori za oglase</a>“ objašnjava kako to ograničiti i kako odbiti tamo gde Google nudi taj izbor. Ne prodajemo niti delimo svesno lične informacije osoba mlađih od 16 godina. Rečima tih zakona, prikupljaju se identifikatori, mrežna aktivnost, približna lokacija i, ako nešto kupite, komercijalne informacije: „<a href="#admob">Google AdMob oglasi</a>“ i „<a href="#compras">Kupovine</a>“ navode čemu služe i ko ih dobija. Ako odbijemo zahtev, odgovorite na našu poruku i ponovo ćemo ga razmotriti.</li>
+<li><strong>Australija.</strong> Tamo gde se primenjuje Privacy Act 1988, možete tražiti pristup ličnim informacijama koje imamo o vama i njihovu ispravku.</li>
+<li><strong>Japan.</strong> Po zakonu o zaštiti ličnih informacija (APPI) možete pitati u koje svrhe koristimo lične podatke koje imamo o vama, tražiti njihovo otkrivanje, uključujući evidenciju o davanju trećim licima, i tražiti da ih ispravimo, dopunimo ili izbrišemo ako nisu tačni. U slučajevima predviđenim zakonom možete tražiti i da prestanemo da ih koristimo, da ih obrišemo ili da prestanemo da ih dajemo trećim licima. Ove zahteve ne naplaćujemo.</li>
+</ul>
+<p>Da biste ostvarili ova prava, pišite nam kako je objašnjeno u odeljku „<a href="#derechos">Vaša prava</a>“. Zakon mesta u kom živite može vam davati i druga, a ova politika ih ne ograničava.</p>
+<h3 id="aepd">Pritužbe organu za zaštitu podataka</h3>
+<p>Ako smatrate da s vašim podacima ne postupamo kako treba, možete se žaliti organu za zaštitu podataka države Evropskog ekonomskog prostora u kojoj živite ili radite. U Irskoj je to Data Protection Commission (<a href="https://www.dataprotection.ie/">www.dataprotection.ie</a>). Evropski odbor za zaštitu podataka objavljuje <a href="https://www.edpb.europa.eu/about-edpb/our-members_en">spisak za sve države</a>.</p>
+<p>Izvan Evropskog ekonomskog prostora možete se žaliti organu Information Commission u Ujedinjenom Kraljevstvu (ICO, <a href="https://ico.org.uk/make-a-complaint/">ico.org.uk</a>), saveznom povereniku za zaštitu podataka i informacije u Švajcarskoj (FDPIC, <a href="https://www.edoeb.admin.ch/en">www.edoeb.admin.ch</a>), kancelariji poverenika za privatnost Kanade (<a href="https://www.priv.gc.ca/en/">www.priv.gc.ca</a>) ili, u Kvebeku, komisiji Commission d’accès à l’information (<a href="https://www.cai.gouv.qc.ca/">www.cai.gouv.qc.ca</a>), kao i kancelariji Office of the Australian Information Commissioner (OAIC, <a href="https://www.oaic.gov.au/">www.oaic.gov.au</a>). U Sjedinjenim Američkim Državama možete se obratiti državnom tužiocu svoje savezne države. U Japanu se možete obratiti komisiji za zaštitu ličnih informacija (PPC, <a href="https://www.ppc.go.jp/en/">www.ppc.go.jp</a>) i, u ostalim državama, organu nadležnom za zaštitu podataka, ako postoji.</p>
+<p>Ako želite, prvo nam pišite da pokušamo to da rešimo. Australijski organ to zahteva.</p>
+</section>
+
+<section id="seguridad">
+<h2>Bezbednost</h2>
+<p>Ono što je sačuvano na telefonu štiti bezbednost samog telefona. Prema Google-u, podaci iz njegovog SDK-a šifrovani su pri prenosu, a RevenueCat SDK koristi šifrovane veze (HTTPS). Nijedan način nije potpuno bezbedan.</p>
+</section>
+
+<section id="cambios">
+<h2>Izmene ove politike</h2>
+<p>Ako je izmenimo, ovde ćemo objaviti novu verziju s datumom. Ako je izmena važna, pomenućemo je i u napomenama uz izdanje aplikacije, a kada zakon to zahteva, ponovo ćemo tražiti vaš pristanak.</p>
+</section>
+
+<section id="contacto">
+<h2>Kontakt</h2>
+<address>
+<strong>DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</strong><br>
+Estr. João Ducim 12, Jardim Jamaica<br>
+Santo André – SP, 09185-000<br>
+Brazil<br>
+Email: <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a>
+</address>
+</section>
+</main>
+
+<footer>
+<nav class="linguas" aria-label="Jezik">
+<p><a href="../privacy-policy.html" lang="en" hreflang="en">English</a>
+<a href="../cs/privacy-policy.html" lang="cs" hreflang="cs">Čeština</a>
+<a href="../da/privacy-policy.html" lang="da" hreflang="da">Dansk</a>
+<a href="../de/privacy-policy.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../et/privacy-policy.html" lang="et" hreflang="et">Eesti</a>
+<a href="../es/privacy-policy.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/privacy-policy.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hr/privacy-policy.html" lang="hr" hreflang="hr">Hrvatski</a>
+<a href="../it/privacy-policy.html" lang="it" hreflang="it">Italiano</a>
+<a href="../lv/privacy-policy.html" lang="lv" hreflang="lv">Latviešu</a>
+<a href="../lt/privacy-policy.html" lang="lt" hreflang="lt">Lietuvių</a>
+<a href="../hu/privacy-policy.html" lang="hu" hreflang="hu">Magyar</a>
+<a href="../nl/privacy-policy.html" lang="nl" hreflang="nl">Nederlands</a>
+<a href="../nb/privacy-policy.html" lang="nb" hreflang="nb">Norsk</a>
+<a href="../pl/privacy-policy.html" lang="pl" hreflang="pl">Polski</a>
+<a href="../pt/privacy-policy.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ro/privacy-policy.html" lang="ro" hreflang="ro">Română</a>
+<a href="../sk/privacy-policy.html" lang="sk" hreflang="sk">Slovenčina</a>
+<a href="../sl/privacy-policy.html" lang="sl" hreflang="sl">Slovenščina</a>
+<b lang="sr">Srpski</b>
+<a href="../fi/privacy-policy.html" lang="fi" hreflang="fi">Suomi</a>
+<a href="../sv/privacy-policy.html" lang="sv" hreflang="sv">Svenska</a>
+<a href="../el/privacy-policy.html" lang="el" hreflang="el">Ελληνικά</a>
+<a href="../bg/privacy-policy.html" lang="bg" hreflang="bg">Български</a>
+<a href="../ru/privacy-policy.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../uk/privacy-policy.html" lang="uk" hreflang="uk">Українська</a>
+<a href="../th/privacy-policy.html" lang="th" hreflang="th">ไทย</a>
+<a href="../ko/privacy-policy.html" lang="ko" hreflang="ko">한국어</a>
+<a href="../ja/privacy-policy.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../zh/privacy-policy.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></p>
+</nav>
+<p><a href="index.html">Pomoć</a> <a href="privacy-policy.html">Politika privatnosti</a> <a href="terms-of-use.html">Uslovi korišćenja</a> <a href="https://dakasa-app-store.github.io/">Sajt izdavača</a></p>
+<p>© 2026 DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</p>
+</footer>
+</body>
+</html>

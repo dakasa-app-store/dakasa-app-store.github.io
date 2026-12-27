@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Az iOS és Android rendszerre készült Euró érmék: Album Tesoro adatvédelmi irányelvei, kiadó: DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA.">
+<title>Adatvédelmi irányelvek – Euró érmék: Album Tesoro</title>
+<meta name="theme-color" content="#F1F6F3">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDI0IDEwMjQiPjxnIGlkPSJmdW5kbyI+PHJlY3Qgd2lkdGg9IjEwMjQiIGhlaWdodD0iMTAyNCIgcng9IjIyMCIgZmlsbD0iIzE3Njk0QSIvPjwvZz4gPGcgaWQ9ImRlc2VuaG8iIGZpbGw9IiNGRkZGRkYiPiA8cGF0aCBkPSJNMjgyIDQ4NVY0NDNDMjgyIDM1NC44IDM2MC4yIDMxNyA0MzguNCAzMTdINTg1LjZDNjYzLjggMzE3IDc0MiAzNTQuOCA3NDIgNDQzVjQ4NUg2NjEuNDRBMTUwIDE1MCAwIDAgMCAzNjIuNTYgNDg1WiIgZmlsbD0iI0ZGRkZGRiIvPiA8cGF0aCBkPSJNMjgyIDUxMUgzNjIuNTZBMTUwIDE1MCAwIDAgMCA2NjEuNDQgNTExSDc0MlY2NzNBMzQgMzQgMCAwIDEgNzA4IDcwN0gzMTZBMzQgMzQgMCAwIDEgMjgyIDY3M1oiIGZpbGw9IiNGRkZGRkYiLz4gPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMzg4IDQ5OGExMjQgMTI0IDAgMSAwIDI0OCAwYTEyNCAxMjQgMCAxIDAgLTI0OCAwWk00ODkuMSA1MDAuMDFBMzcuMiAzNy4yIDAgMSAxIDUzNC45IDUwMC4wMUw1NTQuMiA1NjkuOUg0NjkuOFoiIGZpbGw9IiNFOUI5M0UiLz4gPC9nPjwvc3ZnPg==">
+<style>
+/* Monedas Euro: Álbum Tesoro: colores del diseño (docs/design, prancheta Sistema): papel, tinta y el verde de la hoja para los enlaces.
+   Contraste sobre --fundo: texto 14,8:1; texto-2 7,4:1; link 6,1:1; marcador 3,7:1. */
+:root {
+  color-scheme: light;
+  --fundo: #F1F6F3;
+  --fundo-marca: #FFFFFF;
+  --cartao: #FFFFFF;
+  --borda: #D7E2DC;
+  --texto: #12241C;
+  --texto-2: #40544A;
+  --link: #17694A;
+  --marcador: #6F8379;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; background: var(--fundo); color: var(--texto); font: 1.0625rem/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; overflow-wrap: break-word; }
+.marca { border-bottom: 1px solid var(--borda); background: var(--fundo-marca); }
+.marca a { display: flex; align-items: center; gap: .75rem; max-width: 44rem; margin: 0 auto; padding: .875rem 1.25rem; color: var(--texto); text-decoration: none; font-weight: 600; letter-spacing: .01em; }
+.marca a:hover span, .marca a:focus-visible span { text-decoration: underline; text-underline-offset: 3px; }
+.icone { display: block; flex: none; width: 40px; height: 40px; border-radius: 9px; box-shadow: 0 0 0 1px var(--borda); }
+.icone-grande { display: block; width: 88px; height: 88px; border-radius: 20px; box-shadow: 0 0 0 1px var(--borda); margin: 2rem 0 0; }
+header, main, footer { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
+main header { padding: 0; }
+h1 { font-size: 1.875rem; line-height: 1.2; margin: 1.75rem 0 .75rem; letter-spacing: -.01em; }
+h2 { font-size: 1.3rem; line-height: 1.3; margin: 2.5rem 0 .75rem; padding-top: 1.25rem; border-top: 1px solid var(--borda); }
+h3 { font-size: 1.05rem; line-height: 1.4; margin: 1.5rem 0 .4rem; }
+p, ul, ol { margin: 0 0 1rem; }
+ul, ol { padding-left: 1.4rem; }
+li { margin: 0 0 .5rem; }
+li::marker { color: var(--marcador); }
+a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 3px; overflow-wrap: anywhere; }
+a:hover, a:focus-visible { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; border-radius: 2px; }
+b, strong { font-weight: 600; color: var(--texto); }
+sup { line-height: 0; }
+.lead { font-size: 1.15rem; }
+.muted, .meta { color: var(--texto-2); }
+.card, nav.toc, address { background: var(--cartao); border: 1px solid var(--borda); border-radius: 12px; padding: 1rem 1.25rem; margin: 0 0 1rem; font-style: normal; }
+.card > :last-child, nav.toc > :last-child, address > :last-child { margin-bottom: 0; }
+nav.toc { margin: 1.5rem 0; }
+nav.toc h2 { margin: 0 0 .5rem; padding: 0; border: 0; font-size: 1rem; }
+nav.toc ol { margin: 0; padding-left: 1.25rem; }
+nav.toc li { margin: 0 0 .25rem; }
+footer { margin-top: 2.5rem; padding-top: 1rem; padding-bottom: 2.5rem; border-top: 1px solid var(--borda); color: var(--texto-2); font-size: .95rem; }
+footer a { margin-right: 1rem; }
+.linguas b { margin-right: 1rem; }
+</style>
+</head>
+<body>
+<div class="marca"><a href="index.html"><svg class="icone" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><g id="fundo"><rect width="1024" height="1024" fill="#17694A"/></g> <g id="desenho" fill="#FFFFFF"> <path d="M282 485V443C282 354.8 360.2 317 438.4 317H585.6C663.8 317 742 354.8 742 443V485H661.44A150 150 0 0 0 362.56 485Z" fill="#FFFFFF"/> <path d="M282 511H362.56A150 150 0 0 0 661.44 511H742V673A34 34 0 0 1 708 707H316A34 34 0 0 1 282 673Z" fill="#FFFFFF"/> <path fill-rule="evenodd" d="M388 498a124 124 0 1 0 248 0a124 124 0 1 0 -248 0ZM489.1 500.01A37.2 37.2 0 1 1 534.9 500.01L554.2 569.9H469.8Z" fill="#E9B93E"/> </g></svg><span>Euró érmék: Album Tesoro</span></a></div>
+<main>
+<header>
+<h1>Az Euró érmék: Album Tesoro adatvédelmi irányelvei</h1>
+<p class="meta"><strong>Hatályos:</strong> 2026. december 24-től</p>
+</header>
+
+<p>Ezek az irányelvek leírják, hogyan kezeli az adatokat az iOS és Android rendszerre készült Euró érmék: Album Tesoro alkalmazás (az „alkalmazás”), amely a telefonodon Album Tesoro néven jelenik meg. Az App Store-ban és a Google Playen, azokban az országokban, ahol az adott áruház kínálja, a DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA brazil korlátolt felelősségű társaság (a továbbiakban: „mi”) teszi elérhetővé.</p>
+
+<nav class="toc" aria-labelledby="toc">
+<h2 id="toc">Tartalom</h2>
+<ol>
+<li><a href="#resumen">Összefoglaló</a></li>
+<li><a href="#movil">Mit tárol a telefonod</a></li>
+<li><a href="#recogida">Mit gyűjtünk</a></li>
+<li><a href="#admob">Google AdMob-hirdetések</a></li>
+<li><a href="#compras">Vásárlások</a></li>
+<li><a href="#opciones">Hozzájárulás és hirdetési beállítások</a></li>
+<li><a href="#menores">Gyermekek</a></li>
+<li><a href="#conservacion">Megőrzés és törlés</a></li>
+<li><a href="#rgpd">A jogaid és az adatvédelem</a></li>
+<li><a href="#seguridad">Biztonság</a></li>
+<li><a href="#cambios">Az irányelvek módosításai</a></li>
+<li><a href="#contacto">Kapcsolat</a></li>
+</ol>
+</nav>
+
+<section id="resumen">
+<h2>Összefoglaló</h2>
+<ul>
+<li>Nincsenek fiókok és nincs regisztráció. Az alkalmazáshoz nincsenek saját szervereink, és a gyűjteményedet sosem kapjuk meg.</li>
+<li>A bejelölt érméidet és a beállításaidat csak a telefonod tárolja.</li>
+<li>Az új érmék értesítéseit, ha bekapcsolod, maga az alkalmazás ütemezi a telefonodon. Nem kapunk semmilyen értesítési azonosítót.</li>
+<li>Saját elemző vagy hibajelentő eszközt nem használunk.</li>
+<li>Az ingyenes változat Google AdMob-hirdetéseket jelenít meg. A Google a hirdetések megjelenítéséhez és méréséhez gyűjt néhány adatot a telefonodról és arról, hogyan használod az alkalmazást. Az Európai Gazdasági Térségben, az Egyesült Királyságban és Svájcban a Google egy üzenetben kéri az engedélyedet a személyre szabott hirdetésekhez és ahhoz, hogy adatokat tárolhasson a telefonodon. iPhone-on az alkalmazás nem követ nyomon téged, abban az értelemben, ahogy az Apple ezt a szót használja. Album Tesoro Pro vagy „Hirdetések eltávolítása” mellett az alkalmazás nem kér több hirdetést.</li>
+<li>A vásárlások az Apple-ön vagy a Google-ön keresztül történnek. Megnyitáskor az alkalmazás a RevenueCat segítségével ellenőrzi, mit vettél meg, egy véletlenszerű azonosítóval, amely nem kapcsolódik a nevedhez és a fiókodhoz.</li>
+<li>Megilletnek a lakóhelyed törvényei szerinti jogok, például az Európai Gazdasági Térségben a GDPR-ban meghatározottak, és panaszt tehetsz az ott illetékes adatvédelmi hatóságnál.</li>
+</ul>
+</section>
+
+<section id="movil">
+<h2>Mit tárol a telefonod</h2>
+<p>Az alkalmazás a rendszer által minden alkalmazásnak fenntartott tárhelyet használja ezek tárolására:</p>
+<ul>
+<li><strong>A gyűjteményed:</strong> mely érméket jelölted be, és melyikből hány van.</li>
+<li><strong>A beállításaid:</strong> a nyelv, az országod, a tartalomjegyzék nézete és – ha bekapcsolod – az értesítések országai. Első indításkor az alkalmazás a telefon nyelve és régiója alapján javasol nyelvet és országot; a helyadataidat nem használja.</li>
+<li><strong>Milyen gyakran használod:</strong> hányszor és hány napon nyitottad meg az alkalmazást, és hogy megjelent-e már a Pro-ajánlat és az értékeléskérés, hogy ne ismétlődjenek.</li>
+<li><strong>A vásárlásaid állapota:</strong> aktív-e a Pro vagy a „Hirdetések eltávolítása”, hogy az alkalmazás internet nélkül is működjön. A RevenueCat SDK a véletlenszerű azonosítódat és a vásárlásaid másolatát is tárolja.</li>
+</ul>
+<p>Azon kívül, amit a RevenueCat SDK elküld a RevenueCatnek (lásd: „<a href="#compras">Vásárlások</a>”), ezek az adatok nem hagyják el a telefonodat: mi nem látjuk, és visszaállítani sem tudjuk őket.</p>
+<p>Ha a telefonod biztonsági mentést készít az alkalmazásokról (az iClouddal vagy a Google-fiókoddal), a mentés ezeket is tartalmazhatja. A mentéseket az Apple vagy a Google kezeli a saját feltételei szerint.</p>
+<p><strong>Megosztás és exportálás.</strong> A listák és táblázatok a telefonodon készülnek, és csak ahhoz az alkalmazáshoz vagy személyhez jutnak el, akit te választasz.</p>
+<p><strong>Értesítések.</strong> Ki vannak kapcsolva, amíg be nem kapcsolod őket. Maga a telefon küldi, legfeljebb havonta egyet, és kikapcsolhatod őket az alkalmazásban vagy a telefon beállításaiban.</p>
+<p id="correo"><strong>Ha írsz nekünk.</strong> Ha e-mailt küldesz, megkapjuk a címedet és azt, amit leírsz. Csak a válaszadásra használjuk, és legfeljebb 24 hónapig őrizzük.</p>
+</section>
+
+<section id="recogida">
+<h2>Mit gyűjtünk</h2>
+<p>Mi magunk nem kapunk és nem tárolunk személyes adatot az alkalmazásból, és nem adunk el adatot pénzért. Az alkalmazás két másik cég szolgáltatását tartalmazza, amelyek adatokat gyűjtenek a telefonodról: ez a Google AdMob és a RevenueCat. Mivel az adatgyűjtés az alkalmazáson belül történik, az App Store és a Google Play adatlapja úgy tünteti fel, mintha az alkalmazás végezné. Az AdMobtól csak összesített jelentéseket kapunk, például az országonként megtekintett hirdetések számát, amelyek téged nem azonosítanak.</p>
+</section>
+
+<section id="admob">
+<h2>Google AdMob-hirdetések</h2>
+<p>Az alkalmazás a Google Mobile Ads SDK-t (AdMob) használja a hirdetések megjelenítéséhez, és a Google User Messaging Platform (UMP) SDK-t a hozzájárulást kérő üzenethez, amely az IAB Europe TCF keretrendszerét követi. A Google által közzétett információk szerint, amikor az alkalmazás hirdetést kér vagy jelenít meg, az SDK az alábbiakat gyűjti és küldi el a Google-nek:</p>
+<ul>
+<li><strong>az IP-címedet,</strong> amelyből megbecsülhető a hozzávetőleges helyzeted;</li>
+<li><strong>az alkalmazással végzett műveleteidet,</strong> például az indításokat, koppintásokat és a megtekintett hirdetéseket;</li>
+<li><strong>diagnosztikai adatokat,</strong> például a teljesítményt és az összeomlásokat;</li>
+<li><strong>eszközazonosítókat.</strong> Androidon a hirdetésazonosítót, az alkalmazáskészlet-azonosítót és adott esetben másokat. iOS-en egyetlen alkalmazásra vagy kiadóra korlátozott azonosítókat; a hirdetési azonosítót (IDFA) csak akkor küldi el, ha engedélyezed a nyomon követést, ez az alkalmazás pedig ezt nem kéri;</li>
+<li><strong>hirdetési adatokat,</strong> például a látott hirdetéseket.</li>
+</ul>
+<p>A Google ezeket a hirdetések megjelenítésére, mérésére, statisztikákra és a csalások megelőzésére használja. Androidon, a lakóhelyedtől és a döntésedtől függően, a hirdetések lehetnek személyre szabottak (az ebben és más alkalmazásokban és webhelyeken végzett tevékenységed alapján) vagy nem személyre szabottak (a környezet alapján, például ez az alkalmazás és a hozzávetőleges helyzeted szerint).</p>
+<p>iPhone-on az alkalmazás nem kér engedélyt a nyomon követésre, és csak nem személyre szabott hirdetéseket kér a Google-től. A Google ezeket a környezet alapján választja ki, és az eszköz adatait használhatja arra, hogy korlátozza, hányszor látod ugyanazt a hirdetést, hogy számolja a hirdetéseket és megelőzze a csalást. A hirdetésből származó telepítések számolásához a Google az Apple SKAdNetwork rendszerét használhatja, amely téged nem azonosít.</p>
+<p>További információ a Google-től:</p>
+<ul>
+<li>adatvédelmi irányelvek: <a href="https://policies.google.com/privacy?hl=hu">https://policies.google.com/privacy?hl=hu</a></li>
+<li>hogyan használja a szolgáltatásait igénybe vevő alkalmazások adatait: <a href="https://policies.google.com/technologies/partner-sites?hl=hu">https://policies.google.com/technologies/partner-sites?hl=hu</a></li>
+<li>az SDK adatai Androidon: <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">https://developers.google.com/admob/android/privacy/play-data-disclosure</a></li>
+<li>az SDK adatai iOS-en: <a href="https://developers.google.com/admob/ios/privacy/data-disclosure">https://developers.google.com/admob/ios/privacy/data-disclosure</a></li>
+</ul>
+<p>Az alkalmazásba csak a Google hirdetési szolgáltatása van beépítve. Egy hirdetés megjelenítéséhez más cégekkel is együttműködhet, és a hirdetés az ő szervereikről is betöltődhet. Ahol megjelenik, a hozzájárulást kérő üzenet tartalmazza a listát. Az adatok Google általi felhasználását az adatvédelmi irányelvei és a kiadókkal kötött megállapodásai szabályozzák, amelyek legalább ezekkel az irányelvekkel egyenértékű védelmet írnak elő.</p>
+</section>
+
+<section id="compras">
+<h2>Vásárlások</h2>
+<p>Az Album Tesoro Pro (havi vagy éves előfizetés) és a „Hirdetések eltávolítása” (egyszeri fizetés) az App Store-ban és a Google Playen kapható. A fizetést az Apple vagy a Google bonyolítja; mi sosem látjuk a kártyádat, a nevedet vagy a fiókodat.</p>
+<p>A vásárolt tartalom aktiválásához és egy másik telefonon való visszaállításához az alkalmazás a RevenueCat, Inc. szolgáltatását használja, amely a mi nevünkben, adatfeldolgozóként jár el. Amikor megnyitod az alkalmazást, vásárolsz vagy visszaállítasz, az SDK-ja ezeket küldi el a RevenueCatnek:</p>
+<ul>
+<li><strong>egy véletlenszerű azonosítót,</strong> amely a telefonodon jön létre, és nem kapcsolódik a nevedhez, az e-mail-címedhez vagy a fiókodhoz;</li>
+<li><strong>iPhone-on a fejlesztői azonosítót (IDFV),</strong> amelyet az Apple egy eszközön ugyanannak a kiadónak minden alkalmazásának megad. Ez nem a hirdetési azonosító;</li>
+<li><strong>a vásárlási előzményeidet:</strong> a terméket, az árat és a pénznemet, a tranzakció azonosítóját, valamint a vásárlás, a megújítás, a próbaidő és a lemondás dátumait. A változásokról az Apple és a Google is értesíti;</li>
+<li><strong>műszaki adatokat,</strong> például az alkalmazás és a rendszer verzióját, az áruház országát és az IP-címedet, amelyből meg tudja állapítani az országodat.</li>
+</ul>
+<p>Ezeket az adatokat csak arra használjuk, hogy megkapd, amit kifizettél, visszaállíthasd, megoldjuk a számlázási kérdéseket, és összesített eladási jelentéseket lássunk. A RevenueCat nem használja őket hirdetések megjelenítésére, és a vele kötött megállapodásunk előírja, hogy legalább olyan jól védje az adatokat, ahogy ezek az irányelvek mondják. Adatvédelmi irányelvei: <a href="https://www.revenuecat.com/privacy/">https://www.revenuecat.com/privacy/</a></p>
+<p>A csomagokról, az ingyenes próbaidőről, a megújításokról és az elállási jogról a <a href="terms-of-use.html">felhasználási feltételek</a> szólnak.</p>
+</section>
+
+<section id="opciones">
+<h2>Hozzájárulás és hirdetési beállítások</h2>
+<ul>
+<li><strong>Hozzájárulást kérő üzenet.</strong> Az Európai Gazdasági Térségben, az Egyesült Királyságban és Svájcban a törvény vagy a Google saját szabályai megkövetelik a hozzájárulásodat a személyre szabott hirdetésekhez, valamint ahhoz, hogy hirdetési célból adatokat tároljon vagy olvasson a telefonodon. Az alkalmazás az első hirdetés előtt megjeleníti a Google üzenetét, és újra, amikor a válaszodat meg kell újítani. A válaszodat az UMP SDK a telefonodon tárolja.</li>
+<li><strong>Más országok.</strong> Ott az alkalmazás általában nem jeleníti meg ezt az üzenetet, és Androidon a hirdetések anélkül is személyre szabottak lehetnek, hogy előtte megkérdeznének. Ezt a hirdetésazonosítóval és az alább leírt Google-beállításokkal korlátozhatod. Azokban az amerikai államokban, ahol fogyasztói adatvédelmi törvény van, ha a Google választási lehetőséget kínál az adataid eladásáról vagy megosztásáról, azt a <strong>Beállítások &gt; Hirdetések adatvédelme</strong> alatt találod.</li>
+<li><strong>A válasz módosítása vagy visszavonása.</strong> Koppints a <strong>Beállítások &gt; Hirdetések adatvédelme</strong> lehetőségre. A menüpont addig látszik, amíg az alkalmazás hirdetéseket mutat, ha a lakóhelyeden van miről dönteni. A hozzájárulás visszavonása nem érinti a korábban történteket.</li>
+<li><strong>Nyomon követés iPhone-on.</strong> Az alkalmazás nem kér engedélyt a nyomon követésre, és sem az alkalmazás, sem a Google nem fér hozzá az IDFA-hoz.</li>
+<li><strong>Hirdetésazonosító Androidon.</strong> A telefon beállításaiban, az Adatvédelem &gt; Hirdetések vagy a Google &gt; Hirdetések alatt visszaállíthatod vagy törölheted.</li>
+<li><strong>Google-beállítások.</strong> Google-fiókkal a személyre szabást a <a href="https://myadcenter.google.com/">https://myadcenter.google.com/</a> oldalon kezelheted.</li>
+</ul>
+<p>Ha nem fogadod el a személyre szabott hirdetéseket, továbbra is látsz hirdetéseket, de azok nem személyre szabottak vagy korlátozottak lesznek.</p>
+</section>
+
+<section id="menores">
+<h2>Gyermekek</h2>
+<p>Az alkalmazás minden korosztálynak megfelelő, és elsősorban érmegyűjtőknek készült. Nem 13 év alatti gyermekeknek szól, és tudatosan nem gyűjtünk tőlük személyes adatot.</p>
+<p>Az Európai Gazdasági Térségben minden ország maga határozza meg, hány éves kortól járulhat hozzá egy gyermek egyedül az adatai kezeléséhez: 13 és 16 év között. Magyarországon ez 16 év (a GDPR 8. cikke), Írországban is 16 év (a Data Protection Act 2018 31. szakasza). Az Egyesült Királyságban 13 év (a brit GDPR 8. cikke), a többi országban pedig a lakóhelyed törvénye dönt. Ez alatt az életkor alatt a szülői felügyeletet vagy gyámságot gyakorló személy hozzájárulása szükséges. Ha még nem érted el a lakóhelyeden meghatározott kort, ne fogadd el egyedül a Google üzenetét: utasítsd el, vagy döntsetek együtt.</p>
+<p>Ha úgy gondolod, hogy egy gyermek személyes adatot küldött nekünk, például e-mailben, írj a <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a> címre, és töröljük.</p>
+</section>
+
+<section id="conservacion">
+<h2 id="retention">Megőrzés és törlés</h2>
+<ul>
+<li><strong>Ami a telefonodon van,</strong> addig marad ott, amíg meg nem változtatod, vagy el nem távolítod az alkalmazást. Az alkalmazás eltávolítása törli a gyűjteményedet, a beállításaidat és a hirdetésekre adott válaszodat, hacsak a telefon biztonsági mentése nem őrzi meg. Ha lemondod a Prót, a gyűjteményed a telefonodon marad.</li>
+<li><strong>Nincs másolatunk</strong> a gyűjteményedről, ezért nem tudjuk visszaállítani.</li>
+<li><strong>A RevenueCat adatait</strong> addig őrzik, amíg a vásárlások ellenőrzéséhez, visszaállításához vagy igazolásához szükséges, a vásárlási bizonylatokat pedig addig, amíg az adó- és számviteli szabályok megkövetelik. Törlésük kéréséhez írj nekünk a bizonylaton szereplő rendelésszámmal; a törlés után előfordulhat, hogy egy vásárlást nem tudsz visszaállítani. Ha sosem vásároltál, nem tudjuk megállapítani, melyik adat a tiéd; az alkalmazás eltávolítása törli az azonosítót a telefonodról.</li>
+<li><strong>A Google által az AdMobon keresztül gyűjtött adatokra</strong> a Google saját szabályai vonatkoznak: <a href="https://policies.google.com/technologies/retention?hl=hu">https://policies.google.com/technologies/retention?hl=hu</a>.</li>
+<li><strong>Az e-maileket</strong> legfeljebb 24 hónapig őrizzük, ha kéred, rövidebb ideig.</li>
+</ul>
+</section>
+
+<section id="rgpd">
+<h2>A jogaid és az adatvédelem</h2>
+<p>Az Európai Gazdasági Térségben az (EU) 2016/679 rendelet (GDPR) alkalmazandó, az országod adatvédelmi törvényével együtt: Magyarországon például az információs önrendelkezési jogról és az információszabadságról szóló 2011. évi CXII. törvénnyel. A többi országban a lakóhelyed törvénye az irányadó: lásd „<a href="#paises">Az Európai Gazdasági Térségen kívül</a>”.</p>
+
+<h3 id="responsable">Adatkezelő</h3>
+<p>DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA, Estr. João Ducim 12, Jardim Jamaica, Santo André – SP, 09185-000, Brazília, <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a>. A vásárlási adatokat a RevenueCat a mi nevünkben dolgozza fel. A Google az SDK-jával gyűjtött adatok önálló adatkezelője; mi azért vagyunk felelősek, hogy beépítettük az alkalmazásba, és hogy ahol szükséges, kérjük a hozzájárulásodat. A fizetések adatkezelője az Apple és a Google.</p>
+
+<h3 id="finalidades">Célok és jogalapok</h3>
+<ul>
+<li><strong>Személyre szabott hirdetések, valamint adatok tárolása vagy olvasása a telefonodon hirdetési célból:</strong> a hozzájárulásod, az Európai Gazdasági Térségben, az Egyesült Királyságban és Svájcban (GDPR 6. cikk (1) bekezdés a) pont, valamint a 2002/58/EK irányelv 5. cikkének (3) bekezdését átültető nemzeti szabályok, Magyarországon például az elektronikus hírközlésről szóló 2003. évi C. törvény). Bármikor visszavonhatod.</li>
+<li><strong>Nem személyre szabott hirdetések, mérés és csalásmegelőzés:</strong> jogos érdekünk az ingyenes változat fenntartása és az alkalmazás védelme (GDPR 6. cikk (1) bekezdés f) pont).</li>
+<li><strong>Vásárlások ellenőrzése, aktiválása és visszaállítása:</strong> a szerződés teljesítése (GDPR 6. cikk (1) bekezdés b) pont), az alkalmazás megnyitásakor végzett ellenőrzésnél pedig jogos érdekünk annak ismerete, hogy van-e mit aktiválni (GDPR 6. cikk (1) bekezdés f) pont).</li>
+<li><strong>A vásárlási bizonylatok megőrzése:</strong> jogos érdekünk a ránk vonatkozó adó- és számviteli szabályok betartása és a jogaink védelme (GDPR 6. cikk (1) bekezdés f) pont).</li>
+<li><strong>Válasz az e-mailjeidre:</strong> jogos érdekünk, hogy válaszoljunk neked (GDPR 6. cikk (1) bekezdés f) pont).</li>
+<li><strong>A csak a telefonodon lévő adatok:</strong> nem jutnak el hozzánk, a tárolásuk pedig a kért szolgáltatáshoz szükséges.</li>
+</ul>
+<p>Az Egyesült Királyságban a jogalapok ugyanazok, a brit GDPR azonos cikkei szerint, a telefonodon való tároláshoz vagy olvasáshoz szükséges hozzájárulást pedig a Privacy and Electronic Communications (EC Directive) Regulations 2003 6. szabálya írja elő. Az Európai Gazdasági Térségen és az Egyesült Királyságon kívül ugyanezekre a célokra használjuk az adatokat, a lakóhelyed törvénye által megengedett keretek között.</p>
+<p>Nem vagy köteles személyes adatot megadni nekünk: az alkalmazás fiók nélkül működik. Nem hozunk olyan automatizált döntéseket, amelyek jelentősen érintenének.</p>
+
+<h3 id="destinatarios">Ki kapja meg az adatokat</h3>
+<p>A Google és a vele együttműködő hirdetési cégek (ahol megjelenik, a hozzájárulást kérő üzenet felsorolja őket); a RevenueCat, Inc. (Egyesült Államok); a fizetéseknél az Apple és a Google; és mi, az általad küldött e-maileknél. Az adataidat nem adjuk el pénzért, és másnak sem adjuk át, hacsak a törvény nem írja elő.</p>
+
+<h3 id="transferencias">Adattovábbítás más országokba</h3>
+<p>A Google és a RevenueCat az Egyesült Államokban és más országokban is kezelhet adatokat, ahol a bíróságok és a hatóságok a saját törvényeik alapján hozzáférhetnek. Az általuk közzétettek szerint az Európai Gazdasági Térségből, az Egyesült Királyságból és Svájcból származó adatoknál ezt az Európai Bizottság általános szerződési feltételei alapján teszik, az Egyesült Királyságra és Svájcra igazítva; az EU–USA adatvédelmi keretrendszer, annak brit kiterjesztése és a svájci–amerikai keretrendszer alapján; vagy mindkét rendszer szerint. Ha írsz nekünk, az üzeneted Brazíliába érkezik, ahol a székhelyünk van.</p>
+
+<h3 id="derechos">A jogaid</h3>
+<p>Az Európai Gazdasági Térségben és az Egyesült Királyságban kérheted az adataidhoz való hozzáférést, a helyesbítésüket, a törlésüket, a kezelésük korlátozását és az adathordozhatóságot, tiltakozhatsz a jogos érdeken alapuló adatkezelés ellen, és bármikor visszavonhatod a hozzájárulásodat, ami a korábban történteket nem érinti.</p>
+<p>Írj a <a href="mailto:suporte@dakasa.me?subject=Adatv%C3%A9delem">suporte@dakasa.me</a> címre „Adatvédelem” tárggyal, és írd meg, melyik jogoddal szeretnél élni. Tőled rendszerint csak az e-mailjeid és a RevenueCat által a nevünkben tárolt adatok vannak meg; az utóbbiak megtalálásához add meg a bizonylaton szereplő rendelésszámot. A Google megkeresésében is segítünk. Egy hónapon belül válaszolunk, ez összetett kérés esetén további két hónappal meghosszabbítható; erről az első hónapban értesítenénk. Ha a lakóhelyed törvénye rövidebb határidőt ír elő, azt tartjuk be. Mindez ingyenes. Ha megalapozott kétségeink vannak a személyazonosságodat illetően, további adatokat kérhetünk.</p>
+
+<h3 id="paises">Az Európai Gazdasági Térségen kívül</h3>
+<ul>
+<li><strong>Egyesült Királyság.</strong> A fent felsorolt jogok illetnek meg a brit GDPR és a Data Protection Act 2018 alapján.</li>
+<li><strong>Svájc.</strong> A szövetségi adatvédelmi törvény (FADP) alapján megkérdezheted, kezelünk-e rólad adatot és melyeket, kérheted a helyesbítésüket vagy törlésüket, tiltakozhatsz a kezelésük ellen, és a törvényben meghatározott esetekben megkaphatod őket egy általánosan használt elektronikus formátumban.</li>
+<li><strong>Kanada.</strong> A Personal Information Protection and Electronic Documents Act (PIPEDA) vagy a tartományod törvénye, például Québec magánszektorbeli személyesadat-védelmi törvénye alapján megkérdezheted, milyen adatokat tartunk rólad, hogyan használjuk őket és kinek adtuk át, kérheted a helyesbítésüket, és visszavonhatod a hozzájárulásodat a törvény keretei között. A DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA személyes adatok védelméért felelős munkatársát a <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a> címen éred el.</li>
+<li><strong>Egyesült Államok.</strong> Ha az államodban van fogyasztói adatvédelmi törvény, mint Kaliforniában, jogod lehet megtudni, milyen személyes adatokat gyűjtenek rólad, és másolatot kapni róluk, helyesbíttetni és töröltetni őket, leiratkozni az eladásukról vagy megosztásukról és a célzott hirdetésekről, és e jogok gyakorlása miatt nem érhet hátrány. Személyes adatot nem adunk el pénzért, de egyes ilyen törvények „eladásnak”, „megosztásnak” vagy „célzott hirdetésnek” tekinthetik, amikor a Google megkapja a telefonod azonosítóit, az IP-címedet és a tevékenységedet a hirdetések megjelenítéséhez és méréséhez. A „<a href="#opciones">Hozzájárulás és hirdetési beállítások</a>” rész leírja, hogyan korlátozhatod ezt, és hogyan tiltakozhatsz ellene, ahol a Google ezt lehetővé teszi. Tudatosan nem adjuk el és nem osztjuk meg 16 év alattiak személyes adatait. E törvények szóhasználatával a gyűjtött adatok: azonosítók, hálózati tevékenység, hozzávetőleges helyzet, és vásárlás esetén kereskedelmi adatok: a „<a href="#admob">Google AdMob-hirdetések</a>” és a „<a href="#compras">Vásárlások</a>” rész leírja, mire szolgálnak, és ki kapja meg őket. Ha elutasítunk egy kérést, válaszolj az üzenetünkre, és felülvizsgáljuk.</li>
+<li><strong>Ausztrália.</strong> Ahol a Privacy Act 1988 alkalmazandó, kérheted a rólad tárolt személyes adatokhoz való hozzáférést és a helyesbítésüket.</li>
+<li><strong>Japán.</strong> A személyes adatok védelméről szóló törvény (APPI) alapján megkérdezheted, mire használjuk a rólad tárolt személyes adatokat, kérheted a közlésüket, a harmadik feleknek történt átadásról szóló nyilvántartásokkal együtt, valamint a helyesbítésüket, kiegészítésüket vagy törlésüket, ha pontatlanok. A törvényben meghatározott esetekben azt is kérheted, hogy hagyjuk abba a használatukat, töröljük őket, vagy ne adjuk tovább harmadik feleknek. Ezekért a kérésekért nem számítunk fel díjat.</li>
+</ul>
+<p>E jogok gyakorlásához írj nekünk a „<a href="#derechos">A jogaid</a>” részben leírtak szerint. A lakóhelyed törvénye további jogokat is adhat, és ezek az irányelvek nem korlátozzák őket.</p>
+<h3 id="aepd">Panasz az adatvédelmi hatóságnál</h3>
+<p>Ha úgy gondolod, hogy nem megfelelően kezeljük az adataidat, panaszt tehetsz annak az Európai Gazdasági Térséghez tartozó országnak az adatvédelmi hatóságánál, ahol élsz vagy dolgozol. Magyarországon ez a Nemzeti Adatvédelmi és Információszabadság Hatóság (NAIH, <a href="https://www.naih.hu/">www.naih.hu</a>), Írországban a Data Protection Commission (<a href="https://www.dataprotection.ie/">www.dataprotection.ie</a>). Az Európai Adatvédelmi Testület közzéteszi <a href="https://www.edpb.europa.eu/about-edpb/our-members_hu">az összes ország listáját</a>.</p>
+<p>Az Európai Gazdasági Térségen kívül panaszt tehetsz az Egyesült Királyságban az Information Commissionnél (ICO, <a href="https://ico.org.uk/make-a-complaint/">ico.org.uk</a>), Svájcban a szövetségi adatvédelmi és információs biztosnál (FDPIC, <a href="https://www.edoeb.admin.ch/en">www.edoeb.admin.ch</a>), Kanadában az Office of the Privacy Commissioner of Canada hivatalnál (<a href="https://www.priv.gc.ca/en/">www.priv.gc.ca</a>), illetve Québecben a Commission d’accès à l’information bizottságnál (<a href="https://www.cai.gouv.qc.ca/">www.cai.gouv.qc.ca</a>), Ausztráliában pedig az Office of the Australian Information Commissioner hivatalnál (OAIC, <a href="https://www.oaic.gov.au/">www.oaic.gov.au</a>). Az Egyesült Államokban az államod főügyészéhez fordulhatsz. Japánban a személyesadat-védelmi bizottságnál (PPC, <a href="https://www.ppc.go.jp/en/">www.ppc.go.jp</a>), a többi országban pedig az ott adatvédelemmel foglalkozó hatóságnál, ha van ilyen.</p>
+<p>Ha szeretnéd, előbb írj nekünk, hogy megpróbáljuk megoldani. Az ausztrál hatóság ezt meg is kéri.</p>
+</section>
+
+<section id="seguridad">
+<h2>Biztonság</h2>
+<p>A telefonodon tárolt adatokat a telefon saját biztonsági rendszere védi. A Google szerint az SDK-jának adatai titkosítva kerülnek továbbításra, a RevenueCat SDK pedig titkosított kapcsolatot (HTTPS) használ. Egyetlen módszer sem teljesen biztonságos.</p>
+</section>
+
+<section id="cambios">
+<h2>Az irányelvek módosításai</h2>
+<p>Ha módosítjuk, az új változatot a dátumával együtt itt tesszük közzé. Ha a módosítás fontos, az alkalmazás kiadási megjegyzéseiben is megemlítjük, és ahol a törvény megköveteli, újra kérjük a hozzájárulásodat.</p>
+</section>
+
+<section id="contacto">
+<h2>Kapcsolat</h2>
+<address>
+<strong>DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</strong><br> Estr. João Ducim 12, Jardim Jamaica<br> Santo André – SP, 09185-000<br> Brazília<br> E-mail: <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a>
+</address>
+</section>
+</main>
+
+<footer>
+<nav class="linguas" aria-label="Nyelv">
+<p><a href="../privacy-policy.html" lang="en" hreflang="en">English</a>
+<a href="../cs/privacy-policy.html" lang="cs" hreflang="cs">Čeština</a>
+<a href="../da/privacy-policy.html" lang="da" hreflang="da">Dansk</a>
+<a href="../de/privacy-policy.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../et/privacy-policy.html" lang="et" hreflang="et">Eesti</a>
+<a href="../es/privacy-policy.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/privacy-policy.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hr/privacy-policy.html" lang="hr" hreflang="hr">Hrvatski</a>
+<a href="../it/privacy-policy.html" lang="it" hreflang="it">Italiano</a>
+<a href="../lv/privacy-policy.html" lang="lv" hreflang="lv">Latviešu</a>
+<a href="../lt/privacy-policy.html" lang="lt" hreflang="lt">Lietuvių</a>
+<b lang="hu">Magyar</b>
+<a href="../nl/privacy-policy.html" lang="nl" hreflang="nl">Nederlands</a>
+<a href="../nb/privacy-policy.html" lang="nb" hreflang="nb">Norsk</a>
+<a href="../pl/privacy-policy.html" lang="pl" hreflang="pl">Polski</a>
+<a href="../pt/privacy-policy.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ro/privacy-policy.html" lang="ro" hreflang="ro">Română</a>
+<a href="../sk/privacy-policy.html" lang="sk" hreflang="sk">Slovenčina</a>
+<a href="../sl/privacy-policy.html" lang="sl" hreflang="sl">Slovenščina</a>
+<a href="../sr/privacy-policy.html" lang="sr" hreflang="sr">Srpski</a>
+<a href="../fi/privacy-policy.html" lang="fi" hreflang="fi">Suomi</a>
+<a href="../sv/privacy-policy.html" lang="sv" hreflang="sv">Svenska</a>
+<a href="../el/privacy-policy.html" lang="el" hreflang="el">Ελληνικά</a>
+<a href="../bg/privacy-policy.html" lang="bg" hreflang="bg">Български</a>
+<a href="../ru/privacy-policy.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../uk/privacy-policy.html" lang="uk" hreflang="uk">Українська</a>
+<a href="../th/privacy-policy.html" lang="th" hreflang="th">ไทย</a>
+<a href="../ko/privacy-policy.html" lang="ko" hreflang="ko">한국어</a>
+<a href="../ja/privacy-policy.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../zh/privacy-policy.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></p>
+</nav>
+<p><a href="index.html">Segítség</a> <a href="privacy-policy.html">Adatvédelmi irányelvek</a> <a href="terms-of-use.html">Felhasználási feltételek</a> <a href="https://dakasa-app-store.github.io/">A kiadó webhelye</a></p>
+<p>© 2026 DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</p>
+</footer>
+</body>
+</html>

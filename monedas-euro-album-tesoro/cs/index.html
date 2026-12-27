@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Nápověda k aplikaci Euromince: Album Tesoro pro iPhone a Android. Napište nám, obnovte nákupy, spravujte nebo zrušte předplatné Album Tesoro Pro a podívejte se, odkud jsou údaje.">
+<title>Nápověda – Euromince: Album Tesoro</title>
+<meta name="theme-color" content="#F1F6F3">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDI0IDEwMjQiPjxnIGlkPSJmdW5kbyI+PHJlY3Qgd2lkdGg9IjEwMjQiIGhlaWdodD0iMTAyNCIgcng9IjIyMCIgZmlsbD0iIzE3Njk0QSIvPjwvZz4gPGcgaWQ9ImRlc2VuaG8iIGZpbGw9IiNGRkZGRkYiPiA8cGF0aCBkPSJNMjgyIDQ4NVY0NDNDMjgyIDM1NC44IDM2MC4yIDMxNyA0MzguNCAzMTdINTg1LjZDNjYzLjggMzE3IDc0MiAzNTQuOCA3NDIgNDQzVjQ4NUg2NjEuNDRBMTUwIDE1MCAwIDAgMCAzNjIuNTYgNDg1WiIgZmlsbD0iI0ZGRkZGRiIvPiA8cGF0aCBkPSJNMjgyIDUxMUgzNjIuNTZBMTUwIDE1MCAwIDAgMCA2NjEuNDQgNTExSDc0MlY2NzNBMzQgMzQgMCAwIDEgNzA4IDcwN0gzMTZBMzQgMzQgMCAwIDEgMjgyIDY3M1oiIGZpbGw9IiNGRkZGRkYiLz4gPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMzg4IDQ5OGExMjQgMTI0IDAgMSAwIDI0OCAwYTEyNCAxMjQgMCAxIDAgLTI0OCAwWk00ODkuMSA1MDAuMDFBMzcuMiAzNy4yIDAgMSAxIDUzNC45IDUwMC4wMUw1NTQuMiA1NjkuOUg0NjkuOFoiIGZpbGw9IiNFOUI5M0UiLz4gPC9nPjwvc3ZnPg==">
+<style>
+/* Euromince: Album Tesoro: colores del diseño (docs/design, prancheta Sistema): papel, tinta y el verde de la hoja para los enlaces.
+   Contraste sobre --fundo: texto 14,8:1; texto-2 7,4:1; link 6,1:1; marcador 3,7:1. */
+:root {
+  color-scheme: light;
+  --fundo: #F1F6F3;
+  --fundo-marca: #FFFFFF;
+  --cartao: #FFFFFF;
+  --borda: #D7E2DC;
+  --texto: #12241C;
+  --texto-2: #40544A;
+  --link: #17694A;
+  --marcador: #6F8379;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; background: var(--fundo); color: var(--texto); font: 1.0625rem/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; overflow-wrap: break-word; }
+.marca { border-bottom: 1px solid var(--borda); background: var(--fundo-marca); }
+.marca a { display: flex; align-items: center; gap: .75rem; max-width: 44rem; margin: 0 auto; padding: .875rem 1.25rem; color: var(--texto); text-decoration: none; font-weight: 600; letter-spacing: .01em; }
+.marca a:hover span, .marca a:focus-visible span { text-decoration: underline; text-underline-offset: 3px; }
+.icone { display: block; flex: none; width: 40px; height: 40px; border-radius: 9px; box-shadow: 0 0 0 1px var(--borda); }
+.icone-grande { display: block; width: 88px; height: 88px; border-radius: 20px; box-shadow: 0 0 0 1px var(--borda); margin: 2rem 0 0; }
+header, main, footer { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
+main header { padding: 0; }
+h1 { font-size: 1.875rem; line-height: 1.2; margin: 1.75rem 0 .75rem; letter-spacing: -.01em; }
+h2 { font-size: 1.3rem; line-height: 1.3; margin: 2.5rem 0 .75rem; padding-top: 1.25rem; border-top: 1px solid var(--borda); }
+h3 { font-size: 1.05rem; line-height: 1.4; margin: 1.5rem 0 .4rem; }
+p, ul, ol { margin: 0 0 1rem; }
+ul, ol { padding-left: 1.4rem; }
+li { margin: 0 0 .5rem; }
+li::marker { color: var(--marcador); }
+a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 3px; overflow-wrap: anywhere; }
+a:hover, a:focus-visible { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; border-radius: 2px; }
+b, strong { font-weight: 600; color: var(--texto); }
+sup { line-height: 0; }
+.lead { font-size: 1.15rem; }
+.muted, .meta { color: var(--texto-2); }
+.card, nav.toc, address { background: var(--cartao); border: 1px solid var(--borda); border-radius: 12px; padding: 1rem 1.25rem; margin: 0 0 1rem; font-style: normal; }
+.card > :last-child, nav.toc > :last-child, address > :last-child { margin-bottom: 0; }
+nav.toc { margin: 1.5rem 0; }
+nav.toc h2 { margin: 0 0 .5rem; padding: 0; border: 0; font-size: 1rem; }
+nav.toc ol { margin: 0; padding-left: 1.25rem; }
+nav.toc li { margin: 0 0 .25rem; }
+footer { margin-top: 2.5rem; padding-top: 1rem; padding-bottom: 2.5rem; border-top: 1px solid var(--borda); color: var(--texto-2); font-size: .95rem; }
+footer a { margin-right: 1rem; }
+.linguas b { margin-right: 1rem; }
+</style>
+</head>
+<body>
+<div class="marca"><a href="index.html"><svg class="icone" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><g id="fundo"><rect width="1024" height="1024" fill="#17694A"/></g> <g id="desenho" fill="#FFFFFF"> <path d="M282 485V443C282 354.8 360.2 317 438.4 317H585.6C663.8 317 742 354.8 742 443V485H661.44A150 150 0 0 0 362.56 485Z" fill="#FFFFFF"/> <path d="M282 511H362.56A150 150 0 0 0 661.44 511H742V673A34 34 0 0 1 708 707H316A34 34 0 0 1 282 673Z" fill="#FFFFFF"/> <path fill-rule="evenodd" d="M388 498a124 124 0 1 0 248 0a124 124 0 1 0 -248 0ZM489.1 500.01A37.2 37.2 0 1 1 534.9 500.01L554.2 569.9H469.8Z" fill="#E9B93E"/> </g></svg><span>Euromince: Album Tesoro</span></a></div>
+<header>
+<svg class="icone-grande" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><g id="fundo"><rect width="1024" height="1024" fill="#17694A"/></g> <g id="desenho" fill="#FFFFFF"> <path d="M282 485V443C282 354.8 360.2 317 438.4 317H585.6C663.8 317 742 354.8 742 443V485H661.44A150 150 0 0 0 362.56 485Z" fill="#FFFFFF"/> <path d="M282 511H362.56A150 150 0 0 0 661.44 511H742V673A34 34 0 0 1 708 707H316A34 34 0 0 1 282 673Z" fill="#FFFFFF"/> <path fill-rule="evenodd" d="M388 498a124 124 0 1 0 248 0a124 124 0 1 0 -248 0ZM489.1 500.01A37.2 37.2 0 1 1 534.9 500.01L554.2 569.9H469.8Z" fill="#E9B93E"/> </g></svg>
+<h1>Nápověda: Euromince: Album Tesoro</h1>
+<p class="lead">Album na pamětní mince 2 € a oběžné mince: označte si ty, které máte, své duplikáty i ty, které vám chybějí.</p>
+<p class="muted">Euromince: Album Tesoro je aplikace pro iPhone a telefony s Androidem, dostupná v App Store a Google Play v zemích, kde ji daný obchod nabízí. V telefonu se jmenuje Album Tesoro. Vydává ji DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA.</p>
+</header>
+
+<main>
+<section aria-labelledby="ayuda">
+<h2 id="ayuda">Napište nám</h2>
+<div class="card">
+<p>Naše e-mailová adresa je <a href="mailto:suporte@dakasa.me?subject=Album%20Tesoro">suporte@dakasa.me</a>.</p>
+<p>V aplikaci klepněte na <b>Nastavení</b> a potom na <b>Napište nám</b>. Otevře se vaše e-mailová aplikace s naší adresou a číslem verze aplikace.</p>
+</div>
+<p>Abychom vám mohli lépe pomoci, napište nám:</p>
+<ul>
+<li>jestli máte iPhone, nebo telefon s Androidem;</li>
+<li>verzi aplikace, kterou najdete dole v <b>Nastavení</b>;</li>
+<li>co jste dělali a co se stalo;</li>
+<li>pokud jde o nákup, číslo objednávky z potvrzení z App Store nebo Google Play.</li>
+</ul>
+<p>Chybí nějaká mince, nebo něco nesedí? Napište nám zemi, rok a co jste viděli. Můžete také klepnout na <b>Nahlásit chybu</b> v <b>Nastavení &gt; O katalogu</b>.</p>
+</section>
+
+<section aria-labelledby="restaurar">
+<h2 id="restaurar">Obnovení nákupů</h2>
+<p>Aplikace nemá účty. Album Tesoro Pro a „Odstranit reklamy“ patří k účtu App Store nebo Google Play, ze kterého byly koupeny. Pokud jste aplikaci přeinstalovali nebo změnili telefon, přihlaste se v něm ke stejnému účtu a potom:</p>
+<ol>
+<li>Otevřete aplikaci a klepněte na <b>Nastavení</b>.</li>
+<li>Klepněte na <b>Obnovit nákupy</b>.</li>
+</ol>
+<p><b>Obnovit nákupy</b> najdete také na obrazovce Album Tesoro Pro. Nákupy se nepřenášejí z jednoho obchodu do druhého: co jste koupili na iPhonu, nelze obnovit na telefonu s Androidem a naopak.</p>
+<p>Pokud aplikace hlásí, že není co obnovit, zkontrolujte, jestli je telefon připojený k internetu a jestli jde o účet, ze kterého jste nakupovali. Když to pořád nejde, napište nám a uveďte číslo objednávky z potvrzení.</p>
+</section>
+
+<section aria-labelledby="suscripcion">
+<h2 id="suscripcion">Správa a zrušení předplatného Album Tesoro Pro</h2>
+<p>Předplatné účtuje a spravuje Apple nebo Google. To své můžete kdykoli změnit nebo zrušit.</p>
+
+<h3>Z aplikace</h3>
+<p>Máte-li aktivní předplatné, klepněte na <b>Nastavení</b> a potom na <b>Spravovat předplatné</b>. Otevřou se vaše předplatná v App Store nebo Google Play.</p>
+
+<h3>Na iPhonu</h3>
+<ol>
+<li>Otevřete na iPhonu <b>Nastavení</b> a klepněte na své jméno.</li>
+<li>Klepněte na <b>Předplatné</b>.</li>
+<li>Klepněte na Album Tesoro Pro a potom na <b>Zrušit předplatné</b>.</li>
+</ol>
+<p>Můžete také přejít rovnou na <a href="https://apps.apple.com/account/subscriptions">svá předplatná v App Store</a>.</p>
+
+<h3>Na telefonu s Androidem</h3>
+<ol>
+<li>Otevřete <b>Obchod Google Play</b>.</li>
+<li>Klepněte na ikonu svého profilu, na <b>Platby a předplatné</b> a potom na <b>Předplatné</b>.</li>
+<li>Vyberte Album Tesoro Pro a klepněte na <b>Zrušit předplatné</b>.</li>
+</ol>
+<p>Můžete také přejít rovnou na <a href="https://play.google.com/store/account/subscriptions">svá předplatná v Google Play</a>.</p>
+
+<h3>Dobré vědět</h3>
+<ul>
+<li>Abyste neplatili za další období, zrušte předplatné před koncem toho současného: v App Store nejpozději 24 hodin předem, v Google Play kdykoli před obnovením. Totéž platí pro bezplatné zkušební období ročního plánu.</li>
+<li>Smazáním aplikace se předplatné nezruší.</li>
+<li>Po zrušení funguje Pro dál do konce zaplaceného nebo zkušebního období.</li>
+<li>„Odstranit reklamy“ je jednorázová platba, ne předplatné: není co rušit.</li>
+<li>Platby, vrácení peněz a tam, kde to stanoví zákon, i právo na odstoupení od smlouvy vyřizují Apple a Google podle vlastních pravidel. U App Store o ně požádejte na <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. U Google Play se podívejte na <a href="https://support.google.com/googleplay/answer/2479637?hl=cs">stránku nápovědy o vrácení peněz</a>. Podrobnosti najdete v <a href="terms-of-use.html#desistimiento">podmínkách používání</a>.</li>
+</ul>
+</section>
+
+<section aria-labelledby="planes">
+<h2 id="planes">Co je zdarma a co přidává Pro</h2>
+<p>Zdarma máte celý katalog, neomezené označování mincí, které máte, duplikáty i chybějící mince, počty podle zemí a let, hledání a upozornění na nové mince. Bezplatná verze zobrazuje reklamy Google AdMob.</p>
+<ul>
+<li><b>Album Tesoro Pro</b> je měsíční nebo roční předplatné. Přidává celý seznam mincí, které vám chybějí, duplikáty na výměnu, sdílení seznamů, export sbírky a čísla v části <b>Moje sbírka</b> a odstraňuje reklamy. Roční plán má pro nové předplatitele 7 dní zdarma, pokud to obchod umožňuje.</li>
+<li><b>Odstranit reklamy</b> je jednorázová platba, která odstraní reklamy a nic dalšího.</li>
+</ul>
+<p>Cenu vám App Store nebo Google Play ukáže před potvrzením. Plány najdete v <b>Nastavení</b>.</p>
+</section>
+
+<section aria-labelledby="preguntas">
+<h2 id="preguntas">Časté otázky</h2>
+<h3>Jak označím minci?</h3>
+<p>Na listu země klepněte na místo pro minci. Chcete-li si o ní přečíst, klepněte na její název. Když se spletete, klepněte na <b>Zpět</b>.</p>
+<h3>Jak přidám duplikát?</h3>
+<p>Otevřete minci a klepněte na <b>+</b>, nebo minci na jejím listu podržte.</p>
+<h3>Proč tu nejsou fotky mincí?</h3>
+<p>Práva ke každé národní straně patří zemi, která minci vydává. Proto jsou kresby naše a ukazují, co je na minci vidět. <b>Zobrazit oficiální fotku</b> otevře web Evropské centrální banky.</p>
+<h3>Kolik bych za svou minci mohl dostat?</h3>
+<p>Aplikace neuvádí ceny a mince neoceňuje. Ukazuje náklad, což je veřejný údaj.</p>
+<h3>Jak změním volby týkající se reklam?</h3>
+<p>V Evropském hospodářském prostoru, ve Spojeném království a ve Švýcarsku se na ně ptá zpráva od Googlu. Chcete-li je změnit, klepněte na <b>Nastavení</b> a na <b>Soukromí u reklam</b>; tato volba se zobrazí tam, kde je podle vašeho bydliště co volit. Na Androidu můžete také v kterékoli zemi smazat reklamní ID v nastavení telefonu. Na iPhonu nejsou reklamy nikdy personalizované. Podrobnosti popisují <a href="privacy-policy.html#opciones">zásady ochrany osobních údajů</a>.</p>
+</section>
+
+<section aria-labelledby="fuentes">
+<h2 id="fuentes">Odkud jsou údaje</h2>
+<p>Katalog vychází z oznámení v <a href="https://eur-lex.europa.eu/oj/direct-access.html?locale=cs">Úředním věstníku Evropské unie</a> a z webů <a href="https://www.ecb.europa.eu/euro/coins/comm/html/index.cs.html">Evropské centrální banky</a> a <a href="https://economy-finance.ec.europa.eu/euro/euro-coins-and-notes/euro-coins/national-sides-euro-coins_en">Evropské komise</a>. Údaje o nejnovějších mincích pocházejí od země, která je vydává. Krátké názvy, popisy a kresby jsou naše.</p>
+<p><b>Euromince: Album Tesoro je nezávislá a neoficiální aplikace. Nepatří Evropské centrální bance, Evropské komisi ani žádné vládě a žádná z nich ji neschválila.</b></p>
+</section>
+
+<section aria-labelledby="datos">
+<h2 id="datos">Vaše údaje</h2>
+<ul>
+<li>Vaše sbírka a nastavení jsou uložené jen v telefonu a v jeho záloze. My je nevidíme a nemůžeme je obnovit.</li>
+<li>Album funguje i bez internetu. Aplikace používá internet pro reklamy, ověření nákupů a otevírání odkazů.</li>
+<li><a href="privacy-policy.html">Zásady ochrany osobních údajů</a> vysvětlují, co dostávají Google a RevenueCat a jak uplatnit svá práva.</li>
+</ul>
+</section>
+
+<section aria-labelledby="editor">
+<h2 id="editor">Vydavatel</h2>
+<address>
+<b>DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</b><br>
+Estr. João Ducim 12, Jardim Jamaica<br>
+Santo André – SP, 09185-000<br>
+Brazílie<br>
+E-mail: <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a>
+</address>
+</section>
+</main>
+
+<footer>
+<nav class="linguas" aria-label="Jazyk">
+<p><a href="../index.html" lang="en" hreflang="en">English</a>
+<b lang="cs">Čeština</b>
+<a href="../da/index.html" lang="da" hreflang="da">Dansk</a>
+<a href="../de/index.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../et/index.html" lang="et" hreflang="et">Eesti</a>
+<a href="../es/index.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/index.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hr/index.html" lang="hr" hreflang="hr">Hrvatski</a>
+<a href="../it/index.html" lang="it" hreflang="it">Italiano</a>
+<a href="../lv/index.html" lang="lv" hreflang="lv">Latviešu</a>
+<a href="../lt/index.html" lang="lt" hreflang="lt">Lietuvių</a>
+<a href="../hu/index.html" lang="hu" hreflang="hu">Magyar</a>
+<a href="../nl/index.html" lang="nl" hreflang="nl">Nederlands</a>
+<a href="../nb/index.html" lang="nb" hreflang="nb">Norsk</a>
+<a href="../pl/index.html" lang="pl" hreflang="pl">Polski</a>
+<a href="../pt/index.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ro/index.html" lang="ro" hreflang="ro">Română</a>
+<a href="../sk/index.html" lang="sk" hreflang="sk">Slovenčina</a>
+<a href="../sl/index.html" lang="sl" hreflang="sl">Slovenščina</a>
+<a href="../sr/index.html" lang="sr" hreflang="sr">Srpski</a>
+<a href="../fi/index.html" lang="fi" hreflang="fi">Suomi</a>
+<a href="../sv/index.html" lang="sv" hreflang="sv">Svenska</a>
+<a href="../el/index.html" lang="el" hreflang="el">Ελληνικά</a>
+<a href="../bg/index.html" lang="bg" hreflang="bg">Български</a>
+<a href="../ru/index.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../uk/index.html" lang="uk" hreflang="uk">Українська</a>
+<a href="../th/index.html" lang="th" hreflang="th">ไทย</a>
+<a href="../ko/index.html" lang="ko" hreflang="ko">한국어</a>
+<a href="../ja/index.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../zh/index.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></p>
+</nav>
+<p><a href="index.html">Nápověda</a> <a href="privacy-policy.html">Zásady ochrany osobních údajů</a> <a href="terms-of-use.html">Podmínky používání</a> <a href="https://dakasa-app-store.github.io/">Web vydavatele</a></p>
+<p>© 2026 DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</p>
+</footer>
+</body>
+</html>

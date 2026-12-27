@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Ajutor pentru Monede euro: Album Tesoro pentru iPhone și Android. Contactează-ne, restaurează achizițiile, gestionează sau anulează Album Tesoro Pro și vezi de unde vin informațiile.">
+<title>Ajutor – Monede euro: Album Tesoro</title>
+<meta name="theme-color" content="#F1F6F3">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDI0IDEwMjQiPjxnIGlkPSJmdW5kbyI+PHJlY3Qgd2lkdGg9IjEwMjQiIGhlaWdodD0iMTAyNCIgcng9IjIyMCIgZmlsbD0iIzE3Njk0QSIvPjwvZz4gPGcgaWQ9ImRlc2VuaG8iIGZpbGw9IiNGRkZGRkYiPiA8cGF0aCBkPSJNMjgyIDQ4NVY0NDNDMjgyIDM1NC44IDM2MC4yIDMxNyA0MzguNCAzMTdINTg1LjZDNjYzLjggMzE3IDc0MiAzNTQuOCA3NDIgNDQzVjQ4NUg2NjEuNDRBMTUwIDE1MCAwIDAgMCAzNjIuNTYgNDg1WiIgZmlsbD0iI0ZGRkZGRiIvPiA8cGF0aCBkPSJNMjgyIDUxMUgzNjIuNTZBMTUwIDE1MCAwIDAgMCA2NjEuNDQgNTExSDc0MlY2NzNBMzQgMzQgMCAwIDEgNzA4IDcwN0gzMTZBMzQgMzQgMCAwIDEgMjgyIDY3M1oiIGZpbGw9IiNGRkZGRkYiLz4gPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMzg4IDQ5OGExMjQgMTI0IDAgMSAwIDI0OCAwYTEyNCAxMjQgMCAxIDAgLTI0OCAwWk00ODkuMSA1MDAuMDFBMzcuMiAzNy4yIDAgMSAxIDUzNC45IDUwMC4wMUw1NTQuMiA1NjkuOUg0NjkuOFoiIGZpbGw9IiNFOUI5M0UiLz4gPC9nPjwvc3ZnPg==">
+<style>
+/* Monedas Euro: Álbum Tesoro: colores del diseño (docs/design, prancheta Sistema): papel, tinta y el verde de la hoja para los enlaces.
+   Contraste sobre --fundo: texto 14,8:1; texto-2 7,4:1; link 6,1:1; marcador 3,7:1. */
+:root {
+  color-scheme: light;
+  --fundo: #F1F6F3;
+  --fundo-marca: #FFFFFF;
+  --cartao: #FFFFFF;
+  --borda: #D7E2DC;
+  --texto: #12241C;
+  --texto-2: #40544A;
+  --link: #17694A;
+  --marcador: #6F8379;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; background: var(--fundo); color: var(--texto); font: 1.0625rem/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; overflow-wrap: break-word; }
+.marca { border-bottom: 1px solid var(--borda); background: var(--fundo-marca); }
+.marca a { display: flex; align-items: center; gap: .75rem; max-width: 44rem; margin: 0 auto; padding: .875rem 1.25rem; color: var(--texto); text-decoration: none; font-weight: 600; letter-spacing: .01em; }
+.marca a:hover span, .marca a:focus-visible span { text-decoration: underline; text-underline-offset: 3px; }
+.icone { display: block; flex: none; width: 40px; height: 40px; border-radius: 9px; box-shadow: 0 0 0 1px var(--borda); }
+.icone-grande { display: block; width: 88px; height: 88px; border-radius: 20px; box-shadow: 0 0 0 1px var(--borda); margin: 2rem 0 0; }
+header, main, footer { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
+main header { padding: 0; }
+h1 { font-size: 1.875rem; line-height: 1.2; margin: 1.75rem 0 .75rem; letter-spacing: -.01em; }
+h2 { font-size: 1.3rem; line-height: 1.3; margin: 2.5rem 0 .75rem; padding-top: 1.25rem; border-top: 1px solid var(--borda); }
+h3 { font-size: 1.05rem; line-height: 1.4; margin: 1.5rem 0 .4rem; }
+p, ul, ol { margin: 0 0 1rem; }
+ul, ol { padding-left: 1.4rem; }
+li { margin: 0 0 .5rem; }
+li::marker { color: var(--marcador); }
+a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 3px; overflow-wrap: anywhere; }
+a:hover, a:focus-visible { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; border-radius: 2px; }
+b, strong { font-weight: 600; color: var(--texto); }
+sup { line-height: 0; }
+.lead { font-size: 1.15rem; }
+.muted, .meta { color: var(--texto-2); }
+.card, nav.toc, address { background: var(--cartao); border: 1px solid var(--borda); border-radius: 12px; padding: 1rem 1.25rem; margin: 0 0 1rem; font-style: normal; }
+.card > :last-child, nav.toc > :last-child, address > :last-child { margin-bottom: 0; }
+nav.toc { margin: 1.5rem 0; }
+nav.toc h2 { margin: 0 0 .5rem; padding: 0; border: 0; font-size: 1rem; }
+nav.toc ol { margin: 0; padding-left: 1.25rem; }
+nav.toc li { margin: 0 0 .25rem; }
+footer { margin-top: 2.5rem; padding-top: 1rem; padding-bottom: 2.5rem; border-top: 1px solid var(--borda); color: var(--texto-2); font-size: .95rem; }
+footer a { margin-right: 1rem; }
+.linguas b { margin-right: 1rem; }
+</style>
+</head>
+<body>
+<div class="marca"><a href="index.html"><svg class="icone" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><g id="fundo"><rect width="1024" height="1024" fill="#17694A"/></g> <g id="desenho" fill="#FFFFFF"> <path d="M282 485V443C282 354.8 360.2 317 438.4 317H585.6C663.8 317 742 354.8 742 443V485H661.44A150 150 0 0 0 362.56 485Z" fill="#FFFFFF"/> <path d="M282 511H362.56A150 150 0 0 0 661.44 511H742V673A34 34 0 0 1 708 707H316A34 34 0 0 1 282 673Z" fill="#FFFFFF"/> <path fill-rule="evenodd" d="M388 498a124 124 0 1 0 248 0a124 124 0 1 0 -248 0ZM489.1 500.01A37.2 37.2 0 1 1 534.9 500.01L554.2 569.9H469.8Z" fill="#E9B93E"/> </g></svg><span>Monede euro: Album Tesoro</span></a></div>
+<header>
+<svg class="icone-grande" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><g id="fundo"><rect width="1024" height="1024" fill="#17694A"/></g> <g id="desenho" fill="#FFFFFF"> <path d="M282 485V443C282 354.8 360.2 317 438.4 317H585.6C663.8 317 742 354.8 742 443V485H661.44A150 150 0 0 0 362.56 485Z" fill="#FFFFFF"/> <path d="M282 511H362.56A150 150 0 0 0 661.44 511H742V673A34 34 0 0 1 708 707H316A34 34 0 0 1 282 673Z" fill="#FFFFFF"/> <path fill-rule="evenodd" d="M388 498a124 124 0 1 0 248 0a124 124 0 1 0 -248 0ZM489.1 500.01A37.2 37.2 0 1 1 534.9 500.01L554.2 569.9H469.8Z" fill="#E9B93E"/> </g></svg>
+<h1>Ajutor pentru Monede euro: Album Tesoro</h1>
+<p class="lead">Albumul pentru monede comemorative de 2 € și monede de circulație: marchează-le pe cele pe care le ai, dublurile și pe cele care îți lipsesc.</p>
+<p class="muted">Monede euro: Album Tesoro este o aplicație pentru iPhone și Android, disponibilă în App Store și Google Play în țările unde fiecare magazin o oferă. Pe telefon se numește Album Tesoro. Este publicată de DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA.</p>
+</header>
+
+<main>
+<section aria-labelledby="ayuda">
+<h2 id="ayuda">Contactează-ne</h2>
+<div class="card">
+<p>Adresa noastră de e-mail este <a href="mailto:suporte@dakasa.me?subject=Album%20Tesoro">suporte@dakasa.me</a>.</p>
+<p>În aplicație, atinge <b>Setări</b> și apoi <b>Scrie-ne</b>. Se deschide aplicația de e-mail, cu adresa noastră și versiunea aplicației.</p>
+</div>
+<p>Ca să te putem ajuta, spune-ne:</p>
+<ul>
+<li>dacă folosești un iPhone sau un telefon Android;</li>
+<li>versiunea aplicației, pe care o găsești în partea de jos din <b>Setări</b>;</li>
+<li>ce făceai și ce s-a întâmplat;</li>
+<li>dacă e vorba de o achiziție, numărul comenzii din chitanța App Store sau Google Play.</li>
+</ul>
+<p>Lipsește o monedă sau ceva e greșit? Spune-ne țara, anul și ce ai văzut. Poți atinge și <b>Raportează o greșeală</b> în <b>Setări &gt; Despre catalog</b>.</p>
+</section>
+
+<section aria-labelledby="restaurar">
+<h2 id="restaurar">Restaurarea achizițiilor</h2>
+<p>Aplicația nu are conturi. Album Tesoro Pro și „Elimină reclamele” țin de contul App Store sau Google Play cu care au fost cumpărate. Dacă ai reinstalat aplicația sau ai schimbat telefonul, conectează-te pe telefon cu același cont, apoi:</p>
+<ol>
+<li>Deschide aplicația și atinge <b>Setări</b>.</li>
+<li>Atinge <b>Restaurează achizițiile</b>.</li>
+</ol>
+<p>Butonul de restaurare se află și pe ecranul Album Tesoro Pro. Achizițiile nu trec dintr-un magazin în altul: ce ai cumpărat pe un iPhone nu se poate restaura pe un telefon Android și nici invers.</p>
+<p>Dacă aplicația spune că nu există achiziții, verifică dacă telefonul are internet și dacă folosești contul cu care ai cumpărat. Dacă tot nu merge, scrie-ne și trimite numărul comenzii din chitanță.</p>
+</section>
+
+<section aria-labelledby="suscripcion">
+<h2 id="suscripcion">Gestionarea sau anularea Album Tesoro Pro</h2>
+<p>Apple sau Google încasează abonamentele și le gestionează. Poți schimba sau anula abonamentul oricând.</p>
+
+<h3>Din aplicație</h3>
+<p>Când ai un abonament activ, atinge <b>Setări</b> și apoi <b>Gestionează abonamentul</b>. Se deschid abonamentele tale din App Store sau Google Play.</p>
+
+<h3>Pe un iPhone</h3>
+<ol>
+<li>Deschide <b>Configurări</b> pe iPhone și atinge numele tău.</li>
+<li>Atinge <b>Abonamente</b>.</li>
+<li>Atinge Album Tesoro Pro și apoi <b>Anulează abonamentul</b>.</li>
+</ol>
+<p>Poți merge și direct la <a href="https://apps.apple.com/account/subscriptions">abonamentele tale din App Store</a>.</p>
+
+<h3>Pe un telefon Android</h3>
+<ol>
+<li>Deschide <b>Magazin Google Play</b>.</li>
+<li>Atinge pictograma profilului, <b>Plăți și abonamente</b> și <b>Abonamente</b>.</li>
+<li>Alege Album Tesoro Pro și atinge <b>Anulează abonamentul</b>.</li>
+</ol>
+<p>Poți merge și direct la <a href="https://play.google.com/store/account/subscriptions">abonamentele tale din Google Play</a>.</p>
+
+<h3>Bine de știut</h3>
+<ul>
+<li>Ca să nu plătești perioada următoare, anulează înainte să se încheie cea curentă: în App Store, cu cel puțin 24 de ore înainte; în Google Play, oricând înainte de reînnoire. La fel și pentru perioada de probă gratuită a abonamentului anual.</li>
+<li>Ștergerea aplicației nu anulează abonamentul.</li>
+<li>După anulare, Pro rămâne activ până la sfârșitul perioadei plătite sau al perioadei de probă.</li>
+<li>„Elimină reclamele” este o singură plată, nu un abonament: nu ai ce anula.</li>
+<li>Apple și Google se ocupă de plăți, rambursări și, acolo unde legea îl prevede, de dreptul de retragere, după regulile lor. Pentru App Store, fă cererea la <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. Pentru Google Play, vezi <a href="https://support.google.com/googleplay/answer/2479637?hl=ro">pagina de ajutor despre rambursări</a>. <a href="terms-of-use.html#desistimiento">Termenii de utilizare</a> explică pe larg.</li>
+</ul>
+</section>
+
+<section aria-labelledby="planes">
+<h2 id="planes">Ce e gratuit și ce adaugă Pro</h2>
+<p>Gratuit ai tot catalogul, poți marca nelimitat monedele pe care le ai, dublurile și pe cele care îți lipsesc, ai numărătoarea pe țări și pe ani, căutarea și alertele pentru monede noi. Versiunea gratuită afișează reclame Google AdMob.</p>
+<ul>
+<li><b>Album Tesoro Pro</b> este un abonament lunar sau anual. Adaugă lista completă a monedelor care îți lipsesc, dublurile de dat la schimb, distribuirea listelor, exportul colecției și cifrele din <b>Colecția mea</b>, și elimină reclamele. Abonamentul anual vine cu 7 zile gratuite pentru abonații noi, dacă magazinul permite.</li>
+<li><b>Elimină reclamele</b> este o singură plată care scoate reclamele și nimic altceva.</li>
+</ul>
+<p>App Store sau Google Play îți arată prețul înainte să confirmi. Abonamentele sunt în <b>Setări</b>.</p>
+</section>
+
+<section aria-labelledby="preguntas">
+<h2 id="preguntas">Întrebări frecvente</h2>
+<h3>Cum marchez o monedă?</h3>
+<p>Pe pagina unei țări, atinge locașul monedei. Ca să afli detalii, atinge-i numele. Dacă greșești, atinge <b>Anulează</b>.</p>
+<h3>Cum adaug o dublură?</h3>
+<p>Deschide moneda și atinge <b>+</b> sau ține apăsat pe monedă pe pagina ei.</p>
+<h3>De ce nu există fotografii ale monedelor?</h3>
+<p>Drepturile asupra fiecărei fețe naționale aparțin țării emitente. De aceea desenele sunt ale noastre și arată ce se vede pe monedă. <b>Vezi fotografia oficială</b> deschide site-ul Băncii Centrale Europene.</p>
+<h3>Cât aș putea lua pe moneda mea?</h3>
+<p>Aplicația nu dă prețuri și nu evaluează monede. Arată tirajul, care e o informație publică.</p>
+<h3>Cum îmi schimb opțiunile pentru reclame?</h3>
+<p>În Spațiul Economic European, în Regatul Unit și în Elveția, un mesaj de la Google îți cere aceste opțiuni. Ca să le schimbi, atinge <b>Setări</b> și <b>Confidențialitatea reclamelor</b>, care apare dacă există opțiuni de ales acolo unde locuiești. Pe Android poți șterge și identificatorul de publicitate din setările telefonului, în orice țară. Pe iPhone, reclamele nu sunt niciodată personalizate. <a href="privacy-policy.html#opciones">Politica de confidențialitate</a> explică în detaliu.</p>
+</section>
+
+<section aria-labelledby="fuentes">
+<h2 id="fuentes">De unde vin informațiile</h2>
+<p>Catalogul se bazează pe anunțurile din <a href="https://eur-lex.europa.eu/oj/direct-access.html?locale=ro">Jurnalul Oficial al Uniunii Europene</a> și pe paginile <a href="https://www.ecb.europa.eu/euro/coins/comm/html/index.ro.html">Băncii Centrale Europene</a> și ale <a href="https://economy-finance.ec.europa.eu/euro/euro-coins-and-notes/euro-coins/national-sides-euro-coins_en">Comisiei Europene</a>. Informațiile despre cele mai noi monede vin de la țara care le emite. Numele scurte, descrierile și desenele sunt ale noastre.</p>
+<p><b>Monede euro: Album Tesoro este o aplicație independentă și neoficială. Nu aparține Băncii Centrale Europene, Comisiei Europene sau vreunui guvern și niciuna dintre aceste instituții nu a aprobat-o.</b></p>
+</section>
+
+<section aria-labelledby="datos">
+<h2 id="datos">Datele tale</h2>
+<ul>
+<li>Colecția și setările tale sunt stocate doar pe telefonul tău și în copia lui de rezervă. Noi nu le putem vedea și nici recupera.</li>
+<li>Albumul funcționează fără internet. Aplicația folosește internetul pentru reclame, pentru verificarea achizițiilor și pentru deschiderea linkurilor.</li>
+<li><a href="privacy-policy.html">Politica de confidențialitate</a> explică ce primesc Google și RevenueCat și cum îți exerciți drepturile.</li>
+</ul>
+</section>
+
+<section aria-labelledby="editor">
+<h2 id="editor">Editor</h2>
+<address>
+<b>DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</b><br> Estr. João Ducim 12, Jardim Jamaica<br> Santo André – SP, 09185-000<br> Brazilia<br> E-mail: <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a>
+</address>
+</section>
+</main>
+
+<footer>
+<nav class="linguas" aria-label="Limbă">
+<p><a href="../index.html" lang="en" hreflang="en">English</a>
+<a href="../cs/index.html" lang="cs" hreflang="cs">Čeština</a>
+<a href="../da/index.html" lang="da" hreflang="da">Dansk</a>
+<a href="../de/index.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../et/index.html" lang="et" hreflang="et">Eesti</a>
+<a href="../es/index.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/index.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hr/index.html" lang="hr" hreflang="hr">Hrvatski</a>
+<a href="../it/index.html" lang="it" hreflang="it">Italiano</a>
+<a href="../lv/index.html" lang="lv" hreflang="lv">Latviešu</a>
+<a href="../lt/index.html" lang="lt" hreflang="lt">Lietuvių</a>
+<a href="../hu/index.html" lang="hu" hreflang="hu">Magyar</a>
+<a href="../nl/index.html" lang="nl" hreflang="nl">Nederlands</a>
+<a href="../nb/index.html" lang="nb" hreflang="nb">Norsk</a>
+<a href="../pl/index.html" lang="pl" hreflang="pl">Polski</a>
+<a href="../pt/index.html" lang="pt" hreflang="pt">Português</a>
+<b lang="ro">Română</b>
+<a href="../sk/index.html" lang="sk" hreflang="sk">Slovenčina</a>
+<a href="../sl/index.html" lang="sl" hreflang="sl">Slovenščina</a>
+<a href="../sr/index.html" lang="sr" hreflang="sr">Srpski</a>
+<a href="../fi/index.html" lang="fi" hreflang="fi">Suomi</a>
+<a href="../sv/index.html" lang="sv" hreflang="sv">Svenska</a>
+<a href="../el/index.html" lang="el" hreflang="el">Ελληνικά</a>
+<a href="../bg/index.html" lang="bg" hreflang="bg">Български</a>
+<a href="../ru/index.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../uk/index.html" lang="uk" hreflang="uk">Українська</a>
+<a href="../th/index.html" lang="th" hreflang="th">ไทย</a>
+<a href="../ko/index.html" lang="ko" hreflang="ko">한국어</a>
+<a href="../ja/index.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../zh/index.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></p>
+</nav>
+<p><a href="index.html">Ajutor</a> <a href="privacy-policy.html">Politica de confidențialitate</a> <a href="terms-of-use.html">Termeni de utilizare</a> <a href="https://dakasa-app-store.github.io/">Site-ul editorului</a></p>
+<p>© 2026 DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</p>
+</footer>
+</body>
+</html>

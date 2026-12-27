@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Segítség az Euró érmék: Album Tesoro alkalmazáshoz iPhone-ra és Androidra. Írj nekünk, állítsd vissza a vásárlásaidat, kezeld vagy mondd le az Album Tesoro Pro előfizetést, és nézd meg, honnan származnak az adatok.">
+<title>Segítség – Euró érmék: Album Tesoro</title>
+<meta name="theme-color" content="#F1F6F3">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDI0IDEwMjQiPjxnIGlkPSJmdW5kbyI+PHJlY3Qgd2lkdGg9IjEwMjQiIGhlaWdodD0iMTAyNCIgcng9IjIyMCIgZmlsbD0iIzE3Njk0QSIvPjwvZz4gPGcgaWQ9ImRlc2VuaG8iIGZpbGw9IiNGRkZGRkYiPiA8cGF0aCBkPSJNMjgyIDQ4NVY0NDNDMjgyIDM1NC44IDM2MC4yIDMxNyA0MzguNCAzMTdINTg1LjZDNjYzLjggMzE3IDc0MiAzNTQuOCA3NDIgNDQzVjQ4NUg2NjEuNDRBMTUwIDE1MCAwIDAgMCAzNjIuNTYgNDg1WiIgZmlsbD0iI0ZGRkZGRiIvPiA8cGF0aCBkPSJNMjgyIDUxMUgzNjIuNTZBMTUwIDE1MCAwIDAgMCA2NjEuNDQgNTExSDc0MlY2NzNBMzQgMzQgMCAwIDEgNzA4IDcwN0gzMTZBMzQgMzQgMCAwIDEgMjgyIDY3M1oiIGZpbGw9IiNGRkZGRkYiLz4gPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMzg4IDQ5OGExMjQgMTI0IDAgMSAwIDI0OCAwYTEyNCAxMjQgMCAxIDAgLTI0OCAwWk00ODkuMSA1MDAuMDFBMzcuMiAzNy4yIDAgMSAxIDUzNC45IDUwMC4wMUw1NTQuMiA1NjkuOUg0NjkuOFoiIGZpbGw9IiNFOUI5M0UiLz4gPC9nPjwvc3ZnPg==">
+<style>
+/* Monedas Euro: Álbum Tesoro: colores del diseño (docs/design, prancheta Sistema): papel, tinta y el verde de la hoja para los enlaces.
+   Contraste sobre --fundo: texto 14,8:1; texto-2 7,4:1; link 6,1:1; marcador 3,7:1. */
+:root {
+  color-scheme: light;
+  --fundo: #F1F6F3;
+  --fundo-marca: #FFFFFF;
+  --cartao: #FFFFFF;
+  --borda: #D7E2DC;
+  --texto: #12241C;
+  --texto-2: #40544A;
+  --link: #17694A;
+  --marcador: #6F8379;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; background: var(--fundo); color: var(--texto); font: 1.0625rem/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; overflow-wrap: break-word; }
+.marca { border-bottom: 1px solid var(--borda); background: var(--fundo-marca); }
+.marca a { display: flex; align-items: center; gap: .75rem; max-width: 44rem; margin: 0 auto; padding: .875rem 1.25rem; color: var(--texto); text-decoration: none; font-weight: 600; letter-spacing: .01em; }
+.marca a:hover span, .marca a:focus-visible span { text-decoration: underline; text-underline-offset: 3px; }
+.icone { display: block; flex: none; width: 40px; height: 40px; border-radius: 9px; box-shadow: 0 0 0 1px var(--borda); }
+.icone-grande { display: block; width: 88px; height: 88px; border-radius: 20px; box-shadow: 0 0 0 1px var(--borda); margin: 2rem 0 0; }
+header, main, footer { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
+main header { padding: 0; }
+h1 { font-size: 1.875rem; line-height: 1.2; margin: 1.75rem 0 .75rem; letter-spacing: -.01em; }
+h2 { font-size: 1.3rem; line-height: 1.3; margin: 2.5rem 0 .75rem; padding-top: 1.25rem; border-top: 1px solid var(--borda); }
+h3 { font-size: 1.05rem; line-height: 1.4; margin: 1.5rem 0 .4rem; }
+p, ul, ol { margin: 0 0 1rem; }
+ul, ol { padding-left: 1.4rem; }
+li { margin: 0 0 .5rem; }
+li::marker { color: var(--marcador); }
+a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 3px; overflow-wrap: anywhere; }
+a:hover, a:focus-visible { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; border-radius: 2px; }
+b, strong { font-weight: 600; color: var(--texto); }
+sup { line-height: 0; }
+.lead { font-size: 1.15rem; }
+.muted, .meta { color: var(--texto-2); }
+.card, nav.toc, address { background: var(--cartao); border: 1px solid var(--borda); border-radius: 12px; padding: 1rem 1.25rem; margin: 0 0 1rem; font-style: normal; }
+.card > :last-child, nav.toc > :last-child, address > :last-child { margin-bottom: 0; }
+nav.toc { margin: 1.5rem 0; }
+nav.toc h2 { margin: 0 0 .5rem; padding: 0; border: 0; font-size: 1rem; }
+nav.toc ol { margin: 0; padding-left: 1.25rem; }
+nav.toc li { margin: 0 0 .25rem; }
+footer { margin-top: 2.5rem; padding-top: 1rem; padding-bottom: 2.5rem; border-top: 1px solid var(--borda); color: var(--texto-2); font-size: .95rem; }
+footer a { margin-right: 1rem; }
+.linguas b { margin-right: 1rem; }
+</style>
+</head>
+<body>
+<div class="marca"><a href="index.html"><svg class="icone" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><g id="fundo"><rect width="1024" height="1024" fill="#17694A"/></g> <g id="desenho" fill="#FFFFFF"> <path d="M282 485V443C282 354.8 360.2 317 438.4 317H585.6C663.8 317 742 354.8 742 443V485H661.44A150 150 0 0 0 362.56 485Z" fill="#FFFFFF"/> <path d="M282 511H362.56A150 150 0 0 0 661.44 511H742V673A34 34 0 0 1 708 707H316A34 34 0 0 1 282 673Z" fill="#FFFFFF"/> <path fill-rule="evenodd" d="M388 498a124 124 0 1 0 248 0a124 124 0 1 0 -248 0ZM489.1 500.01A37.2 37.2 0 1 1 534.9 500.01L554.2 569.9H469.8Z" fill="#E9B93E"/> </g></svg><span>Euró érmék: Album Tesoro</span></a></div>
+<header>
+<svg class="icone-grande" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><g id="fundo"><rect width="1024" height="1024" fill="#17694A"/></g> <g id="desenho" fill="#FFFFFF"> <path d="M282 485V443C282 354.8 360.2 317 438.4 317H585.6C663.8 317 742 354.8 742 443V485H661.44A150 150 0 0 0 362.56 485Z" fill="#FFFFFF"/> <path d="M282 511H362.56A150 150 0 0 0 661.44 511H742V673A34 34 0 0 1 708 707H316A34 34 0 0 1 282 673Z" fill="#FFFFFF"/> <path fill-rule="evenodd" d="M388 498a124 124 0 1 0 248 0a124 124 0 1 0 -248 0ZM489.1 500.01A37.2 37.2 0 1 1 534.9 500.01L554.2 569.9H469.8Z" fill="#E9B93E"/> </g></svg>
+<h1>Euró érmék: Album Tesoro – segítség</h1>
+<p class="lead">Album 2 eurós emlékérméknek és forgalmi érméknek: jelöld be, ami megvan, a duplumaidat és ami még hiányzik.</p>
+<p class="muted">Az Euró érmék: Album Tesoro iPhone-ra és Androidra készült alkalmazás, amely az App Store-ban és a Google Playen érhető el azokban az országokban, ahol az adott áruház kínálja. A telefonodon Album Tesoro a neve. A kiadója a DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA.</p>
+</header>
+
+<main>
+<section aria-labelledby="ayuda">
+<h2 id="ayuda">Írj nekünk</h2>
+<div class="card">
+<p>E-mail-címünk: <a href="mailto:suporte@dakasa.me?subject=Album%20Tesoro">suporte@dakasa.me</a>.</p>
+<p>Az alkalmazásban koppints a <b>Beállítások</b>, majd az <b>Írj nekünk</b> lehetőségre. Megnyílik a levelezőalkalmazásod a címünkkel és az alkalmazás verziószámával.</p>
+</div>
+<p>Hogy segíteni tudjunk, írd meg:</p>
+<ul>
+<li>iPhone-t vagy androidos telefont használsz;</li>
+<li>az alkalmazás verzióját, amelyet a <b>Beállítások</b> alján találsz;</li>
+<li>mit csináltál, és mi történt;</li>
+<li>ha vásárlásról van szó, az App Store vagy a Google Play bizonylatán szereplő rendelésszámot.</li>
+</ul>
+<p>Hiányzik egy érme, vagy valami hibás? Írd meg az országot, az évet és azt, amit láttál. A <b>Beállítások &gt; A katalógusról</b> alatt a <b>Hiba jelentése</b> gombot is használhatod.</p>
+</section>
+
+<section aria-labelledby="restaurar">
+<h2 id="restaurar">Vásárlások visszaállítása</h2>
+<p>Az alkalmazásban nincsenek fiókok. Az Album Tesoro Pro és a „Hirdetések eltávolítása” ahhoz az App Store- vagy Google Play-fiókhoz tartozik, amellyel megvetted. Ha újratelepítetted az alkalmazást, vagy telefont cseréltél, jelentkezz be a telefonon ugyanabba a fiókba, majd:</p>
+<ol>
+<li>Nyisd meg az alkalmazást, és koppints a <b>Beállítások</b> lehetőségre.</li>
+<li>Koppints a <b>Vásárlások visszaállítása</b> lehetőségre.</li>
+</ol>
+<p>A visszaállítás gomb az Album Tesoro Pro képernyőjén is megtalálható. A vásárlások nem vihetők át egyik áruházból a másikba: amit iPhone-on vettél, nem állítható vissza androidos telefonon, és fordítva.</p>
+<p>Ha az alkalmazás szerint nincs vásárlásod, nézd meg, van-e internet a telefonon, és azt a fiókot használod-e, amellyel vásároltál. Ha így sem megy, írj nekünk, és küldd el a bizonylaton szereplő rendelésszámot.</p>
+</section>
+
+<section aria-labelledby="suscripcion">
+<h2 id="suscripcion">Az Album Tesoro Pro kezelése és lemondása</h2>
+<p>Az előfizetések díját az Apple vagy a Google szedi be, és ők kezelik azokat. Bármikor módosíthatod vagy lemondhatod.</p>
+
+<h3>Az alkalmazásból</h3>
+<p>Aktív előfizetésnél koppints a <b>Beállítások</b>, majd az <b>Előfizetés kezelése</b> lehetőségre. Megnyílnak az App Store- vagy Google Play-előfizetéseid.</p>
+
+<h3>iPhone-on</h3>
+<ol>
+<li>Nyisd meg a <b>Beállításokat</b> az iPhone-on, és koppints a nevedre.</li>
+<li>Koppints az <b>Előfizetések</b> lehetőségre.</li>
+<li>Koppints az Album Tesoro Pro, majd az <b>Előfizetés lemondása</b> lehetőségre.</li>
+</ol>
+<p>Közvetlenül is megnyithatod <a href="https://apps.apple.com/account/subscriptions">az App Store-előfizetéseidet</a>.</p>
+
+<h3>Androidos telefonon</h3>
+<ol>
+<li>Nyisd meg a <b>Google Play Áruházat</b>.</li>
+<li>Koppints a profilikonodra, majd a <b>Fizetés és előfizetések</b>, azután az <b>Előfizetések</b> lehetőségre.</li>
+<li>Válaszd az Album Tesoro Pro előfizetést, és koppints az <b>Előfizetés lemondása</b> lehetőségre.</li>
+</ol>
+<p>Közvetlenül is megnyithatod <a href="https://play.google.com/store/account/subscriptions">a Google Play-előfizetéseidet</a>.</p>
+
+<h3>Jó tudni</h3>
+<ul>
+<li>Hogy a következő időszakot ne vonják le, a jelenlegi vége előtt mondd le: az App Store-ban legalább 24 órával előtte, a Google Playen a megújulás előtt bármikor. Ugyanez vonatkozik az éves csomag ingyenes próbaidejére is.</li>
+<li>Az alkalmazás törlése nem mondja le az előfizetést.</li>
+<li>Lemondás után a Pro a kifizetett időszak vagy a próbaidő végéig aktív marad.</li>
+<li>A „Hirdetések eltávolítása” egyszeri fizetés, nem előfizetés: nincs mit lemondani.</li>
+<li>A fizetéseket, a visszatérítéseket és – ahol a törvény előírja – az elállási jogot az Apple és a Google kezeli a saját szabályai szerint. App Store esetén a <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a> oldalon kérheted. Google Play esetén nézd meg <a href="https://support.google.com/googleplay/answer/2479637?hl=hu">a visszatérítésekről szóló súgóoldalt</a>. A részleteket a <a href="terms-of-use.html#desistimiento">felhasználási feltételek</a> írják le.</li>
+</ul>
+</section>
+
+<section aria-labelledby="planes">
+<h2 id="planes">Mi ingyenes, és mit ad a Pro</h2>
+<p>Ingyen megkapod a teljes katalógust, korlátlanul jelölheted a meglévő érméidet, a duplumaidat és a hiányzókat, látod a számokat országonként és évenként, használhatod a keresést és az új érmék értesítéseit. Az ingyenes változat Google AdMob-hirdetéseket jelenít meg.</p>
+<ul>
+<li>Az <b>Album Tesoro Pro</b> havi vagy éves előfizetés. Ezzel megkapod a hiányzó érméid teljes listáját és a cserére szánt duplumaidat, megoszthatod a listáidat, exportálhatod a gyűjteményedet, látod a <b>Gyűjteményem</b> számait, és eltűnnek a hirdetések. Az éves csomaghoz az új előfizetők 7 nap ingyenes próbát kapnak, ha az áruház engedi.</li>
+<li>A <b>Hirdetések eltávolítása</b> egyszeri fizetés, amely csak a hirdetéseket veszi le.</li>
+</ul>
+<p>Az árat az App Store vagy a Google Play mutatja, mielőtt jóváhagyod. A csomagok a <b>Beállításokban</b> találhatók.</p>
+</section>
+
+<section aria-labelledby="preguntas">
+<h2 id="preguntas">Gyakori kérdések</h2>
+<h3>Hogyan jelölök be egy érmét?</h3>
+<p>Egy ország lapján koppints az érme helyére. Ha olvasnál róla, koppints a nevére. Ha tévedtél, koppints a <b>Visszavonás</b> gombra.</p>
+<h3>Hogyan adok hozzá duplumot?</h3>
+<p>Nyisd meg az érmét, és koppints a <b>+</b> gombra, vagy tartsd nyomva az érmét a lapján.</p>
+<h3>Miért nincsenek fotók az érmékről?</h3>
+<p>Az egyes nemzeti oldalak jogai a kibocsátó országot illetik. Ezért a rajzok a sajátjaink, és azt mutatják, ami az érmén látható. A <b>Hivatalos fotó megnézése</b> az Európai Központi Bank webhelyét nyitja meg.</p>
+<h3>Mennyit kaphatok az érmémért?</h3>
+<p>Az alkalmazás nem ad árakat, és nem becsül fel érméket. A példányszámot mutatja, ami nyilvános adat.</p>
+<h3>Hogyan módosítom a hirdetési beállításaimat?</h3>
+<p>Az Európai Gazdasági Térségben, az Egyesült Királyságban és Svájcban a Google egy üzenetben kéri ezeket. Módosításhoz koppints a <b>Beállítások</b>, majd a <b>Hirdetések adatvédelme</b> lehetőségre, amely akkor látszik, ha a lakóhelyeden van miről dönteni. Androidon a hirdetésazonosítót is törölheted a telefon beállításaiban, bármely országban. iPhone-on a hirdetések soha nincsenek személyre szabva. A részleteket az <a href="privacy-policy.html#opciones">adatvédelmi irányelvek</a> írják le.</p>
+</section>
+
+<section aria-labelledby="fuentes">
+<h2 id="fuentes">Honnan származnak az adatok</h2>
+<p>A katalógus az <a href="https://eur-lex.europa.eu/oj/direct-access.html?locale=hu">Európai Unió Hivatalos Lapjának</a> közleményeiből, valamint az <a href="https://www.ecb.europa.eu/euro/coins/comm/html/index.hu.html">Európai Központi Bank</a> és az <a href="https://economy-finance.ec.europa.eu/euro/euro-coins-and-notes/euro-coins/national-sides-euro-coins_en">Európai Bizottság</a> webhelyeiről származik. A legújabb érmék adatai a kibocsátó országtól jönnek. A rövid nevek, a leírások és a rajzok a sajátjaink.</p>
+<p><b>Az Euró érmék: Album Tesoro független, nem hivatalos alkalmazás. Nem tartozik az Európai Központi Bankhoz, az Európai Bizottsághoz vagy bármely kormányhoz, és egyikük sem hagyta jóvá.</b></p>
+</section>
+
+<section aria-labelledby="datos">
+<h2 id="datos">Az adataid</h2>
+<ul>
+<li>A gyűjteményedet és a beállításaidat csak a telefonod és annak biztonsági mentése tárolja. Mi nem látjuk, és visszaállítani sem tudjuk őket.</li>
+<li>Az album internet nélkül is működik. Az alkalmazás a hirdetésekhez, a vásárlások ellenőrzéséhez és a linkek megnyitásához használ internetet.</li>
+<li>Az <a href="privacy-policy.html">adatvédelmi irányelvek</a> leírják, mit kap a Google és a RevenueCat, és hogyan élhetsz a jogaiddal.</li>
+</ul>
+</section>
+
+<section aria-labelledby="editor">
+<h2 id="editor">Kiadó</h2>
+<address>
+<b>DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</b><br> Estr. João Ducim 12, Jardim Jamaica<br> Santo André – SP, 09185-000<br> Brazília<br> E-mail: <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a>
+</address>
+</section>
+</main>
+
+<footer>
+<nav class="linguas" aria-label="Nyelv">
+<p><a href="../index.html" lang="en" hreflang="en">English</a>
+<a href="../cs/index.html" lang="cs" hreflang="cs">Čeština</a>
+<a href="../da/index.html" lang="da" hreflang="da">Dansk</a>
+<a href="../de/index.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../et/index.html" lang="et" hreflang="et">Eesti</a>
+<a href="../es/index.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/index.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hr/index.html" lang="hr" hreflang="hr">Hrvatski</a>
+<a href="../it/index.html" lang="it" hreflang="it">Italiano</a>
+<a href="../lv/index.html" lang="lv" hreflang="lv">Latviešu</a>
+<a href="../lt/index.html" lang="lt" hreflang="lt">Lietuvių</a>
+<b lang="hu">Magyar</b>
+<a href="../nl/index.html" lang="nl" hreflang="nl">Nederlands</a>
+<a href="../nb/index.html" lang="nb" hreflang="nb">Norsk</a>
+<a href="../pl/index.html" lang="pl" hreflang="pl">Polski</a>
+<a href="../pt/index.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ro/index.html" lang="ro" hreflang="ro">Română</a>
+<a href="../sk/index.html" lang="sk" hreflang="sk">Slovenčina</a>
+<a href="../sl/index.html" lang="sl" hreflang="sl">Slovenščina</a>
+<a href="../sr/index.html" lang="sr" hreflang="sr">Srpski</a>
+<a href="../fi/index.html" lang="fi" hreflang="fi">Suomi</a>
+<a href="../sv/index.html" lang="sv" hreflang="sv">Svenska</a>
+<a href="../el/index.html" lang="el" hreflang="el">Ελληνικά</a>
+<a href="../bg/index.html" lang="bg" hreflang="bg">Български</a>
+<a href="../ru/index.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../uk/index.html" lang="uk" hreflang="uk">Українська</a>
+<a href="../th/index.html" lang="th" hreflang="th">ไทย</a>
+<a href="../ko/index.html" lang="ko" hreflang="ko">한국어</a>
+<a href="../ja/index.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../zh/index.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></p>
+</nav>
+<p><a href="index.html">Segítség</a> <a href="privacy-policy.html">Adatvédelmi irányelvek</a> <a href="terms-of-use.html">Felhasználási feltételek</a> <a href="https://dakasa-app-store.github.io/">A kiadó webhelye</a></p>
+<p>© 2026 DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="iPhone과 Android용 유로 동전 앨범: Album Tesoro 도움말. 문의, 구매 복원, Album Tesoro Pro 구독 관리와 해지, 정보 출처를 안내해요.">
+<title>도움말 – 유로 동전 앨범: Album Tesoro</title>
+<meta name="theme-color" content="#F1F6F3">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDI0IDEwMjQiPjxnIGlkPSJmdW5kbyI+PHJlY3Qgd2lkdGg9IjEwMjQiIGhlaWdodD0iMTAyNCIgcng9IjIyMCIgZmlsbD0iIzE3Njk0QSIvPjwvZz4gPGcgaWQ9ImRlc2VuaG8iIGZpbGw9IiNGRkZGRkYiPiA8cGF0aCBkPSJNMjgyIDQ4NVY0NDNDMjgyIDM1NC44IDM2MC4yIDMxNyA0MzguNCAzMTdINTg1LjZDNjYzLjggMzE3IDc0MiAzNTQuOCA3NDIgNDQzVjQ4NUg2NjEuNDRBMTUwIDE1MCAwIDAgMCAzNjIuNTYgNDg1WiIgZmlsbD0iI0ZGRkZGRiIvPiA8cGF0aCBkPSJNMjgyIDUxMUgzNjIuNTZBMTUwIDE1MCAwIDAgMCA2NjEuNDQgNTExSDc0MlY2NzNBMzQgMzQgMCAwIDEgNzA4IDcwN0gzMTZBMzQgMzQgMCAwIDEgMjgyIDY3M1oiIGZpbGw9IiNGRkZGRkYiLz4gPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMzg4IDQ5OGExMjQgMTI0IDAgMSAwIDI0OCAwYTEyNCAxMjQgMCAxIDAgLTI0OCAwWk00ODkuMSA1MDAuMDFBMzcuMiAzNy4yIDAgMSAxIDUzNC45IDUwMC4wMUw1NTQuMiA1NjkuOUg0NjkuOFoiIGZpbGw9IiNFOUI5M0UiLz4gPC9nPjwvc3ZnPg==">
+<style>
+/* Monedas Euro: Álbum Tesoro: colores del diseño (docs/design, prancheta Sistema): papel, tinta y el verde de la hoja para los enlaces.
+   Contraste sobre --fundo: texto 14,8:1; texto-2 7,4:1; link 6,1:1; marcador 3,7:1. */
+:root {
+  color-scheme: light;
+  --fundo: #F1F6F3;
+  --fundo-marca: #FFFFFF;
+  --cartao: #FFFFFF;
+  --borda: #D7E2DC;
+  --texto: #12241C;
+  --texto-2: #40544A;
+  --link: #17694A;
+  --marcador: #6F8379;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; background: var(--fundo); color: var(--texto); font: 1.0625rem/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; overflow-wrap: break-word; }
+.marca { border-bottom: 1px solid var(--borda); background: var(--fundo-marca); }
+.marca a { display: flex; align-items: center; gap: .75rem; max-width: 44rem; margin: 0 auto; padding: .875rem 1.25rem; color: var(--texto); text-decoration: none; font-weight: 600; letter-spacing: .01em; }
+.marca a:hover span, .marca a:focus-visible span { text-decoration: underline; text-underline-offset: 3px; }
+.icone { display: block; flex: none; width: 40px; height: 40px; border-radius: 9px; box-shadow: 0 0 0 1px var(--borda); }
+.icone-grande { display: block; width: 88px; height: 88px; border-radius: 20px; box-shadow: 0 0 0 1px var(--borda); margin: 2rem 0 0; }
+header, main, footer { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
+main header { padding: 0; }
+h1 { font-size: 1.875rem; line-height: 1.2; margin: 1.75rem 0 .75rem; letter-spacing: -.01em; }
+h2 { font-size: 1.3rem; line-height: 1.3; margin: 2.5rem 0 .75rem; padding-top: 1.25rem; border-top: 1px solid var(--borda); }
+h3 { font-size: 1.05rem; line-height: 1.4; margin: 1.5rem 0 .4rem; }
+p, ul, ol { margin: 0 0 1rem; }
+ul, ol { padding-left: 1.4rem; }
+li { margin: 0 0 .5rem; }
+li::marker { color: var(--marcador); }
+a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 3px; overflow-wrap: anywhere; }
+a:hover, a:focus-visible { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; border-radius: 2px; }
+b, strong { font-weight: 600; color: var(--texto); }
+sup { line-height: 0; }
+.lead { font-size: 1.15rem; }
+.muted, .meta { color: var(--texto-2); }
+.card, nav.toc, address { background: var(--cartao); border: 1px solid var(--borda); border-radius: 12px; padding: 1rem 1.25rem; margin: 0 0 1rem; font-style: normal; }
+.card > :last-child, nav.toc > :last-child, address > :last-child { margin-bottom: 0; }
+nav.toc { margin: 1.5rem 0; }
+nav.toc h2 { margin: 0 0 .5rem; padding: 0; border: 0; font-size: 1rem; }
+nav.toc ol { margin: 0; padding-left: 1.25rem; }
+nav.toc li { margin: 0 0 .25rem; }
+footer { margin-top: 2.5rem; padding-top: 1rem; padding-bottom: 2.5rem; border-top: 1px solid var(--borda); color: var(--texto-2); font-size: .95rem; }
+footer a { margin-right: 1rem; }
+.linguas b { margin-right: 1rem; }
+</style>
+</head>
+<body>
+<div class="marca"><a href="index.html"><svg class="icone" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><g id="fundo"><rect width="1024" height="1024" fill="#17694A"/></g> <g id="desenho" fill="#FFFFFF"> <path d="M282 485V443C282 354.8 360.2 317 438.4 317H585.6C663.8 317 742 354.8 742 443V485H661.44A150 150 0 0 0 362.56 485Z" fill="#FFFFFF"/> <path d="M282 511H362.56A150 150 0 0 0 661.44 511H742V673A34 34 0 0 1 708 707H316A34 34 0 0 1 282 673Z" fill="#FFFFFF"/> <path fill-rule="evenodd" d="M388 498a124 124 0 1 0 248 0a124 124 0 1 0 -248 0ZM489.1 500.01A37.2 37.2 0 1 1 534.9 500.01L554.2 569.9H469.8Z" fill="#E9B93E"/> </g></svg><span>유로 동전 앨범: Album Tesoro</span></a></div>
+<header>
+<svg class="icone-grande" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><g id="fundo"><rect width="1024" height="1024" fill="#17694A"/></g> <g id="desenho" fill="#FFFFFF"> <path d="M282 485V443C282 354.8 360.2 317 438.4 317H585.6C663.8 317 742 354.8 742 443V485H661.44A150 150 0 0 0 362.56 485Z" fill="#FFFFFF"/> <path d="M282 511H362.56A150 150 0 0 0 661.44 511H742V673A34 34 0 0 1 708 707H316A34 34 0 0 1 282 673Z" fill="#FFFFFF"/> <path fill-rule="evenodd" d="M388 498a124 124 0 1 0 248 0a124 124 0 1 0 -248 0ZM489.1 500.01A37.2 37.2 0 1 1 534.9 500.01L554.2 569.9H469.8Z" fill="#E9B93E"/> </g></svg>
+<h1>유로 동전 앨범: Album Tesoro 도움말</h1>
+<p class="lead">2유로 기념주화와 일반 주화를 모으는 앨범이에요. 가진 동전, 중복 동전, 없는 동전을 체크해 두세요.</p>
+<p class="muted">유로 동전 앨범: Album Tesoro는 iPhone과 Android용 앱으로, App Store와 Google Play가 각각 제공되는 국가에서 받을 수 있어요. 휴대폰에는 Album Tesoro라는 이름으로 표시돼요. 발행사는 DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA예요.</p>
+</header>
+
+<main>
+<section aria-labelledby="ayuda">
+<h2 id="ayuda">문의하기</h2>
+<div class="card">
+<p>이메일 주소는 <a href="mailto:suporte@dakasa.me?subject=Album%20Tesoro">suporte@dakasa.me</a>예요.</p>
+<p>앱에서 <b>설정</b>을 누른 다음 <b>문의하기</b>를 누르세요. 저희 주소와 앱 버전이 담긴 채로 이메일 앱이 열려요.</p>
+</div>
+<p>빠르게 도와드릴 수 있도록 다음을 알려 주세요.</p>
+<ul>
+<li>사용하는 기기가 iPhone인지 Android 휴대폰인지</li>
+<li><b>설정</b> 맨 아래에 있는 앱 버전</li>
+<li>무엇을 하다가 어떤 일이 생겼는지</li>
+<li>구매 관련 문의라면 App Store나 Google Play 영수증의 주문 번호</li>
+</ul>
+<p>빠진 동전이 있거나 틀린 내용이 있나요? 국가, 연도, 확인하신 내용을 알려 주세요. <b>설정 &gt; 카탈로그 정보</b>에서 <b>오류 신고</b>를 눌러도 돼요.</p>
+</section>
+
+<section aria-labelledby="restaurar">
+<h2 id="restaurar">구매 복원하기</h2>
+<p>이 앱에는 계정이 없어요. Album Tesoro Pro와 ‘광고 제거’는 구매한 App Store 또는 Google Play 계정에 속해요. 앱을 다시 설치했거나 휴대폰을 바꿨다면, 휴대폰에서 같은 계정으로 로그인한 뒤 다음과 같이 하세요.</p>
+<ol>
+<li>앱을 열고 <b>설정</b>을 누르세요.</li>
+<li><b>구매 복원</b>을 누르세요.</li>
+</ol>
+<p><b>구매 복원</b>은 Album Tesoro Pro 화면에도 있어요. 구매 항목은 다른 스토어로 옮겨지지 않아요. iPhone에서 구매한 항목은 Android 휴대폰에서 복원할 수 없고, 그 반대도 마찬가지예요.</p>
+<p>앱에 구매 항목이 없다고 나오면 휴대폰이 인터넷에 연결되어 있는지, 구매할 때 쓴 계정이 맞는지 확인하세요. 그래도 안 되면 영수증의 주문 번호와 함께 메일을 보내 주세요.</p>
+</section>
+
+<section aria-labelledby="suscripcion">
+<h2 id="suscripcion">Album Tesoro Pro 관리 및 해지</h2>
+<p>구독 요금 청구와 관리는 Apple 또는 Google이 해요. 언제든 변경하거나 해지할 수 있어요.</p>
+
+<h3>앱에서</h3>
+<p>구독 중이라면 <b>설정</b>을 누른 다음 <b>구독 관리</b>를 누르세요. App Store 또는 Google Play의 구독 목록이 열려요.</p>
+
+<h3>iPhone에서</h3>
+<ol>
+<li>iPhone의 <b>설정</b>을 열고 이름을 누르세요.</li>
+<li><b>구독</b>을 누르세요.</li>
+<li>Album Tesoro Pro를 누른 다음 <b>구독 취소</b>를 누르세요.</li>
+</ol>
+<p><a href="https://apps.apple.com/account/subscriptions">App Store 구독 목록</a>으로 바로 갈 수도 있어요.</p>
+
+<h3>Android 휴대폰에서</h3>
+<ol>
+<li><b>Google Play 스토어</b>를 여세요.</li>
+<li>프로필 아이콘, <b>결제 및 정기 결제</b>, <b>정기 결제</b>를 차례로 누르세요.</li>
+<li>Album Tesoro Pro를 선택하고 <b>정기 결제 취소</b>를 누르세요.</li>
+</ol>
+<p><a href="https://play.google.com/store/account/subscriptions">Google Play 정기 결제 목록</a>으로 바로 갈 수도 있어요.</p>
+
+<h3>알아 두면 좋은 점</h3>
+<ul>
+<li>다음 기간 요금이 청구되지 않게 하려면 현재 기간이 끝나기 전에 해지하세요. App Store는 최소 24시간 전까지, Google Play는 갱신 전이면 언제든 돼요. 연간 요금제의 무료 체험도 마찬가지예요.</li>
+<li>앱을 삭제해도 구독은 해지되지 않아요.</li>
+<li>해지한 뒤에도 결제한 기간이나 체험 기간이 끝날 때까지는 Pro를 쓸 수 있어요.</li>
+<li>‘광고 제거’는 구독이 아니라 한 번만 결제하는 상품이라 해지할 것이 없어요.</li>
+<li>결제, 환불, 그리고 법에서 정한 경우의 청약 철회는 Apple과 Google이 각자의 규정에 따라 처리해요. App Store는 <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>에서 요청하세요. Google Play는 <a href="https://support.google.com/googleplay/answer/2479637?hl=ko">환불 도움말 페이지</a>를 참고하세요. 자세한 내용은 <a href="terms-of-use.html#desistimiento">이용약관</a>에 있어요.</li>
+</ul>
+</section>
+
+<section aria-labelledby="planes">
+<h2 id="planes">무료 기능과 Pro에 추가되는 기능</h2>
+<p>무료로 전체 카탈로그, 가진 동전·중복 동전·없는 동전의 무제한 체크, 국가별·연도별 집계, 검색, 새 동전 알림을 쓸 수 있어요. 무료 버전에는 Google AdMob 광고가 표시돼요.</p>
+<ul>
+<li><b>Album Tesoro Pro</b>는 월간 또는 연간 구독이에요. 없는 동전 전체 목록, 교환할 중복 동전, 목록 공유, 컬렉션 내보내기, <b>내 컬렉션</b>의 통계가 추가되고 광고가 사라져요. 연간 요금제는 스토어에서 허용하는 경우 처음 구독하는 분께 7일 무료 체험을 드려요.</li>
+<li><b>광고 제거</b>는 한 번만 결제하면 광고만 없애 주는 상품이에요.</li>
+</ul>
+<p>가격은 확정하기 전에 App Store나 Google Play에 표시돼요. 요금제는 <b>설정</b>에 있어요.</p>
+</section>
+
+<section aria-labelledby="preguntas">
+<h2 id="preguntas">자주 묻는 질문</h2>
+<h3>동전은 어떻게 체크하나요?</h3>
+<p>국가 페이지에서 동전 칸을 누르세요. 설명을 보려면 이름을 누르세요. 잘못 눌렀다면 <b>실행 취소</b>를 누르세요.</p>
+<h3>중복 동전은 어떻게 추가하나요?</h3>
+<p>동전을 열고 <b>+</b>를 누르거나, 페이지에서 동전을 길게 누르세요.</p>
+<h3>왜 동전 사진이 없나요?</h3>
+<p>각 나라 면의 도안 권리는 발행국에 있어요. 그래서 그림은 동전에 보이는 것을 저희가 직접 그린 거예요. <b>공식 사진 보기</b>를 누르면 유럽중앙은행 웹사이트가 열려요.</p>
+<h3>제 동전은 얼마에 팔 수 있나요?</h3>
+<p>이 앱은 가격을 알려 주거나 동전을 감정하지 않아요. 공개 정보인 발행량을 보여 드려요.</p>
+<h3>광고 선택은 어떻게 바꾸나요?</h3>
+<p>유럽경제지역, 영국, 스위스에서는 Google 메시지가 광고에 대한 선택을 물어봐요. 바꾸려면 <b>설정</b>에서 <b>광고 개인정보 설정</b>을 누르세요. 이 항목은 거주 지역에 선택할 내용이 있을 때 표시돼요. Android에서는 어느 나라에서든 휴대폰 설정에서 광고 ID를 삭제할 수도 있어요. iPhone에서는 광고가 개인 맞춤으로 표시되지 않아요. 자세한 내용은 <a href="privacy-policy.html#opciones">개인정보 처리방침</a>에 있어요.</p>
+</section>
+
+<section aria-labelledby="fuentes">
+<h2 id="fuentes">정보 출처</h2>
+<p>카탈로그는 <a href="https://eur-lex.europa.eu/oj/direct-access.html?locale=en">유럽연합 관보</a>의 공고와 <a href="https://www.ecb.europa.eu/euro/coins/comm/html/index.en.html">유럽중앙은행</a>, <a href="https://economy-finance.ec.europa.eu/euro/euro-coins-and-notes/euro-coins/national-sides-euro-coins_en">유럽연합 집행위원회</a> 웹사이트를 바탕으로 해요. 가장 최근 동전의 정보는 발행국 자료를 따라요. 짧은 이름, 설명, 그림은 저희가 직접 만들었어요.</p>
+<p><b>유로 동전 앨범: Album Tesoro는 독립적으로 만든 비공식 앱이에요. 유럽중앙은행, 유럽연합 집행위원회, 어느 정부의 앱도 아니며, 이들의 승인을 받지 않았어요.</b></p>
+</section>
+
+<section aria-labelledby="datos">
+<h2 id="datos">내 데이터</h2>
+<ul>
+<li>컬렉션과 설정은 휴대폰과 휴대폰 백업에만 저장돼요. 저희는 볼 수도 복구할 수도 없어요.</li>
+<li>앨범은 오프라인에서도 작동해요. 앱은 광고 표시, 구매 확인, 링크 열기에 인터넷을 사용해요.</li>
+<li>Google과 RevenueCat이 받는 정보와 권리 행사 방법은 <a href="privacy-policy.html">개인정보 처리방침</a>에 설명되어 있어요.</li>
+</ul>
+</section>
+
+<section aria-labelledby="editor">
+<h2 id="editor">발행사</h2>
+<address>
+<b>DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</b><br> Estr. João Ducim 12, Jardim Jamaica<br> Santo André – SP, 09185-000<br> 브라질<br> 이메일: <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a>
+</address>
+</section>
+</main>
+
+<footer>
+<nav class="linguas" aria-label="언어">
+<p><a href="../index.html" lang="en" hreflang="en">English</a>
+<a href="../cs/index.html" lang="cs" hreflang="cs">Čeština</a>
+<a href="../da/index.html" lang="da" hreflang="da">Dansk</a>
+<a href="../de/index.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../et/index.html" lang="et" hreflang="et">Eesti</a>
+<a href="../es/index.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/index.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hr/index.html" lang="hr" hreflang="hr">Hrvatski</a>
+<a href="../it/index.html" lang="it" hreflang="it">Italiano</a>
+<a href="../lv/index.html" lang="lv" hreflang="lv">Latviešu</a>
+<a href="../lt/index.html" lang="lt" hreflang="lt">Lietuvių</a>
+<a href="../hu/index.html" lang="hu" hreflang="hu">Magyar</a>
+<a href="../nl/index.html" lang="nl" hreflang="nl">Nederlands</a>
+<a href="../nb/index.html" lang="nb" hreflang="nb">Norsk</a>
+<a href="../pl/index.html" lang="pl" hreflang="pl">Polski</a>
+<a href="../pt/index.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ro/index.html" lang="ro" hreflang="ro">Română</a>
+<a href="../sk/index.html" lang="sk" hreflang="sk">Slovenčina</a>
+<a href="../sl/index.html" lang="sl" hreflang="sl">Slovenščina</a>
+<a href="../sr/index.html" lang="sr" hreflang="sr">Srpski</a>
+<a href="../fi/index.html" lang="fi" hreflang="fi">Suomi</a>
+<a href="../sv/index.html" lang="sv" hreflang="sv">Svenska</a>
+<a href="../el/index.html" lang="el" hreflang="el">Ελληνικά</a>
+<a href="../bg/index.html" lang="bg" hreflang="bg">Български</a>
+<a href="../ru/index.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../uk/index.html" lang="uk" hreflang="uk">Українська</a>
+<a href="../th/index.html" lang="th" hreflang="th">ไทย</a>
+<b lang="ko">한국어</b>
+<a href="../ja/index.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../zh/index.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></p>
+</nav>
+<p><a href="index.html">도움말</a> <a href="privacy-policy.html">개인정보 처리방침</a> <a href="terms-of-use.html">이용약관</a> <a href="https://dakasa-app-store.github.io/">발행사 웹사이트</a></p>
+<p>© 2026 DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</p>
+</footer>
+</body>
+</html>
