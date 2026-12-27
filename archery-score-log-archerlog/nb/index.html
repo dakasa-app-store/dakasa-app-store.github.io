@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Hjelp til Bueskyting: Featherow for iPhone og Android. Kontakt oss, gjenopprett kjøp, administrer eller si opp Featherow Pro og se hvordan runder og nivåer virker.">
+<title>Hjelp – Bueskyting: Featherow</title>
+<meta name="theme-color" content="#F1F3F6">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDI0IDEwMjQiPjxyZWN0IHdpZHRoPSIxMDI0IiBoZWlnaHQ9IjEwMjQiIHJ4PSIyMjAiIGZpbGw9IiMxNjE4MUQiLz48cGF0aCBkPSJNNDc5LjE1IDUyNC42NEw1NDQuODUgNDU4LjkzTDI5Mi4xNCAzOTUuNzVMMjI2LjQ0IDQ2MS40NloiIGZpbGw9IiNGRkM2MjkiLz48cGF0aCBkPSJNNDk5LjM2IDU0NC44NUw1NjUuMDcgNDc5LjE1TDYyOC4yNSA3MzEuODZMNTYyLjU0IDc5Ny41NloiIGZpbGw9IiNGRkM2MjkiLz48cGF0aCBkPSJNNTYwLjAxIDQ0My43N0w2MjUuNzIgMzc4LjA2TDQyNy42IDMyOC41M0wzNjEuODkgMzk0LjI0WiIgZmlsbD0iI0RCMzEyNyIvPjxwYXRoIGQ9Ik01ODAuMjMgNDYzLjk5TDY0NS45NCAzOTguMjhMNjk1LjQ3IDU5Ni40TDYyOS43NiA2NjIuMTFaIiBmaWxsPSIjREIzMTI3Ii8+PHBhdGggZD0iTTY0MC44OCAzNjIuOUw3MDYuNTkgMjk3LjJMNTY3LjA5IDI2Mi4zMkw1MDEuMzkgMzI4LjAzWiIgZmlsbD0iIzQ1QjRFRSIvPjxwYXRoIGQ9Ik02NjEuMSAzODMuMTJMNzI2LjggMzE3LjQxTDc2MS42OCA0NTYuOTFMNjk1Ljk3IDUyMi42MVoiIGZpbGw9IiM0NUI0RUUiLz48L3N2Zz4=">
+<style>
+/* Bueskyting: Featherow: colors of the design (src/cores.ts): paper, carbon and a darker blue for links. */
+:root {
+  color-scheme: light;
+  --fundo: #F1F3F6;
+  --fundo-marca: #FFFFFF;
+  --cartao: #FFFFFF;
+  --borda: #DCE0E6;
+  --texto: #16181D;
+  --texto-2: #4E5561;
+  --link: #1B5FA8;
+  --marcador: #7C8491;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; background: var(--fundo); color: var(--texto); font: 1.0625rem/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; overflow-wrap: break-word; }
+.marca { border-bottom: 1px solid var(--borda); background: var(--fundo-marca); }
+.marca a { display: flex; align-items: center; gap: .75rem; max-width: 44rem; margin: 0 auto; padding: .875rem 1.25rem; color: var(--texto); text-decoration: none; font-weight: 600; letter-spacing: .01em; }
+.marca a:hover span, .marca a:focus-visible span { text-decoration: underline; text-underline-offset: 3px; }
+.icone { display: block; flex: none; width: 40px; height: 40px; border-radius: 9px; box-shadow: 0 0 0 1px var(--borda); }
+.icone-grande { display: block; width: 88px; height: 88px; border-radius: 20px; box-shadow: 0 0 0 1px var(--borda); margin: 2rem 0 0; }
+header, main, footer { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
+main header { padding: 0; }
+h1 { font-size: 1.875rem; line-height: 1.2; margin: 1.75rem 0 .75rem; letter-spacing: -.01em; }
+h2 { font-size: 1.3rem; line-height: 1.3; margin: 2.5rem 0 .75rem; padding-top: 1.25rem; border-top: 1px solid var(--borda); }
+h3 { font-size: 1.05rem; line-height: 1.4; margin: 1.5rem 0 .4rem; }
+p, ul, ol { margin: 0 0 1rem; }
+ul, ol { padding-left: 1.4rem; }
+li { margin: 0 0 .5rem; }
+li::marker { color: var(--marcador); }
+a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 3px; overflow-wrap: anywhere; }
+a:hover, a:focus-visible { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; border-radius: 2px; }
+b, strong { font-weight: 600; color: var(--texto); }
+sup { line-height: 0; }
+.lead { font-size: 1.15rem; }
+.muted, .meta { color: var(--texto-2); }
+.card, nav.toc, address { background: var(--cartao); border: 1px solid var(--borda); border-radius: 12px; padding: 1rem 1.25rem; margin: 0 0 1rem; font-style: normal; }
+.card > :last-child, nav.toc > :last-child, address > :last-child { margin-bottom: 0; }
+nav.toc { margin: 1.5rem 0; }
+nav.toc h2 { margin: 0 0 .5rem; padding: 0; border: 0; font-size: 1rem; }
+nav.toc ol { margin: 0; padding-left: 1.25rem; }
+nav.toc li { margin: 0 0 .25rem; }
+footer { margin-top: 2.5rem; padding-top: 1rem; padding-bottom: 2.5rem; border-top: 1px solid var(--borda); color: var(--texto-2); font-size: .95rem; }
+footer a { margin-right: 1rem; }
+.linguas b { margin-right: 1rem; }
+</style>
+</head>
+<body>
+<div class="marca"><a href="index.html"><svg class="icone" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><rect width="1024" height="1024" fill="#16181D"/><path d="M479.15 524.64L544.85 458.93L292.14 395.75L226.44 461.46Z" fill="#FFC629"/><path d="M499.36 544.85L565.07 479.15L628.25 731.86L562.54 797.56Z" fill="#FFC629"/><path d="M560.01 443.77L625.72 378.06L427.6 328.53L361.89 394.24Z" fill="#DB3127"/><path d="M580.23 463.99L645.94 398.28L695.47 596.4L629.76 662.11Z" fill="#DB3127"/><path d="M640.88 362.9L706.59 297.2L567.09 262.32L501.39 328.03Z" fill="#45B4EE"/><path d="M661.1 383.12L726.8 317.41L761.68 456.91L695.97 522.61Z" fill="#45B4EE"/></svg><span>Bueskyting: Featherow</span></a></div>
+<header>
+<svg class="icone-grande" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><rect width="1024" height="1024" fill="#16181D"/><path d="M479.15 524.64L544.85 458.93L292.14 395.75L226.44 461.46Z" fill="#FFC629"/><path d="M499.36 544.85L565.07 479.15L628.25 731.86L562.54 797.56Z" fill="#FFC629"/><path d="M560.01 443.77L625.72 378.06L427.6 328.53L361.89 394.24Z" fill="#DB3127"/><path d="M580.23 463.99L645.94 398.28L695.47 596.4L629.76 662.11Z" fill="#DB3127"/><path d="M640.88 362.9L706.59 297.2L567.09 262.32L501.39 328.03Z" fill="#45B4EE"/><path d="M661.1 383.12L726.8 317.41L761.68 456.91L695.97 522.61Z" fill="#45B4EE"/></svg>
+<h1>Hjelp med Bueskyting: Featherow</h1>
+<p class="lead">Loggen for bueskyting som starter med en skive: trykk der hver pil sitter, lagre siktemerkene dine og se snittet stige.</p>
+<p class="muted">Bueskyting: Featherow er en app for iPhone og Android. Du får den i App Store og på Google Play, i landene der butikkene tilbyr den. På telefonen heter den Featherow. Den utgis av DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA.</p>
+</header>
+
+<main>
+<section aria-labelledby="help">
+<h2 id="help">Kontakt oss</h2>
+<div class="card">
+<p>E-postadressen vår er <a href="mailto:suporte@dakasa.me?subject=Featherow">suporte@dakasa.me</a>.</p>
+<p>Trykk på <b>Innstillinger</b> i appen og deretter på <b>Skriv til oss</b>. E-postappen din åpnes med adressen vår og versjonen av appen.</p>
+</div>
+<p>Da kan vi hjelpe deg bedre. Fortell oss:</p>
+<ul>
+<li>om du bruker en iPhone eller en Android-telefon;</li>
+<li>versjonen av appen; den står under <b>Innstillinger &gt; Om Featherow</b>;</li>
+<li>hva du holdt på med og hva som skjedde;</li>
+<li>ved spørsmål om et kjøp: ordrenummeret på kvitteringen fra App Store eller Google Play.</li>
+</ul>
+<p>Mangler det en runde, eller stemmer ikke et tall? Oppgi avstanden, piler per serie, antall serier og skiven, og si hvor runden skytes slik.</p>
+</section>
+
+<section aria-labelledby="restore">
+<h2 id="restore">Gjenopprett kjøp</h2>
+<p>Appen har ingen kontoer. Featherow Pro og «Fjern annonser» hører til kontoen i App Store eller Google Play som du kjøpte dem med. Har du installert appen på nytt eller byttet telefon, logg inn på telefonen med samme konto og gjør slik:</p>
+<ol>
+<li>Åpne appen og trykk på <b>Innstillinger</b>.</li>
+<li>Trykk på <b>Gjenopprett kjøp</b>.</li>
+</ol>
+<p>Det går også fra Featherow Pro-siden, der knappen heter <b>Gjenopprett</b>. Kjøp kan ikke flyttes fra én butikk til en annen: det du har kjøpt på en iPhone, kan ikke gjenopprettes på en Android-telefon, og omvendt.</p>
+<p>Finner appen ingen kjøp, sjekk at telefonen er koblet til internett og at det er kontoen du kjøpte med. Hjelper det ikke, skriv til oss med ordrenummeret på kvitteringen.</p>
+</section>
+
+<section aria-labelledby="subscription">
+<h2 id="subscription">Administrere eller si opp Featherow Pro</h2>
+<p>Apple eller Google belaster abonnementet og administrerer det. Du kan endre eller si opp ditt når som helst.</p>
+
+<h3>I appen</h3>
+<p>Har du et aktivt abonnement, trykk på <b>Innstillinger</b>, så på <b>Featherow Pro</b> og på <b>Administrer abonnement</b>. Abonnementene dine i App Store eller Google Play åpnes.</p>
+
+<h3>På en iPhone</h3>
+<ol>
+<li>Åpne <b>Innstillinger</b> på iPhonen og trykk på navnet ditt.</li>
+<li>Trykk på <b>Abonnementer</b>.</li>
+<li>Trykk på Featherow Pro og deretter på <b>Si opp abonnement</b>.</li>
+</ol>
+<p>Du kan også gå rett til <a href="https://apps.apple.com/account/subscriptions">abonnementene dine i App Store</a>.</p>
+
+<h3>På en Android-telefon</h3>
+<ol>
+<li>Åpne <b>Google Play Butikk</b>.</li>
+<li>Trykk på profilbildet ditt, så på <b>Betalinger og abonnementer</b> og på <b>Abonnementer</b>.</li>
+<li>Velg Featherow Pro og trykk på <b>Si opp abonnement</b>.</li>
+</ol>
+<p>Du kan også gå rett til <a href="https://play.google.com/store/account/subscriptions">abonnementene dine på Google Play</a>.</p>
+
+<h3>Greit å vite</h3>
+<ul>
+<li>Vil du slippe å bli belastet for neste periode, si opp før den løper ut: i App Store minst 24&nbsp;timer før, på Google Play når som helst før fornyelsen. Det samme gjelder den gratis prøveperioden på årsabonnementet.</li>
+<li>Å slette appen sier ikke opp abonnementet.</li>
+<li>Etter oppsigelsen er Pro aktivt til den betalte perioden eller prøveperioden er slutt.</li>
+<li>«Fjern annonser» er en engangsbetaling og ikke et abonnement, så det er ingenting å si opp.</li>
+<li>Betaling, refusjon og, der loven gir rett til det, angreretten håndteres av Apple og Google etter deres egne regler. I App Store søker du på <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. På Google Play hjelper <a href="https://support.google.com/googleplay/answer/2479637?hl=no">hjelpesiden om refusjon</a>. Les mer i <a href="terms-of-use.html#withdrawal">bruksvilkårene</a>.</li>
+</ul>
+</section>
+
+<section aria-labelledby="plans">
+<h2 id="plans">Hva som er gratis, og hva Pro gir</h2>
+<p>Gratis kan du skyte og føre alle runder, på skiven eller med tastene, lage egne runder, sette mål, skrive notater, legge til alle buene dine og slå på treningspåminnelsen. Gratisversjonen viser dine siste 10 runder i loggen, grafen og snittene, lagrer 3 siktemerker og viser annonser fra Google AdMob. Eldre runder slettes aldri: de blir liggende på telefonen.</p>
+<ul>
+<li><b>Featherow Pro</b> er et månedlig eller årlig abonnement. Du får alle rundene siden den første, alle siktemerkene dine med anslag mellom to merker, nivåene for alle runder og buer og scorekortet som PDF, og annonsene forsvinner. På årsabonnementet er de første 7&nbsp;dagene gratis hvis det er første gang du abonnerer og butikken tillater det.</li>
+<li><b>Fjern annonser</b> er en engangsbetaling som bare fjerner annonsene.</li>
+</ul>
+<p>App Store eller Google Play viser prisen før du bekrefter. Du ser abonnementene når du trykker på <b>Innstillinger</b> og så på <b>Featherow Pro</b>.</p>
+</section>
+
+<section aria-labelledby="questions">
+<h2 id="questions">Vanlige spørsmål</h2>
+<h3>Hvordan fører jeg en pil?</h3>
+<p>Trykk på skiven der pilen din sitter. Så lenge fingeren ligger på, viser en lupe nøyaktig sted og verdien. Du kan også trykke på <b>Bruk tastene</b> og taste verdiene. Trykket du feil, trykk på <b>Angre</b> eller på verdien til pilen for å endre den.</p>
+<h3>Hva skjer hvis jeg lukker appen midt i en runde?</h3>
+<p>Ingenting går tapt. Hver pil lagres så snart du fører den, og runden venter på deg under <b>Skyting</b>.</p>
+<h3>Runden min står ikke i listen. Hva gjør jeg?</h3>
+<p>Trykk på <b>Bytt runde</b> under <b>Skyting</b> og så på <b>Lag din egen runde</b>. Velg avstand, piler, serier og skive, så havner den i listen din.</p>
+<h3>Hvordan teller en pil som berører linjen?</h3>
+<p>Den gir den høyeste av de to verdiene. Skiven regner med pildiameteren på buen din, som du legger inn under <b>Innstillinger &gt; Buer</b>. Avgjøres det annerledes i klubben eller på stevnet, endre verdien på pilen.</p>
+<h3>Hvordan endrer jeg valget mitt om annonser?</h3>
+<p>I EØS, Storbritannia og Sveits spør Google deg i en melding. Vil du endre valget, trykk på <b>Innstillinger</b> og <b>Personvern i annonser</b>. Punktet vises hvis det er noe å velge der du bor. På Android kan du i tillegg i alle land slette annonserings-ID-en i telefonens innstillinger. På iPhone er annonsene aldri persontilpasset. Les mer i <a href="privacy-policy.html#choices">personvernerklæringen</a>.</p>
+</section>
+
+<section aria-labelledby="rounds">
+<h2 id="rounds">Runder og nivåer</h2>
+<p>Rundeformatene er fakta: piler, serier, avstand, skive og maksimumspoeng. Vi har sjekket dem mot gjeldende regler. Navnene, beskrivelsene og tegningene er våre egne. Nivåene er også våre: hvert er en andel av rundens maksimum.</p>
+<p><b>Uavhengig app. Ikke tilknyttet, sponset eller anbefalt av noe bueskytterforbund eller arrangement. Navnene tilhører eierne sine. Nivåene er personlige anslag, ikke offisielle resultater.</b></p>
+</section>
+
+<section aria-labelledby="data">
+<h2 id="data">Dataene dine</h2>
+<ul>
+<li>Rundene, buene, siktemerkene og innstillingene dine ligger bare på telefonen og i sikkerhetskopien av den. Vi kan verken se dem eller hente dem tilbake.</li>
+<li>Du kan føre poeng uten internett. Appen trenger internett til annonsene, for å sjekke kjøpene dine og for å åpne lenker.</li>
+<li>I <a href="privacy-policy.html">personvernerklæringen</a> står det hva Google og RevenueCat mottar, og hvordan du bruker rettighetene dine.</li>
+</ul>
+</section>
+
+<section aria-labelledby="publisher">
+<h2 id="publisher">Utgiver</h2>
+<address>
+<b>DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</b><br>
+Estr. João Ducim 12, Jardim Jamaica<br>
+Santo André – SP, 09185-000<br>
+Brasil<br>
+E-post: <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a>
+</address>
+</section>
+</main>
+
+<footer>
+<nav class="linguas" aria-label="Språk">
+<p><a href="../index.html" lang="en" hreflang="en">English</a>
+<a href="../de/index.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/index.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/index.html" lang="fr" hreflang="fr">Français</a>
+<a href="../it/index.html" lang="it" hreflang="it">Italiano</a>
+<a href="../nl/index.html" lang="nl" hreflang="nl">Nederlands</a>
+<a href="../pt/index.html" lang="pt" hreflang="pt">Português</a>
+<a href="../da/index.html" lang="da" hreflang="da">Dansk</a>
+<b lang="nb">Norsk</b>
+<a href="../sv/index.html" lang="sv" hreflang="sv">Svenska</a>
+<a href="../fi/index.html" lang="fi" hreflang="fi">Suomi</a>
+<a href="../pl/index.html" lang="pl" hreflang="pl">Polski</a>
+<a href="../cs/index.html" lang="cs" hreflang="cs">Čeština</a>
+<a href="../sk/index.html" lang="sk" hreflang="sk">Slovenčina</a>
+<a href="../hu/index.html" lang="hu" hreflang="hu">Magyar</a>
+<a href="../ro/index.html" lang="ro" hreflang="ro">Română</a>
+<a href="../ja/index.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ko/index.html" lang="ko" hreflang="ko">한국어</a></p>
+</nav>
+<p><a href="index.html">Hjelp</a> <a href="privacy-policy.html">Personvernerklæring</a> <a href="terms-of-use.html">Bruksvilkår</a> <a href="https://dakasa-app-store.github.io/">Utgiverens nettsted</a></p>
+<p>© 2026 DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Podpora aplikácie Archery Score Log: Featherow pre iPhone a Android. Napíšte nám, obnovte nákupy, spravujte alebo zrušte predplatné Featherow Pro a pozrite sa, ako fungujú zostavy a úrovne.">
+<title>Podpora – Archery Score Log: Featherow</title>
+<meta name="theme-color" content="#F1F3F6">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDI0IDEwMjQiPjxyZWN0IHdpZHRoPSIxMDI0IiBoZWlnaHQ9IjEwMjQiIHJ4PSIyMjAiIGZpbGw9IiMxNjE4MUQiLz48cGF0aCBkPSJNNDc5LjE1IDUyNC42NEw1NDQuODUgNDU4LjkzTDI5Mi4xNCAzOTUuNzVMMjI2LjQ0IDQ2MS40NloiIGZpbGw9IiNGRkM2MjkiLz48cGF0aCBkPSJNNDk5LjM2IDU0NC44NUw1NjUuMDcgNDc5LjE1TDYyOC4yNSA3MzEuODZMNTYyLjU0IDc5Ny41NloiIGZpbGw9IiNGRkM2MjkiLz48cGF0aCBkPSJNNTYwLjAxIDQ0My43N0w2MjUuNzIgMzc4LjA2TDQyNy42IDMyOC41M0wzNjEuODkgMzk0LjI0WiIgZmlsbD0iI0RCMzEyNyIvPjxwYXRoIGQ9Ik01ODAuMjMgNDYzLjk5TDY0NS45NCAzOTguMjhMNjk1LjQ3IDU5Ni40TDYyOS43NiA2NjIuMTFaIiBmaWxsPSIjREIzMTI3Ii8+PHBhdGggZD0iTTY0MC44OCAzNjIuOUw3MDYuNTkgMjk3LjJMNTY3LjA5IDI2Mi4zMkw1MDEuMzkgMzI4LjAzWiIgZmlsbD0iIzQ1QjRFRSIvPjxwYXRoIGQ9Ik02NjEuMSAzODMuMTJMNzI2LjggMzE3LjQxTDc2MS42OCA0NTYuOTFMNjk1Ljk3IDUyMi42MVoiIGZpbGw9IiM0NUI0RUUiLz48L3N2Zz4=">
+<style>
+/* Archery Score Log: Featherow: colors of the design (src/cores.ts): paper, carbon and a darker blue for links. */
+:root {
+  color-scheme: light;
+  --fundo: #F1F3F6;
+  --fundo-marca: #FFFFFF;
+  --cartao: #FFFFFF;
+  --borda: #DCE0E6;
+  --texto: #16181D;
+  --texto-2: #4E5561;
+  --link: #1B5FA8;
+  --marcador: #7C8491;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; background: var(--fundo); color: var(--texto); font: 1.0625rem/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; overflow-wrap: break-word; }
+.marca { border-bottom: 1px solid var(--borda); background: var(--fundo-marca); }
+.marca a { display: flex; align-items: center; gap: .75rem; max-width: 44rem; margin: 0 auto; padding: .875rem 1.25rem; color: var(--texto); text-decoration: none; font-weight: 600; letter-spacing: .01em; }
+.marca a:hover span, .marca a:focus-visible span { text-decoration: underline; text-underline-offset: 3px; }
+.icone { display: block; flex: none; width: 40px; height: 40px; border-radius: 9px; box-shadow: 0 0 0 1px var(--borda); }
+.icone-grande { display: block; width: 88px; height: 88px; border-radius: 20px; box-shadow: 0 0 0 1px var(--borda); margin: 2rem 0 0; }
+header, main, footer { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
+main header { padding: 0; }
+h1 { font-size: 1.875rem; line-height: 1.2; margin: 1.75rem 0 .75rem; letter-spacing: -.01em; }
+h2 { font-size: 1.3rem; line-height: 1.3; margin: 2.5rem 0 .75rem; padding-top: 1.25rem; border-top: 1px solid var(--borda); }
+h3 { font-size: 1.05rem; line-height: 1.4; margin: 1.5rem 0 .4rem; }
+p, ul, ol { margin: 0 0 1rem; }
+ul, ol { padding-left: 1.4rem; }
+li { margin: 0 0 .5rem; }
+li::marker { color: var(--marcador); }
+a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 3px; overflow-wrap: anywhere; }
+a:hover, a:focus-visible { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; border-radius: 2px; }
+b, strong { font-weight: 600; color: var(--texto); }
+sup { line-height: 0; }
+.lead { font-size: 1.15rem; }
+.muted, .meta { color: var(--texto-2); }
+.card, nav.toc, address { background: var(--cartao); border: 1px solid var(--borda); border-radius: 12px; padding: 1rem 1.25rem; margin: 0 0 1rem; font-style: normal; }
+.card > :last-child, nav.toc > :last-child, address > :last-child { margin-bottom: 0; }
+nav.toc { margin: 1.5rem 0; }
+nav.toc h2 { margin: 0 0 .5rem; padding: 0; border: 0; font-size: 1rem; }
+nav.toc ol { margin: 0; padding-left: 1.25rem; }
+nav.toc li { margin: 0 0 .25rem; }
+footer { margin-top: 2.5rem; padding-top: 1rem; padding-bottom: 2.5rem; border-top: 1px solid var(--borda); color: var(--texto-2); font-size: .95rem; }
+footer a { margin-right: 1rem; }
+.linguas b { margin-right: 1rem; }
+</style>
+</head>
+<body>
+<div class="marca"><a href="index.html"><svg class="icone" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><rect width="1024" height="1024" fill="#16181D"/><path d="M479.15 524.64L544.85 458.93L292.14 395.75L226.44 461.46Z" fill="#FFC629"/><path d="M499.36 544.85L565.07 479.15L628.25 731.86L562.54 797.56Z" fill="#FFC629"/><path d="M560.01 443.77L625.72 378.06L427.6 328.53L361.89 394.24Z" fill="#DB3127"/><path d="M580.23 463.99L645.94 398.28L695.47 596.4L629.76 662.11Z" fill="#DB3127"/><path d="M640.88 362.9L706.59 297.2L567.09 262.32L501.39 328.03Z" fill="#45B4EE"/><path d="M661.1 383.12L726.8 317.41L761.68 456.91L695.97 522.61Z" fill="#45B4EE"/></svg><span>Archery Score Log: Featherow</span></a></div>
+<header>
+<svg class="icone-grande" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><rect width="1024" height="1024" fill="#16181D"/><path d="M479.15 524.64L544.85 458.93L292.14 395.75L226.44 461.46Z" fill="#FFC629"/><path d="M499.36 544.85L565.07 479.15L628.25 731.86L562.54 797.56Z" fill="#FFC629"/><path d="M560.01 443.77L625.72 378.06L427.6 328.53L361.89 394.24Z" fill="#DB3127"/><path d="M580.23 463.99L645.94 398.28L695.47 596.4L629.76 662.11Z" fill="#DB3127"/><path d="M640.88 362.9L706.59 297.2L567.09 262.32L501.39 328.03Z" fill="#45B4EE"/><path d="M661.1 383.12L726.8 317.41L761.68 456.91L695.97 522.61Z" fill="#45B4EE"/></svg>
+<h1>Podpora aplikácie Archery Score Log: Featherow</h1>
+<p class="lead">Lukostrelecký denník, ktorý sa otvára na terči: klepnite, kam dopadol každý šíp, ukladajte si značky na zameriavači a sledujte, ako vám rastie priemer.</p>
+<p class="muted">Archery Score Log: Featherow je aplikácia pre iPhone a Android, dostupná v App Store a Google Play v krajinách, kde ju daný obchod ponúka. V telefóne sa volá Featherow. Vydáva ju DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA.</p>
+</header>
+
+<main>
+<section aria-labelledby="help">
+<h2 id="help">Napíšte nám</h2>
+<div class="card">
+<p>Naša e-mailová adresa je <a href="mailto:suporte@dakasa.me?subject=Featherow">suporte@dakasa.me</a>.</p>
+<p>V aplikácii klepnite na <b>Nastavenia</b> a potom na <b>Napíšte nám</b>. Otvorí sa vaša e-mailová aplikácia s našou adresou a verziou aplikácie.</p>
+</div>
+<p>Aby sme vám mohli pomôcť, napíšte nám:</p>
+<ul>
+<li>či používate iPhone, alebo telefón s Androidom;</li>
+<li>akú máte verziu aplikácie; nájdete ju v <b>Nastavenia &gt; O aplikácii Featherow</b>;</li>
+<li>čo ste práve robili a čo sa stalo;</li>
+<li>ak ide o nákup, číslo objednávky z potvrdenia z App Store alebo Google Play.</li>
+</ul>
+<p>Chýba nejaká zostava, alebo nesedí číslo? Napíšte nám vzdialenosť, počet šípov v sade, počet sád a terč a tiež to, kde sa tá zostava takto strieľa.</p>
+</section>
+
+<section aria-labelledby="restore">
+<h2 id="restore">Obnovenie nákupov</h2>
+<p>Aplikácia nemá účty. Featherow Pro a „Odstrániť reklamy“ patria k účtu v App Store alebo Google Play, na ktorom boli kúpené. Po novej inštalácii aplikácie alebo po výmene telefónu sa v telefóne prihláste do toho istého účtu a potom:</p>
+<ol>
+<li>Otvorte aplikáciu a klepnite na <b>Nastavenia</b>.</li>
+<li>Klepnite na <b>Obnoviť nákupy</b>.</li>
+</ol>
+<p>Rovnaké tlačidlo s názvom <b>Obnoviť</b> má aj obrazovka Featherow Pro. Nákupy sa nedajú preniesť z jedného obchodu do druhého: čo bolo kúpené na iPhone, nedá sa obnoviť na telefóne s Androidom a naopak.</p>
+<p>Ak aplikácia hlási, že nijaký nákup nie je, skontrolujte, či je telefón pripojený na internet a či ide o ten istý účet, na ktorom sa nakupovalo. Ak to nepomôže, napíšte nám a uveďte číslo objednávky z potvrdenia.</p>
+</section>
+
+<section aria-labelledby="subscription">
+<h2 id="subscription">Správa a zrušenie predplatného Featherow Pro</h2>
+<p>Predplatné účtuje a spravuje Apple alebo Google. To svoje môžete kedykoľvek zmeniť alebo zrušiť.</p>
+
+<h3>Z aplikácie</h3>
+<p>S aktívnym predplatným klepnite na <b>Nastavenia</b>, potom na <b>Featherow Pro</b> a potom na <b>Spravovať predplatné</b>. Otvoria sa vaše predplatné v App Store alebo Google Play.</p>
+
+<h3>Na iPhone</h3>
+<ol>
+<li>Otvorte na iPhone <b>Nastavenia</b> a klepnite na svoje meno.</li>
+<li>Klepnite na <b>Predplatné</b>.</li>
+<li>Klepnite na Featherow Pro a potom na <b>Zrušiť predplatné</b>.</li>
+</ol>
+<p>Môžete tiež prejsť rovno na <a href="https://apps.apple.com/account/subscriptions">svoje predplatné v App Store</a>.</p>
+
+<h3>Na telefóne s Androidom</h3>
+<ol>
+<li>Otvorte <b>Obchod Google Play</b>.</li>
+<li>Klepnite na ikonu profilu, potom na <b>Platby a odbery</b> a na <b>Odbery</b>.</li>
+<li>Vyberte Featherow Pro a klepnite na <b>Zrušiť odber</b>.</li>
+</ol>
+<p>Môžete tiež prejsť rovno na <a href="https://play.google.com/store/account/subscriptions">svoje odbery v Google Play</a>.</p>
+
+<h3>Dobré vedieť</h3>
+<ul>
+<li>Aby ste neplatili ďalšie obdobie, zrušte predplatné pred koncom toho súčasného: v App Store aspoň 24 hodín vopred, v Google Play kedykoľvek pred obnovením. To isté platí pre skúšobné obdobie zadarmo pri ročnom pláne.</li>
+<li>Odinštalovaním aplikácie sa predplatné nezruší.</li>
+<li>Po zrušení Pro funguje do konca zaplateného alebo skúšobného obdobia.</li>
+<li>„Odstrániť reklamy“ je jednorazová platba, nie predplatné: niet čo rušiť.</li>
+<li>Platby, vrátenie peňazí a tam, kde to zákon ustanovuje, aj právo na odstúpenie od zmluvy vybavujú Apple a Google podľa vlastných pravidiel. Pri App Store podajte žiadosť na <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. Pri Google Play si pozrite <a href="https://support.google.com/googleplay/answer/2479637?hl=sk">stránku pomocníka o vrátení peňazí</a>. Viac o tom nájdete v <a href="terms-of-use.html#withdrawal">podmienkach používania</a>.</li>
+</ul>
+</section>
+
+<section aria-labelledby="plans">
+<h2 id="plans">Čo je zadarmo a čo pridáva Pro</h2>
+<p>Zadarmo môžete zapisovať každú zostavu, na terči alebo na klávesnici, vytvárať vlastné zostavy, nastavovať si ciele, písať poznámky, pridať všetky svoje luky a zapnúť pripomienky tréningu. Bezplatná verzia ukazuje v denníku, v grafe a v priemeroch posledných 10 zostáv, uchováva 3 značky na zameriavači a zobrazuje reklamy Google AdMob. Staršie zostavy sa nikdy nemažú: zostávajú vo vašom telefóne.</p>
+<ul>
+<li><b>Featherow Pro</b> je mesačné alebo ročné predplatné. Otvára všetky zostavy od prvej, všetky značky na zameriavači s odhadom medzi dvoma značkami, úrovne pre každú zostavu a každý luk a bodovačku v PDF a k tomu odstráni reklamy. Ročný plán zahŕňa 7 dní zadarmo pre nových predplatiteľov, ak to obchod umožňuje.</li>
+<li><b>Odstrániť reklamy</b> je jednorazová platba, ktorá odstráni reklamy a nič iné.</li>
+</ul>
+<p>App Store alebo Google Play ukáže cenu ešte pred potvrdením. Plány zobrazíte klepnutím na <b>Nastavenia</b> a potom na <b>Featherow Pro</b>.</p>
+</section>
+
+<section aria-labelledby="questions">
+<h2 id="questions">Časté otázky</h2>
+<h3>Ako zapíšem šíp?</h3>
+<p>Klepnite na terč tam, kam šíp dopadol. Kým držíte prst na displeji, lupa ukazuje presné miesto a hodnotu. Môžete tiež klepnúť na <b>Použiť klávesnicu</b> a zadať hodnoty. Keď sa pomýlite, klepnite na <b>Vrátiť späť</b> alebo na hodnotu šípu a zmeňte ju.</p>
+<h3>Čo sa stane, keď zavriem aplikáciu uprostred zostavy?</h3>
+<p>Nič sa nestratí. Každý šíp sa uloží hneď po zadaní a zostava na vás počká na karte <b>Streľba</b>.</p>
+<h3>Moja zostava v zozname nie je. Čo s tým?</h3>
+<p>Na karte <b>Streľba</b> klepnite na <b>Zmeniť zostavu</b> a potom na <b>Vytvoriť vlastnú zostavu</b>. Zadajte vzdialenosť, šípy, sady a terč a zostava pribudne do vášho zoznamu.</p>
+<h3>Ako sa počíta šíp, ktorý sa dotýka čiary?</h3>
+<p>Dostane vyššiu hodnotu. Terč berie do úvahy priemer šípov vášho luku, ktorý nastavíte v <b>Nastavenia &gt; Luky</b>. Ak sa u vás v klube alebo na pretekoch rozhodlo inak, zmeňte hodnotu šípu.</p>
+<h3>Ako zmením svoju voľbu týkajúcu sa reklám?</h3>
+<p>V Európskom hospodárskom priestore, v Spojenom kráľovstve a vo Švajčiarsku sa vás na to pýta okno od Googlu. Ak chcete odpoveď zmeniť, klepnite na <b>Nastavenia</b> a na <b>Súkromie v reklamách</b>. Položka sa zobrazí, ak je tam, kde bývate, z čoho vyberať. Na Androide môžete v ktorejkoľvek krajine aj vymazať reklamný identifikátor v nastaveniach telefónu. Na iPhone nie sú reklamy nikdy personalizované. Podrobnosti vysvetľujú <a href="privacy-policy.html#choices">zásady ochrany súkromia</a>.</p>
+</section>
+
+<section aria-labelledby="rounds">
+<h2 id="rounds">Zostavy a úrovne</h2>
+<p>Formáty zostáv sú fakty: šípy, sady, vzdialenosť, terč a maximálny počet bodov. Overili sme ich podľa platných pravidiel a názvy, opisy aj kresby sú naše. Úrovne sú tiež naše: každá je podielom z maximálneho počtu bodov zostavy.</p>
+<p><b>Nezávislá aplikácia. Nie je spojená so žiadnym lukostreleckým zväzom ani podujatím a žiadny ju nesponzoruje ani neodporúča. Názvy patria svojim vlastníkom. Úrovne sú osobné odhady, nie oficiálne výsledky.</b></p>
+</section>
+
+<section aria-labelledby="data">
+<h2 id="data">Vaše údaje</h2>
+<ul>
+<li>Vaše zostavy, luky, značky na zameriavači a nastavenia sú uložené len vo vašom telefóne a v jeho zálohe. Nemôžeme ich vidieť ani obnoviť.</li>
+<li>Zapisovanie bodov funguje bez internetu. Aplikácia sa pripája na internet, aby zobrazila reklamy, overila nákupy a otvorila odkazy.</li>
+<li><a href="privacy-policy.html">Zásady ochrany súkromia</a> vysvetľujú, čo dostávajú Google a RevenueCat a ako uplatniť svoje práva.</li>
+</ul>
+</section>
+
+<section aria-labelledby="publisher">
+<h2 id="publisher">Vydavateľ</h2>
+<address>
+<b>DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</b><br>
+Estr. João Ducim 12, Jardim Jamaica<br>
+Santo André – SP, 09185-000<br>
+Brazília<br>
+E-mail: <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a>
+</address>
+</section>
+</main>
+
+<footer>
+<nav class="linguas" aria-label="Jazyk">
+<p><a href="../index.html" lang="en" hreflang="en">English</a>
+<a href="../de/index.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/index.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/index.html" lang="fr" hreflang="fr">Français</a>
+<a href="../it/index.html" lang="it" hreflang="it">Italiano</a>
+<a href="../nl/index.html" lang="nl" hreflang="nl">Nederlands</a>
+<a href="../pt/index.html" lang="pt" hreflang="pt">Português</a>
+<a href="../da/index.html" lang="da" hreflang="da">Dansk</a>
+<a href="../nb/index.html" lang="nb" hreflang="nb">Norsk</a>
+<a href="../sv/index.html" lang="sv" hreflang="sv">Svenska</a>
+<a href="../fi/index.html" lang="fi" hreflang="fi">Suomi</a>
+<a href="../pl/index.html" lang="pl" hreflang="pl">Polski</a>
+<a href="../cs/index.html" lang="cs" hreflang="cs">Čeština</a>
+<b lang="sk">Slovenčina</b>
+<a href="../hu/index.html" lang="hu" hreflang="hu">Magyar</a>
+<a href="../ro/index.html" lang="ro" hreflang="ro">Română</a>
+<a href="../ja/index.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ko/index.html" lang="ko" hreflang="ko">한국어</a></p>
+</nav>
+<p><a href="index.html">Podpora</a> <a href="privacy-policy.html">Zásady ochrany súkromia</a> <a href="terms-of-use.html">Podmienky používania</a> <a href="https://dakasa-app-store.github.io/">Web vydavateľa</a></p>
+<p>© 2026 DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</p>
+</footer>
+</body>
+</html>

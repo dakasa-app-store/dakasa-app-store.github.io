@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Súgó: Íjászat: Featherow iPhone-ra és Androidra. Írj nekünk, állítsd vissza a vásárlásaidat, kezeld vagy mondd le a Featherow Prót, és nézd meg, hogyan működnek a körök és a szintek.">
+<title>Súgó – Íjászat: Featherow</title>
+<meta name="theme-color" content="#F1F3F6">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDI0IDEwMjQiPjxyZWN0IHdpZHRoPSIxMDI0IiBoZWlnaHQ9IjEwMjQiIHJ4PSIyMjAiIGZpbGw9IiMxNjE4MUQiLz48cGF0aCBkPSJNNDc5LjE1IDUyNC42NEw1NDQuODUgNDU4LjkzTDI5Mi4xNCAzOTUuNzVMMjI2LjQ0IDQ2MS40NloiIGZpbGw9IiNGRkM2MjkiLz48cGF0aCBkPSJNNDk5LjM2IDU0NC44NUw1NjUuMDcgNDc5LjE1TDYyOC4yNSA3MzEuODZMNTYyLjU0IDc5Ny41NloiIGZpbGw9IiNGRkM2MjkiLz48cGF0aCBkPSJNNTYwLjAxIDQ0My43N0w2MjUuNzIgMzc4LjA2TDQyNy42IDMyOC41M0wzNjEuODkgMzk0LjI0WiIgZmlsbD0iI0RCMzEyNyIvPjxwYXRoIGQ9Ik01ODAuMjMgNDYzLjk5TDY0NS45NCAzOTguMjhMNjk1LjQ3IDU5Ni40TDYyOS43NiA2NjIuMTFaIiBmaWxsPSIjREIzMTI3Ii8+PHBhdGggZD0iTTY0MC44OCAzNjIuOUw3MDYuNTkgMjk3LjJMNTY3LjA5IDI2Mi4zMkw1MDEuMzkgMzI4LjAzWiIgZmlsbD0iIzQ1QjRFRSIvPjxwYXRoIGQ9Ik02NjEuMSAzODMuMTJMNzI2LjggMzE3LjQxTDc2MS42OCA0NTYuOTFMNjk1Ljk3IDUyMi42MVoiIGZpbGw9IiM0NUI0RUUiLz48L3N2Zz4=">
+<style>
+/* Archery Score Log: Featherow: colors of the design (src/cores.ts): paper, carbon and a darker blue for links. */
+:root {
+  color-scheme: light;
+  --fundo: #F1F3F6;
+  --fundo-marca: #FFFFFF;
+  --cartao: #FFFFFF;
+  --borda: #DCE0E6;
+  --texto: #16181D;
+  --texto-2: #4E5561;
+  --link: #1B5FA8;
+  --marcador: #7C8491;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; background: var(--fundo); color: var(--texto); font: 1.0625rem/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; overflow-wrap: break-word; }
+.marca { border-bottom: 1px solid var(--borda); background: var(--fundo-marca); }
+.marca a { display: flex; align-items: center; gap: .75rem; max-width: 44rem; margin: 0 auto; padding: .875rem 1.25rem; color: var(--texto); text-decoration: none; font-weight: 600; letter-spacing: .01em; }
+.marca a:hover span, .marca a:focus-visible span { text-decoration: underline; text-underline-offset: 3px; }
+.icone { display: block; flex: none; width: 40px; height: 40px; border-radius: 9px; box-shadow: 0 0 0 1px var(--borda); }
+.icone-grande { display: block; width: 88px; height: 88px; border-radius: 20px; box-shadow: 0 0 0 1px var(--borda); margin: 2rem 0 0; }
+header, main, footer { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
+main header { padding: 0; }
+h1 { font-size: 1.875rem; line-height: 1.2; margin: 1.75rem 0 .75rem; letter-spacing: -.01em; }
+h2 { font-size: 1.3rem; line-height: 1.3; margin: 2.5rem 0 .75rem; padding-top: 1.25rem; border-top: 1px solid var(--borda); }
+h3 { font-size: 1.05rem; line-height: 1.4; margin: 1.5rem 0 .4rem; }
+p, ul, ol { margin: 0 0 1rem; }
+ul, ol { padding-left: 1.4rem; }
+li { margin: 0 0 .5rem; }
+li::marker { color: var(--marcador); }
+a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 3px; overflow-wrap: anywhere; }
+a:hover, a:focus-visible { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; border-radius: 2px; }
+b, strong { font-weight: 600; color: var(--texto); }
+sup { line-height: 0; }
+.lead { font-size: 1.15rem; }
+.muted, .meta { color: var(--texto-2); }
+.card, nav.toc, address { background: var(--cartao); border: 1px solid var(--borda); border-radius: 12px; padding: 1rem 1.25rem; margin: 0 0 1rem; font-style: normal; }
+.card > :last-child, nav.toc > :last-child, address > :last-child { margin-bottom: 0; }
+nav.toc { margin: 1.5rem 0; }
+nav.toc h2 { margin: 0 0 .5rem; padding: 0; border: 0; font-size: 1rem; }
+nav.toc ol { margin: 0; padding-left: 1.25rem; }
+nav.toc li { margin: 0 0 .25rem; }
+footer { margin-top: 2.5rem; padding-top: 1rem; padding-bottom: 2.5rem; border-top: 1px solid var(--borda); color: var(--texto-2); font-size: .95rem; }
+footer a { margin-right: 1rem; }
+.linguas b { margin-right: 1rem; }
+</style>
+</head>
+<body>
+<div class="marca"><a href="index.html"><svg class="icone" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><rect width="1024" height="1024" fill="#16181D"/><path d="M479.15 524.64L544.85 458.93L292.14 395.75L226.44 461.46Z" fill="#FFC629"/><path d="M499.36 544.85L565.07 479.15L628.25 731.86L562.54 797.56Z" fill="#FFC629"/><path d="M560.01 443.77L625.72 378.06L427.6 328.53L361.89 394.24Z" fill="#DB3127"/><path d="M580.23 463.99L645.94 398.28L695.47 596.4L629.76 662.11Z" fill="#DB3127"/><path d="M640.88 362.9L706.59 297.2L567.09 262.32L501.39 328.03Z" fill="#45B4EE"/><path d="M661.1 383.12L726.8 317.41L761.68 456.91L695.97 522.61Z" fill="#45B4EE"/></svg><span>Íjászat: Featherow</span></a></div>
+<header>
+<svg class="icone-grande" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><rect width="1024" height="1024" fill="#16181D"/><path d="M479.15 524.64L544.85 458.93L292.14 395.75L226.44 461.46Z" fill="#FFC629"/><path d="M499.36 544.85L565.07 479.15L628.25 731.86L562.54 797.56Z" fill="#FFC629"/><path d="M560.01 443.77L625.72 378.06L427.6 328.53L361.89 394.24Z" fill="#DB3127"/><path d="M580.23 463.99L645.94 398.28L695.47 596.4L629.76 662.11Z" fill="#DB3127"/><path d="M640.88 362.9L706.59 297.2L567.09 262.32L501.39 328.03Z" fill="#45B4EE"/><path d="M661.1 383.12L726.8 317.41L761.68 456.91L695.97 522.61Z" fill="#45B4EE"/></svg>
+<h1>Súgó: Íjászat: Featherow</h1>
+<p class="lead">Íjásznapló, amely a lőlappal nyílik: koppints oda, ahová a nyilak mentek, tartsd meg az irányzékállásaidat, és nézd, ahogy az átlagod emelkedik.</p>
+<p class="muted">Az Íjászat: Featherow alkalmazás iPhone-ra és Androidra. Az App Store-ban és a Google Playen érhető el azokban az országokban, ahol az adott áruház kínálja. A telefonon Featherow néven látod. Kiadója a DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA.</p>
+</header>
+
+<main>
+<section aria-labelledby="help">
+<h2 id="help">Írj nekünk</h2>
+<div class="card">
+<p>E-mail-címünk: <a href="mailto:suporte@dakasa.me?subject=Featherow">suporte@dakasa.me</a>.</p>
+<p>Az alkalmazásban koppints a <b>Beállítások</b>, majd az <b>Írj nekünk</b> pontra. Megnyílik a leveleződ, benne a címünkkel és az alkalmazás verziójával.</p>
+</div>
+<p>Hogy segíteni tudjunk, írd meg:</p>
+<ul>
+<li>iPhone-od vagy androidos telefonod van;</li>
+<li>az alkalmazás verzióját, amelyet itt találsz: <b>Beállítások &gt; Névjegy: Featherow</b>;</li>
+<li>mit csináltál, és mi történt;</li>
+<li>vásárlással kapcsolatban a rendelésszámot az App Store vagy a Google Play nyugtájáról.</li>
+</ul>
+<p>Hiányzik egy kör, vagy rossz egy szám? Írd meg a távolságot, a sorozatonkénti nyilak számát, a sorozatok számát és a lőlapot, valamint hogy hol lövik így.</p>
+</section>
+
+<section aria-labelledby="restore">
+<h2 id="restore">Vásárlások visszaállítása</h2>
+<p>Az alkalmazásban nincsenek fiókok. A Featherow Pro és a „Reklámmentesítés” ahhoz az App Store- vagy Google Play-fiókhoz tartozik, amellyel megvetted. Ha újratelepítetted az alkalmazást, vagy telefont cseréltél, jelentkezz be a telefonon ugyanebbe a fiókba, és tedd a következőt:</p>
+<ol>
+<li>Nyisd meg az alkalmazást, és koppints a <b>Beállítások</b> pontra.</li>
+<li>Koppints a <b>Vásárlások visszaállítása</b> gombra.</li>
+</ol>
+<p>A Featherow Pro képernyőjén ugyanez a gomb <b>Visszaállítás</b> néven szerepel. A vásárlások nem vihetők át egyik áruházból a másikba: amit iPhone-on vettél, nem állítható vissza androidos telefonon, és fordítva sem.</p>
+<p>Ha az alkalmazás szerint nincs vásárlás, ellenőrizd, hogy a telefon csatlakozik-e az internethez, és ugyanazt a fiókot használod-e, amellyel fizettél. Ha a visszaállítás továbbra sem sikerül, írj nekünk, és küldd el a nyugtán szereplő rendelésszámot.</p>
+</section>
+
+<section aria-labelledby="subscription">
+<h2 id="subscription">A Featherow Pro kezelése és lemondása</h2>
+<p>Az előfizetéseket az Apple vagy a Google számlázza és kezeli. A sajátodat bármikor módosíthatod vagy lemondhatod.</p>
+
+<h3>Az alkalmazásból</h3>
+<p>Aktív előfizetésnél koppints a <b>Beállítások</b>, majd a <b>Featherow Pro</b>, végül az <b>Előfizetés kezelése</b> pontra. Megnyílnak az App Store vagy a Google Play előfizetései.</p>
+
+<h3>iPhone-on</h3>
+<ol>
+<li>Nyisd meg az iPhone <b>Beállítások</b> appját, és koppints a nevedre.</li>
+<li>Koppints az <b>Előfizetések</b> pontra.</li>
+<li>Koppints a Featherow Pro elemre, majd az <b>Előfizetés lemondása</b> gombra.</li>
+</ol>
+<p>Közvetlenül is megnyithatod az <a href="https://apps.apple.com/account/subscriptions">App Store-előfizetéseidet</a>.</p>
+
+<h3>Androidos telefonon</h3>
+<ol>
+<li>Nyisd meg a <b>Google Play Áruházat</b>.</li>
+<li>Koppints a profilikonra, majd a <b>Fizetések és előfizetések</b> és az <b>Előfizetések</b> pontra.</li>
+<li>Válaszd a Featherow Prót, és koppints az <b>Előfizetés lemondása</b> gombra.</li>
+</ol>
+<p>Közvetlenül is megnyithatod a <a href="https://play.google.com/store/account/subscriptions">Google Play-előfizetéseidet</a>.</p>
+
+<h3>Jó tudni</h3>
+<ul>
+<li>Hogy a következő időszakért ne terheljenek meg, a jelenlegi vége előtt mondd le: az App Store-ban legalább 24 órával előtte, a Google Playen a megújulás előtt bármikor. Ugyanez vonatkozik az éves csomag ingyenes próbaidejére is.</li>
+<li>Az alkalmazás törlése nem mondja le az előfizetést.</li>
+<li>Lemondás után a Pro a már kifizetett időszak vagy a próbaidő végéig aktív marad.</li>
+<li>A „Reklámmentesítés” egyszeri vásárlás, nem előfizetés: nincs mit lemondani.</li>
+<li>A fizetést, a visszatérítést és, ahol a törvény biztosítja, az elállási jogot az Apple és a Google kezeli a saját szabályai szerint. Az App Store-ban a kérelem a <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a> oldalon adható be. A Google Playről lásd a <a href="https://support.google.com/googleplay/answer/2479637?hl=hu">visszatérítésekről szóló súgóoldalt</a>. A részleteket a <a href="terms-of-use.html#withdrawal">használati feltételek</a> írják le.</li>
+</ul>
+</section>
+
+<section aria-labelledby="plans">
+<h2 id="plans">Mi ingyenes, és mit ad a Pro</h2>
+<p>Ingyen minden kört pontozhatsz a lőlapon vagy a gombokkal, létrehozhatsz saját köröket, célokat tűzhetsz ki, jegyzetelhetsz, hozzáadhatod az összes íjadat, és bekapcsolhatod az edzésemlékeztetőket. Az ingyenes változat a naplóban, a grafikonon és az átlagokban az utolsó 10 kört mutatja, 3 irányzékállást őriz meg, és a Google AdMob reklámjait jeleníti meg. A régebbi körök soha nem törlődnek: a telefonodon maradnak.</p>
+<ul>
+<li>A <b>Featherow Pro</b> havi vagy éves előfizetés. Megnyit minden kört az elsőtől, az összes irányzékállásodat becsléssel két állás között, a szinteket minden körhöz és íjhoz, valamint a PDF beírólapot, és eltünteti a reklámokat. Az éves csomaghoz első előfizetőknek 7 nap ingyen jár, ha az áruház engedi.</li>
+<li>A <b>Reklámmentesítés</b> egyszeri díj, amely a reklámokat eltávolítja, és semmi mást.</li>
+</ul>
+<p>Az árat az App Store vagy a Google Play mutatja, mielőtt jóváhagyod. A csomagokat a <b>Beállítások</b>, majd a <b>Featherow Pro</b> pontnál láthatod.</p>
+</section>
+
+<section aria-labelledby="questions">
+<h2 id="questions">Gyakori kérdések</h2>
+<h3>Hogyan írom be a nyilat?</h3>
+<p>Koppints a lőlapon oda, ahová a nyíl ment. Amíg az ujjad a képernyőn van, egy nagyító mutatja a pontos helyet és az értéket. A <b>Gombok</b> pontra koppintva az értékeket be is írhatod. Ha elrontod, koppints a <b>Visszavonás</b> gombra, vagy koppints egy nyíl értékére, és javítsd ki.</p>
+<h3>Mi történik, ha kör közben bezárom az alkalmazást?</h3>
+<p>Semmi nem vész el. Minden nyíl azonnal mentődik, amint beírod, és a kör a <b>Lövés</b> fülön vár.</p>
+<h3>A köröm nincs a listában. Mit tegyek?</h3>
+<p>A <b>Lövés</b> fülön koppints a <b>Másik kör</b>, majd a <b>Saját kör létrehozása</b> pontra. Add meg a távolságot, a nyilakat, a sorozatokat és a lőlapot, és a kör bekerül a listádba.</p>
+<h3>Hogyan pontozódik a vonalat érintő nyíl?</h3>
+<p>A magasabb gyűrűt kapja. A lőlap az íjad vesszőátmérőjét használja, amelyet a <b>Beállítások &gt; Íjak</b> alatt adsz meg. Ha az egyesületed vagy egy verseny másképp dönt, javítsd ki a nyíl értékét.</p>
+<h3>Hogyan módosíthatom a hirdetési döntéseimet?</h3>
+<p>Az Európai Gazdasági Térségben, az Egyesült Királyságban és Svájcban a Google üzenete kérdez rá. A módosításhoz koppints a <b>Beállítások</b>, majd a <b>Hirdetési adatvédelem</b> pontra. Ez akkor látszik, ha a lakóhelyeden van miben dönteni. Androidon emellett bármely országban törölheted a hirdetésazonosítót a telefon beállításaiban. iPhone-on a reklámok soha nem személyre szabottak. A részleteket az <a href="privacy-policy.html#choices">adatvédelmi tájékoztató</a> írja le.</p>
+</section>
+
+<section aria-labelledby="rounds">
+<h2 id="rounds">Körök és szintek</h2>
+<p>A körök formátumai tények: nyilak, sorozatok, távolság, lőlap és maximum. Az érvényes szabályok alapján ellenőriztük őket, a nevek, a leírások és a rajzok a sajátjaink. A szintek is a sajátjaink: mindegyik a kör maximumának egy hányada.</p>
+<p><b>Független alkalmazás. Nem kapcsolódik semmilyen íjászszövetséghez vagy eseményhez, és azok nem támogatják és nem ajánlják. A nevek a tulajdonosaikéi. A szintek személyes becslések, nem hivatalos eredmények.</b></p>
+</section>
+
+<section aria-labelledby="data">
+<h2 id="data">Az adataid</h2>
+<ul>
+<li>A köreid, íjaid, irányzékállásaid és beállításaid csak a telefonodon és annak biztonsági mentésében vannak. Nem látjuk őket, és visszaállítani sem tudjuk.</li>
+<li>A pontozás internet nélkül is működik. Az alkalmazás a reklámokhoz, a vásárlások ellenőrzéséhez és a linkek megnyitásához használja az internetet.</li>
+<li>Az <a href="privacy-policy.html">adatvédelmi tájékoztató</a> leírja, mit kap a Google és a RevenueCat, és hogyan élhetsz a jogaiddal.</li>
+</ul>
+</section>
+
+<section aria-labelledby="publisher">
+<h2 id="publisher">Kiadó</h2>
+<address>
+<b>DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</b><br>
+Estr. João Ducim 12, Jardim Jamaica<br>
+Santo André – SP, 09185-000<br>
+Brazília<br>
+E-mail: <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a>
+</address>
+</section>
+</main>
+
+<footer>
+<nav class="linguas" aria-label="Language">
+<p><a href="../index.html" lang="en" hreflang="en">English</a>
+<a href="../de/index.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/index.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/index.html" lang="fr" hreflang="fr">Français</a>
+<a href="../it/index.html" lang="it" hreflang="it">Italiano</a>
+<a href="../nl/index.html" lang="nl" hreflang="nl">Nederlands</a>
+<a href="../pt/index.html" lang="pt" hreflang="pt">Português</a>
+<a href="../da/index.html" lang="da" hreflang="da">Dansk</a>
+<a href="../nb/index.html" lang="nb" hreflang="nb">Norsk</a>
+<a href="../sv/index.html" lang="sv" hreflang="sv">Svenska</a>
+<a href="../fi/index.html" lang="fi" hreflang="fi">Suomi</a>
+<a href="../pl/index.html" lang="pl" hreflang="pl">Polski</a>
+<a href="../cs/index.html" lang="cs" hreflang="cs">Čeština</a>
+<a href="../sk/index.html" lang="sk" hreflang="sk">Slovenčina</a>
+<b lang="hu">Magyar</b>
+<a href="../ro/index.html" lang="ro" hreflang="ro">Română</a>
+<a href="../ja/index.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ko/index.html" lang="ko" hreflang="ko">한국어</a></p>
+</nav>
+<p><a href="index.html">Súgó</a> <a href="privacy-policy.html">Adatvédelmi tájékoztató</a> <a href="terms-of-use.html">Használati feltételek</a> <a href="https://dakasa-app-store.github.io/">A kiadó weboldala</a></p>
+<p>© 2026 DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</p>
+</footer>
+</body>
+</html>

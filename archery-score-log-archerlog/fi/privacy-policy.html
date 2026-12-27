@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Tietosuojaseloste: Jousiammunta: Featherow iOS:lle ja Androidille, julkaisija DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA.">
+<title>Tietosuojaseloste – Jousiammunta: Featherow</title>
+<meta name="theme-color" content="#F1F3F6">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDI0IDEwMjQiPjxyZWN0IHdpZHRoPSIxMDI0IiBoZWlnaHQ9IjEwMjQiIHJ4PSIyMjAiIGZpbGw9IiMxNjE4MUQiLz48cGF0aCBkPSJNNDc5LjE1IDUyNC42NEw1NDQuODUgNDU4LjkzTDI5Mi4xNCAzOTUuNzVMMjI2LjQ0IDQ2MS40NloiIGZpbGw9IiNGRkM2MjkiLz48cGF0aCBkPSJNNDk5LjM2IDU0NC44NUw1NjUuMDcgNDc5LjE1TDYyOC4yNSA3MzEuODZMNTYyLjU0IDc5Ny41NloiIGZpbGw9IiNGRkM2MjkiLz48cGF0aCBkPSJNNTYwLjAxIDQ0My43N0w2MjUuNzIgMzc4LjA2TDQyNy42IDMyOC41M0wzNjEuODkgMzk0LjI0WiIgZmlsbD0iI0RCMzEyNyIvPjxwYXRoIGQ9Ik01ODAuMjMgNDYzLjk5TDY0NS45NCAzOTguMjhMNjk1LjQ3IDU5Ni40TDYyOS43NiA2NjIuMTFaIiBmaWxsPSIjREIzMTI3Ii8+PHBhdGggZD0iTTY0MC44OCAzNjIuOUw3MDYuNTkgMjk3LjJMNTY3LjA5IDI2Mi4zMkw1MDEuMzkgMzI4LjAzWiIgZmlsbD0iIzQ1QjRFRSIvPjxwYXRoIGQ9Ik02NjEuMSAzODMuMTJMNzI2LjggMzE3LjQxTDc2MS42OCA0NTYuOTFMNjk1Ljk3IDUyMi42MVoiIGZpbGw9IiM0NUI0RUUiLz48L3N2Zz4=">
+<style>
+/* Archery Score Log: Featherow: colors of the design (src/cores.ts): paper, carbon and a darker blue for links. */
+:root {
+  color-scheme: light;
+  --fundo: #F1F3F6;
+  --fundo-marca: #FFFFFF;
+  --cartao: #FFFFFF;
+  --borda: #DCE0E6;
+  --texto: #16181D;
+  --texto-2: #4E5561;
+  --link: #1B5FA8;
+  --marcador: #7C8491;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; background: var(--fundo); color: var(--texto); font: 1.0625rem/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; overflow-wrap: break-word; }
+.marca { border-bottom: 1px solid var(--borda); background: var(--fundo-marca); }
+.marca a { display: flex; align-items: center; gap: .75rem; max-width: 44rem; margin: 0 auto; padding: .875rem 1.25rem; color: var(--texto); text-decoration: none; font-weight: 600; letter-spacing: .01em; }
+.marca a:hover span, .marca a:focus-visible span { text-decoration: underline; text-underline-offset: 3px; }
+.icone { display: block; flex: none; width: 40px; height: 40px; border-radius: 9px; box-shadow: 0 0 0 1px var(--borda); }
+.icone-grande { display: block; width: 88px; height: 88px; border-radius: 20px; box-shadow: 0 0 0 1px var(--borda); margin: 2rem 0 0; }
+header, main, footer { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
+main header { padding: 0; }
+h1 { font-size: 1.875rem; line-height: 1.2; margin: 1.75rem 0 .75rem; letter-spacing: -.01em; }
+h2 { font-size: 1.3rem; line-height: 1.3; margin: 2.5rem 0 .75rem; padding-top: 1.25rem; border-top: 1px solid var(--borda); }
+h3 { font-size: 1.05rem; line-height: 1.4; margin: 1.5rem 0 .4rem; }
+p, ul, ol { margin: 0 0 1rem; }
+ul, ol { padding-left: 1.4rem; }
+li { margin: 0 0 .5rem; }
+li::marker { color: var(--marcador); }
+a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 3px; overflow-wrap: anywhere; }
+a:hover, a:focus-visible { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; border-radius: 2px; }
+b, strong { font-weight: 600; color: var(--texto); }
+sup { line-height: 0; }
+.lead { font-size: 1.15rem; }
+.muted, .meta { color: var(--texto-2); }
+.card, nav.toc, address { background: var(--cartao); border: 1px solid var(--borda); border-radius: 12px; padding: 1rem 1.25rem; margin: 0 0 1rem; font-style: normal; }
+.card > :last-child, nav.toc > :last-child, address > :last-child { margin-bottom: 0; }
+nav.toc { margin: 1.5rem 0; }
+nav.toc h2 { margin: 0 0 .5rem; padding: 0; border: 0; font-size: 1rem; }
+nav.toc ol { margin: 0; padding-left: 1.25rem; }
+nav.toc li { margin: 0 0 .25rem; }
+footer { margin-top: 2.5rem; padding-top: 1rem; padding-bottom: 2.5rem; border-top: 1px solid var(--borda); color: var(--texto-2); font-size: .95rem; }
+footer a { margin-right: 1rem; }
+.linguas b { margin-right: 1rem; }
+</style>
+</head>
+<body>
+<div class="marca"><a href="index.html"><svg class="icone" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><rect width="1024" height="1024" fill="#16181D"/><path d="M479.15 524.64L544.85 458.93L292.14 395.75L226.44 461.46Z" fill="#FFC629"/><path d="M499.36 544.85L565.07 479.15L628.25 731.86L562.54 797.56Z" fill="#FFC629"/><path d="M560.01 443.77L625.72 378.06L427.6 328.53L361.89 394.24Z" fill="#DB3127"/><path d="M580.23 463.99L645.94 398.28L695.47 596.4L629.76 662.11Z" fill="#DB3127"/><path d="M640.88 362.9L706.59 297.2L567.09 262.32L501.39 328.03Z" fill="#45B4EE"/><path d="M661.1 383.12L726.8 317.41L761.68 456.91L695.97 522.61Z" fill="#45B4EE"/></svg><span>Jousiammunta: Featherow</span></a></div>
+<main>
+<header>
+<h1>Tietosuojaseloste: Jousiammunta: Featherow</h1>
+<p class="meta"><strong>Voimassa alkaen:</strong> 25. joulukuuta 2026</p>
+</header>
+
+<p>Tässä selosteessa kerrotaan, miten iOS- ja Android-sovellus Jousiammunta: Featherow (”sovellus”), jonka nimi puhelimessa on Featherow, käsittelee tietoja. Sitä tarjoaa App Storessa ja Google Playssa, niissä maissa, joissa kumpikin kauppa sitä tarjoaa, DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA, brasilialainen rajavastuuyhtiö (”me”).</p>
+
+<nav class="toc" aria-labelledby="toc">
+<h2 id="toc">Sisällys</h2>
+<ol>
+<li><a href="#summary">Tiivistelmä</a></li>
+<li><a href="#phone">Mitä puhelimeesi tallennetaan</a></li>
+<li><a href="#collection">Mitä keräämme</a></li>
+<li><a href="#admob">Google AdMobin mainokset</a></li>
+<li><a href="#purchases">Ostot</a></li>
+<li><a href="#choices">Suostumus ja mainosvalinnat</a></li>
+<li><a href="#children">Lapset</a></li>
+<li><a href="#keeping">Säilytys ja poistaminen</a></li>
+<li><a href="#gdpr">Oikeutesi ja tietosuoja</a></li>
+<li><a href="#security">Tietoturva</a></li>
+<li><a href="#changes">Selosteen muutokset</a></li>
+<li><a href="#contact">Yhteystiedot</a></li>
+</ol>
+</nav>
+
+<section id="summary">
+<h2>Tiivistelmä</h2>
+<ul>
+<li>Sovelluksessa ei ole tilejä eikä rekisteröitymistä. Meillä ei ole sovellukselle palvelimia, emmekä koskaan saa kierroksiasi.</li>
+<li>Kierroksesi, jousesi, tähtäinlukemasi ja asetuksesi tallennetaan vain puhelimeesi.</li>
+<li>Harjoitusmuistutukset, jos otat ne käyttöön, sovellus ajastaa puhelimessasi. Emme saa mitään ilmoitustunnistetta.</li>
+<li>Emme käytä omia analytiikka- tai kaatumisraportointityökaluja.</li>
+<li>Ilmaisversio näyttää Google AdMobin mainoksia. Google kerää joitakin tietoja puhelimestasi ja siitä, miten käytät sovellusta, näyttääkseen ja mitatakseen niitä. Euroopan talousalueella, Isossa-Britanniassa ja Sveitsissä Googlen viesti pyytää lupaasi personoituihin mainoksiin ja tietojen tallentamiseen puhelimeesi. iPhonella sovellus ei seuraa sinua siinä merkityksessä, jonka Apple antaa sanalle. Featherow Pron tai ”Poista mainokset” -oston kanssa sovellus lakkaa pyytämästä mainoksia.</li>
+<li>Ostot kulkevat Applen tai Googlen kautta. Avautuessaan sovellus tarkistaa RevenueCatilta, mitä olet ostanut, käyttäen satunnaista tunnistetta, jota ei ole yhdistetty nimeesi tai tiliisi.</li>
+<li>Sinulla on asuinpaikkasi lain antamat oikeudet, kuten Euroopan talousalueella GDPR:ssä säädetyt, ja voit valittaa siellä tietosuojasta vastaavalle viranomaiselle.</li>
+</ul>
+</section>
+
+<section id="phone">
+<h2>Mitä puhelimeesi tallennetaan</h2>
+<p>Sovellus käyttää järjestelmän kullekin sovellukselle varaamaa tilaa ja tallentaa sinne:</p>
+<ul>
+<li><strong>Lokisi:</strong> kierroksesi ja niissä jokaisen nuolen arvo ja sijainti, päivämäärä, jousi ja muistiinpanosi; jousesi; tähtäinlukemasi; tavoitteesi.</li>
+<li><strong>Asetuksesi:</strong> kieli, yksiköt, miten haluat kirjata pisteet ja, jos otat muistutukset käyttöön, niiden päivät ja kellonaika. Ensimmäisellä kerralla sovellus ehdottaa kieltä ja yksiköitä puhelimen kielen ja alueen perusteella; se ei käytä sijaintiasi.</li>
+<li><strong>Kuinka usein käytät sovellusta:</strong> montako päivää olet avannut sovelluksen ja onko Pro-tarjous ja arviointipyyntö jo näytetty, jotta niitä ei toisteta.</li>
+<li><strong>Ostojesi tila:</strong> onko Pro tai ”Poista mainokset” voimassa, jotta sovellus toimii ilman verkkoa. RevenueCatin SDK tallentaa myös satunnaisen tunnisteesi ja kopion ostoistasi.</li>
+</ul>
+<p>Lukuun ottamatta sitä, mitä RevenueCatin SDK lähettää RevenueCatille (katso ”<a href="#purchases">Ostot</a>”), nämä tiedot eivät lähde puhelimestasi: emme näe niitä emmekä voi palauttaa niitä.</p>
+<p>Jos puhelimesi varmuuskopioi sovelluksensa (iCloudiin tai Google-tilillesi), varmuuskopiot voivat sisältää nämä tiedot. Apple tai Google hallinnoi niitä omien ehtojensa mukaan.</p>
+<p><strong>PDF-tuloskortti.</strong> Se luodaan puhelimessasi, ja se menee vain valitsemaasi sovellukseen, tulostimelle tai henkilölle.</p>
+<p><strong>Muistutukset.</strong> Ne ovat pois päältä, kunnes otat ne käyttöön. Ne tulevat puhelimesta itsestään, enintään kaksi viikossa, ja voit sulkea ne sovelluksessa tai puhelimen asetuksissa.</p>
+<p id="email"><strong>Kun kirjoitat meille.</strong> Jos lähetät meille sähköpostia, saamme osoitteesi ja sen, mitä kerrot. Käytämme sitä vain vastaamiseen ja säilytämme sitä enintään 24 kuukautta.</p>
+</section>
+
+<section id="collection">
+<h2>Mitä keräämme</h2>
+<p>Me itse emme saa tai tallenna sovelluksesta henkilötietoja emmekä myy tietoja rahaa vastaan. Sovelluksessa on kaksi muiden yritysten palvelua, jotka keräävät tietoja puhelimestasi: Google AdMob ja RevenueCat. Koska keruu tapahtuu sovelluksen sisällä, App Storen ja Google Playn sivut esittävät sen sovelluksen tekemänä. AdMobista saamme vain koosteraportteja, kuten näytettyjen mainosten määrän maittain, eivätkä ne yksilöi sinua.</p>
+</section>
+
+<section id="admob">
+<h2>Google AdMobin mainokset</h2>
+<p>Sovellus näyttää mainoksia Googlen Mobile Ads SDK:lla (AdMob) ja suostumusviestin Googlen User Messaging Platform (UMP) SDK:lla, joka noudattaa IAB Europen TCF-kehystä. Googlen julkaisemien tietojen mukaan SDK kerää ja lähettää Googlelle seuraavaa, kun sovellus pyytää tai näyttää mainoksen:</p>
+<ul>
+<li><strong>IP-osoitteesi,</strong> jonka avulla voidaan arvioida likimääräinen sijaintisi;</li>
+<li><strong>toimintasi sovelluksessa,</strong> kuten käynnistykset, napautukset ja katsotut mainokset;</li>
+<li><strong>diagnostiikkatiedot,</strong> kuten suorituskyky ja kaatumiset;</li>
+<li><strong>laitetunnisteet.</strong> Androidilla mainostunnus, app set -tunnus ja muut soveltuvin osin. iOS:ssä yhteen sovellukseen tai julkaisijaan rajatut tunnisteet; mainostajan tunnus (IDFA) lähetetään vain, jos sallit seurannan, eikä tämä sovellus pyydä sitä;</li>
+<li><strong>mainontatiedot,</strong> kuten näkemäsi mainokset.</li>
+</ul>
+<p>Google käyttää niitä mainosten näyttämiseen, niiden mittaamiseen, tilastojen tuottamiseen ja petosten estämiseen. Androidilla mainokset voivat asuinpaikkasi ja valintojesi mukaan olla personoituja (perustuvat toimintaasi tässä ja muissa sovelluksissa ja sivustoissa) tai personoimattomia (perustuvat yhteyteen, kuten tähän sovellukseen ja likimääräiseen sijaintiisi).</p>
+<p>iPhonella sovellus ei pyydä lupaa seurata sinua ja pyytää Googlelta vain personoimattomia mainoksia. Google valitsee ne yhteyden perusteella ja voi käyttää laitteen tietoja rajoittaakseen, montako kertaa näet saman mainoksen, laskeakseen mainoksia ja estääkseen petoksia. Mainoksesta tulevien asennusten laskemiseen Google voi käyttää Applen SKAdNetworkia, joka ei yksilöi sinua.</p>
+<p>Lisätietoja Googlelta:</p>
+<ul>
+<li>tietosuojakäytäntö: <a href="https://policies.google.com/privacy?hl=fi">https://policies.google.com/privacy?hl=fi</a></li>
+<li>miten Google käyttää tietoja sovelluksista, jotka käyttävät sen palveluita: <a href="https://policies.google.com/technologies/partner-sites?hl=fi">https://policies.google.com/technologies/partner-sites?hl=fi</a></li>
+<li>SDK:n tiedot Androidilla: <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">https://developers.google.com/admob/android/privacy/play-data-disclosure</a></li>
+<li>SDK:n tiedot iOS:ssä: <a href="https://developers.google.com/admob/ios/privacy/data-disclosure">https://developers.google.com/admob/ios/privacy/data-disclosure</a></li>
+</ul>
+<p>Google on ainoa sovellukseen rakennettu mainospalvelu. Mainospaikan täyttämiseksi se voi toimia muiden yritysten kanssa, ja mainos voi latautua niiden palvelimilta. Siellä, missä suostumusviesti näytetään, siinä on luettelo. Googlen tietojen käyttöä ohjaavat sen tietosuojakäytäntö ja julkaisijoiden kanssa tehdyt sopimukset, jotka edellyttävät vähintään tämän selosteen mukaista suojaa.</p>
+</section>
+
+<section id="purchases">
+<h2>Ostot</h2>
+<p>Featherow Pro (kuukausi- tai vuositilaus) ja ”Poista mainokset” (kertaosto) myydään App Storessa ja Google Playssa. Apple tai Google käsittelee maksun; emme koskaan näe korttiasi, nimeäsi tai tiliäsi.</p>
+<p>Ostojen aktivoimiseen ja palauttamiseen toisessa puhelimessa sovellus käyttää RevenueCat, Inc. -yhtiötä, joka toimii puolestamme henkilötietojen käsittelijänä. Kun avaat sovelluksen, ostat tai palautat, sen SDK lähettää RevenueCatille:</p>
+<ul>
+<li><strong>satunnaisen tunnisteen,</strong> joka luodaan puhelimessasi ja jota ei ole yhdistetty nimeesi, sähköpostiisi tai tiliisi;</li>
+<li><strong>iPhonella toimittajan tunnuksen (IDFV),</strong> jonka Apple antaa kaikille saman julkaisijan sovelluksille samalla laitteella. Se ei ole mainostajan tunnus;</li>
+<li><strong>ostohistoriasi:</strong> tuotteen, hinnan ja valuutan, tapahtumatunnisteen sekä osto-, uusimis-, kokeilu- ja peruutuspäivät. Apple ja Google ilmoittavat sille myös mahdollisista muutoksista;</li>
+<li><strong>teknisiä tietoja,</strong> kuten sovelluksen ja järjestelmän version, kaupan maan ja IP-osoitteesi, josta se voi päätellä maasi.</li>
+</ul>
+<p>Käytämme näitä tietoja vain antaaksemme sinulle sen, mistä olet maksanut, palauttaaksemme sen, ratkaistaksemme laskutuskysymyksiä ja nähdäksemme koosteraportit myynnistä. RevenueCat ei käytä tietoja mainosten näyttämiseen sinulle, ja sopimuksemme edellyttää, että se suojaa tiedot vähintään tämän selosteen mukaisesti. Sen tietosuojakäytäntö: <a href="https://www.revenuecat.com/privacy/">https://www.revenuecat.com/privacy/</a></p>
+<p>Tilausvaihtoehdot, ilmainen kokeilu, uusiutumiset ja peruuttamisoikeus kuvataan <a href="terms-of-use.html">käyttöehdoissa</a>.</p>
+</section>
+
+<section id="choices">
+<h2>Suostumus ja mainosvalinnat</h2>
+<ul>
+<li><strong>Suostumusviesti.</strong> Euroopan talousalueella, Isossa-Britanniassa ja Sveitsissä laki tai Googlen omat säännöt edellyttävät suostumustasi personoituihin mainoksiin ja tietojen tallentamiseen puhelimeesi tai lukemiseen sieltä mainontaa varten. Sovellus näyttää Googlen viestin ennen ensimmäistä mainosta ja uudelleen, kun vastauksesi täytyy uusia. UMP SDK tallentaa vastauksesi puhelimeesi.</li>
+<li><strong>Muut maat.</strong> Niissä sovellus ei yleensä näytä tätä viestiä, ja Androidilla mainokset voivat olla personoituja ilman, että sinulta kysytään ensin. Voit rajoittaa tätä alla kuvatuilla mainostunnuksen ja Googlen asetuksilla. Yhdysvaltain osavaltioissa, joissa on kuluttajan tietosuojalaki, mahdolliset Googlen tarjoamat valinnat tietojesi myynnistä tai jakamisesta ovat kohdassa <strong>Asetukset &gt; Mainosten tietosuoja</strong>.</li>
+<li><strong>Vastauksen muuttaminen tai peruuttaminen.</strong> Napauta <strong>Asetukset &gt; Mainosten tietosuoja</strong>. Vaihtoehto näkyy niin kauan kuin sovellus näyttää mainoksia, jos asuinpaikassasi on jotain valittavaa. Suostumuksen peruuttaminen ei vaikuta aiemmin tehtyyn.</li>
+<li><strong>Seuranta iPhonella.</strong> Sovellus ei pyydä lupaa seurata sinua, eikä sovellus tai Google käytä IDFA:ta.</li>
+<li><strong>Mainostunnus Androidilla.</strong> Voit nollata tai poistaa sen puhelimen asetuksissa kohdassa Tietosuoja &gt; Mainokset tai Google &gt; Mainokset.</li>
+<li><strong>Googlen asetukset.</strong> Google-tilillä voit hallita personointia osoitteessa <a href="https://myadcenter.google.com/">https://myadcenter.google.com/</a>.</li>
+</ul>
+<p>Jos et hyväksy personoituja mainoksia, näet silti mainoksia, mutta ne ovat personoimattomia tai rajoitettuja.</p>
+</section>
+
+<section id="children">
+<h2>Lapset</h2>
+<p>Sovellus sopii kaikenikäisille ja on tarkoitettu ensisijaisesti jousiammuntaa harrastaville. Se ei ole suunnattu alle 13-vuotiaille lapsille, emmekä tietoisesti kerää heiltä henkilötietoja.</p>
+<p>Euroopan talousalueella kukin maa määrää iän, josta alkaen lapsi voi itse antaa suostumuksen tietojensa käsittelyyn, välillä 13–16 vuotta. Irlannissa se on 16 (Data Protection Act 2018, section 31). Isossa-Britanniassa se on 13 (UK GDPR:n 8 artikla), ja muissa maissa asuinpaikan laki ratkaisee. Tätä nuoremmilta tarvitaan huoltajan tai holhoojan suostumus. Jos olet asuinpaikkasi ikärajaa nuorempi, älä hyväksy Googlen viestiä yksin: hylkää se tai päättäkää yhdessä.</p>
+<p>Jos uskot, että lapsi on lähettänyt meille henkilötietoja, esimerkiksi sähköpostissa, kirjoita meille osoitteeseen <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a>, niin poistamme ne.</p>
+</section>
+
+<section id="keeping">
+<h2 id="retention">Säilytys ja poistaminen</h2>
+<ul>
+<li><strong>Puhelimessasi oleva tieto</strong> pysyy siellä, kunnes muutat tai poistat sen tai poistat sovelluksen. Poistat kaiken kerralla napauttamalla <strong>Asetukset &gt; Tietoja: Featherow &gt; Poista kaikki tietoni</strong>. Sovelluksen poistaminen poistaa lokisi, asetuksesi ja mainosvastauksesi, ellei puhelimen varmuuskopio säilytä niitä. Jos lopetat Pron, kierroksesi pysyvät puhelimessasi.</li>
+<li><strong>Meillä ei ole kopiota</strong> lokistasi, joten emme voi palauttaa sitä.</li>
+<li><strong>RevenueCatin tiedot</strong> säilytetään niin kauan kuin ostojen tarkistaminen, palauttaminen tai dokumentointi vaatii, ja ostotodisteet niin kauan kuin vero- ja kirjanpitosäännöt edellyttävät. Jos haluat tiedot poistettaviksi, kirjoita meille ja liitä kuitin tilausnumero; poistaminen voi estää oston palauttamisen. Jos et ole koskaan ostanut mitään, emme voi tietää, mitkä tiedot ovat sinun; sovelluksen poistaminen poistaa tunnisteen puhelimestasi.</li>
+<li><strong>Googlen AdMobilla keräämät tiedot</strong> noudattavat sen omia sääntöjä: <a href="https://policies.google.com/technologies/retention?hl=fi">https://policies.google.com/technologies/retention?hl=fi</a>.</li>
+<li><strong>Sähköpostit</strong> säilytetään enintään 24 kuukautta, ja lyhyemmän ajan, jos pyydät.</li>
+</ul>
+</section>
+
+<section id="gdpr">
+<h2>Oikeutesi ja tietosuoja</h2>
+<p>Euroopan talousalueella sovelletaan asetusta (EU) 2016/679 (GDPR) sekä maasi tietosuojalakia: esimerkiksi Irlannissa Data Protection Act 2018 -lakia. Muissa maissa sovelletaan asuinpaikkasi lakia: katso ”<a href="#countries">Euroopan talousalueen ulkopuolella</a>”.</p>
+
+<h3 id="controller">Rekisterinpitäjä</h3>
+<p>DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA, Estr. João Ducim 12, Jardim Jamaica, Santo André – SP, 09185-000, Brasilia, <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a>. RevenueCat käsittelee ostotietoja puolestamme. Google on SDK:llaan keräämiensä tietojen erillinen rekisterinpitäjä; me vastaamme siitä, että olemme rakentaneet sen sovellukseen, ja siitä, että pyydämme suostumuksesi, kun se on tarpeen. Apple ja Google ovat maksujen rekisterinpitäjiä.</p>
+
+<h3 id="purposes">Käyttötarkoitukset ja oikeusperusteet</h3>
+<ul>
+<li><strong>Personoidut mainokset sekä tietojen tallentaminen puhelimeesi tai lukeminen sieltä mainontaa varten:</strong> suostumuksesi Euroopan talousalueella, Isossa-Britanniassa ja Sveitsissä (GDPR:n 6 artiklan 1 kohdan a alakohta sekä direktiivin 2002/58/EY 5 artiklan 3 kohdan täytäntöön panevat kansalliset säännöt, kuten Irlannissa ePrivacy Regulations, S.I. No. 336/2011, regulation 5). Voit peruuttaa sen milloin tahansa.</li>
+<li><strong>Personoimattomat mainokset, mittaaminen ja petosten estäminen:</strong> oikeutettu etumme rahoittaa ilmaisversio ja suojata sovellusta (GDPR:n 6 artiklan 1 kohdan f alakohta).</li>
+<li><strong>Ostojen tarkistaminen, aktivoiminen ja palauttaminen:</strong> sopimuksen täytäntöönpano (GDPR:n 6 artiklan 1 kohdan b alakohta) ja sovelluksen avautuessa tehtävässä tarkistuksessa oikeutettu etumme tietää, onko jotain aktivoitavaa (GDPR:n 6 artiklan 1 kohdan f alakohta).</li>
+<li><strong>Ostotodisteiden säilyttäminen:</strong> oikeutettu etumme noudattaa meitä koskevia vero- ja kirjanpitosääntöjä ja puolustaa oikeuksiamme (GDPR:n 6 artiklan 1 kohdan f alakohta).</li>
+<li><strong>Sähköposteihisi vastaaminen:</strong> oikeutettu etumme vastata sinulle (GDPR:n 6 artiklan 1 kohdan f alakohta).</li>
+<li><strong>Vain puhelimessasi olevat tiedot:</strong> ne eivät tule meille, ja niiden tallentaminen on välttämätöntä pyytämäsi palvelun kannalta.</li>
+</ul>
+<p>Isossa-Britanniassa oikeusperusteet ovat samat UK GDPR:n samojen artiklojen mukaan, ja suostumus tietojen tallentamiseen puhelimeesi tai lukemiseen sieltä vaaditaan Privacy and Electronic Communications (EC Directive) Regulations 2003 -asetuksen 6 kohdassa (regulation 6). Euroopan talousalueen ja Ison-Britannian ulkopuolella käytämme tietoja samoihin tarkoituksiin asuinpaikkasi lain sallimissa rajoissa.</p>
+<p>Sinulla ei ole velvollisuutta antaa meille henkilötietoja: sovellus toimii ilman tiliä. Emme tee automaattisia päätöksiä, jotka vaikuttaisivat sinuun merkittävästi.</p>
+
+<h3 id="recipients">Ketkä saavat tietoja</h3>
+<p>Google ja sen kanssa toimivat mainosyritykset (siellä, missä suostumusviesti näytetään, ne on lueteltu siinä); RevenueCat, Inc. (Yhdysvallat); Apple ja Google maksuja varten; ja me sähköpostien osalta. Emme myy tietojasi rahaa vastaan emmekä luovuta niitä muille, ellei laki sitä vaadi.</p>
+
+<h3 id="transfers">Siirrot muihin maihin</h3>
+<p>Google ja RevenueCat voivat käsitellä tietoja Yhdysvalloissa ja muissa maissa, joissa tuomioistuimet ja viranomaiset voivat saada niitä käyttöönsä omien lakiensa mukaan. Niiden julkaisemien tietojen mukaan Euroopan talousalueelta, Isosta-Britanniasta ja Sveitsistä tulevat tiedot käsitellään Euroopan komission vakiosopimuslausekkeiden mukaan, mukautettuina Isoa-Britanniaa ja Sveitsiä varten, EU:n ja Yhdysvaltojen tietosuojakehyksen, sen Ison-Britannian laajennuksen ja Sveitsin ja Yhdysvaltojen kehyksen mukaan tai molempien järjestelyjen mukaan. Jos kirjoitat meille, viestisi tulee meille Brasiliaan, jossa kotipaikkamme on.</p>
+
+<h3 id="rights">Oikeutesi</h3>
+<p>Euroopan talousalueella ja Isossa-Britanniassa voit pyytää pääsyä tietoihisi, niiden oikaisua, poistamista, käsittelyn rajoittamista ja siirtämistä, vastustaa oikeutettuun etuumme perustuvaa käsittelyä ja peruuttaa suostumuksesi milloin tahansa ilman, että se vaikuttaa aiemmin tehtyyn.</p>
+<p>Kirjoita osoitteeseen <a href="mailto:suporte@dakasa.me?subject=Data%20protection">suporte@dakasa.me</a> otsikolla ”Tietosuoja” ja kerro, mitä oikeutta haluat käyttää. Meillä on yleensä vain sähköpostisi ja ne tiedot, jotka RevenueCat säilyttää puolestamme; löytämiseksi anna kuitin tilausnumero. Autamme sinua myös ottamaan yhteyttä Googleen. Vastaamme kuukauden kuluessa. Aikaa voidaan jatkaa kahdella kuukaudella, jos pyyntö on monimutkainen; ilmoittaisimme siitä ensimmäisen kuukauden aikana. Jos asuinpaikkasi laki asettaa lyhyemmät määräajat, noudatamme niitä. Se on maksutonta. Jos meillä on perusteltu epäilys henkilöllisyydestäsi, voimme pyytää lisätietoja.</p>
+
+<h3 id="countries">Euroopan talousalueen ulkopuolella</h3>
+<ul>
+<li><strong>Iso-Britannia.</strong> Sinulla on edellä luetellut oikeudet UK GDPR:n ja Data Protection Act 2018 -lain mukaan.</li>
+<li><strong>Sveitsi.</strong> Liittovaltion tietosuojalaki (FADP) antaa oikeuden kysyä, käsittelemmekö sinua koskevia tietoja ja mitä, saada ne oikaistuiksi tai poistetuiksi, vastustaa niiden käsittelyä ja laissa säädetyissä tapauksissa saada ne yleisesti käytetyssä sähköisessä muodossa.</li>
+<li><strong>Kanada.</strong> Personal Information Protection and Electronic Documents Act (PIPEDA) tai provinssisi laki, kuten Quebecin laki henkilötietojen suojasta yksityisellä sektorilla, antaa oikeuden kysyä, mitä tietoja meillä on sinusta, miten käytämme niitä ja kenelle ne on luovutettu, saada ne oikaistuiksi ja peruuttaa suostumuksesi lain rajoissa. Tavoitat DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA -yhtiön henkilötietojen suojasta vastaavan henkilön osoitteesta <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a>.</li>
+<li><strong>Yhdysvallat.</strong> Jos osavaltiossasi on kuluttajan tietosuojalaki, kuten Kaliforniassa, sinulla voi olla oikeus tietää, mitä henkilötietoja sinusta kerätään, ja saada niistä kopio, oikaista ne, poistaa ne, kieltää niiden myynti tai jakaminen ja kohdennettu mainonta sekä olla joutumatta huonompaan asemaan näiden oikeuksien käyttämisen vuoksi. Emme myy henkilötietoja rahaa vastaan, mutta jotkin näistä laeista voivat pitää sitä ”myyntinä”, ”jakamisena” tai ”kohdennettuna mainontana”, kun Google saa puhelimesi tunnisteet, IP-osoitteesi ja toimintasi näyttääkseen ja mitatakseen mainoksia. Kohdassa ”<a href="#choices">Suostumus ja mainosvalinnat</a>” kerrotaan, miten voit rajoittaa tätä ja kieltäytyä siellä, missä Google tarjoaa sen valinnan. Emme tietoisesti myy tai jaa alle 16-vuotiaan henkilötietoja. Näiden lakien käsittein kerättyjä tietoja ovat tunnisteet, verkkotoiminta, likimääräinen sijainti ja, jos ostat jotain, kaupalliset tiedot: kohdissa ”<a href="#admob">Google AdMobin mainokset</a>” ja ”<a href="#purchases">Ostot</a>” kerrotaan, mihin niitä käytetään ja kuka niitä saa. Jos hylkäämme pyynnön, vastaa viestiimme, niin käsittelemme sen uudelleen.</li>
+<li><strong>Australia.</strong> Silloin kun Privacy Act 1988 -lakia sovelletaan, voit pyytää pääsyä meillä oleviin sinua koskeviin henkilötietoihin ja pyytää niiden oikaisua.</li>
+<li><strong>Japani.</strong> Henkilötietojen suojaa koskevan lain (APPI) mukaan voit kysyä, mihin käytämme sinua koskevia henkilötietoja, pyytää niiden luovuttamista sinulle, myös tietoja kolmansille osapuolille annetuista, ja pyytää niiden oikaisua, täydentämistä tai poistamista, jos ne eivät pidä paikkaansa. Laissa säädetyissä tapauksissa voit myös pyytää meitä lopettamaan niiden käytön, poistamaan ne tai lopettamaan niiden antamisen kolmansille osapuolille. Emme veloita näistä pyynnöistä.</li>
+<li><strong>Etelä-Korea.</strong> Henkilötietojen suojalain (PIPA) mukaan voit pyytää nähdä sinua koskevat henkilötietomme, saada ne oikaistuiksi tai poistetuiksi, pyytää meitä lopettamaan käsittelyn ja peruuttaa suostumuksesi.</li>
+<li><strong>Meksiko.</strong> Yksityisten hallussa olevien henkilötietojen suojaa koskevan liittovaltion lain mukaan sinulla on oikeus saada pääsy tietoihisi, oikaista ne, mitätöidä ne ja vastustaa käsittelyä (ARCO-oikeudet), ja voit peruuttaa suostumuksesi ja pyytää meitä rajoittamaan tietojesi käyttöä.</li>
+<li><strong>Intia.</strong> Silloin kun Digital Personal Data Protection Act, 2023 -lakia sovelletaan, voit pyytää yhteenvedon käsittelemistämme henkilötiedoistasi ja saada ne oikaistuiksi, täydennetyiksi tai poistetuiksi, peruuttaa suostumuksesi, nimetä jonkun käyttämään oikeuksiasi puolestasi ja tehdä meille valituksen.</li>
+<li><strong>Muualla.</strong> Sinulla on asuinpaikkasi tietosuojalain antamat oikeudet, jos sellainen laki on.</li>
+</ul>
+<p>Käytät näitä oikeuksia kirjoittamalla meille kuten kohdassa ”<a href="#rights">Oikeutesi</a>” kerrotaan. Asuinpaikkasi laki voi antaa sinulle muitakin, eikä tämä seloste rajoita niitä.</p>
+<h3 id="complaints">Valitus tietosuojaviranomaiselle</h3>
+<p>Jos katsot, ettemme käsittele tietojasi asianmukaisesti, voit valittaa sen Euroopan talousalueen maan tietosuojaviranomaiselle, jossa asut tai työskentelet. Irlannissa se on Data Protection Commission (<a href="https://www.dataprotection.ie/">www.dataprotection.ie</a>). Euroopan tietosuojaneuvostolla on <a href="https://www.edpb.europa.eu/about-edpb/our-members_fi">luettelo kaikista maista</a>.</p>
+<p>Euroopan talousalueen ulkopuolella voit valittaa Ison-Britannian Information Commissionille (ICO, <a href="https://ico.org.uk/make-a-complaint/">ico.org.uk</a>), Sveitsin liittovaltion tietosuoja- ja tiedonantovaltuutetulle (FDPIC, <a href="https://www.edoeb.admin.ch/en">www.edoeb.admin.ch</a>), Kanadan yksityisyydensuojavaltuutetun toimistolle (<a href="https://www.priv.gc.ca/en/">www.priv.gc.ca</a>) tai Quebecissa Commission d’accès à l’information -viranomaiselle (<a href="https://www.cai.gouv.qc.ca/">www.cai.gouv.qc.ca</a>) sekä Australian tietovaltuutetun toimistolle (OAIC, <a href="https://www.oaic.gov.au/">www.oaic.gov.au</a>). Yhdysvalloissa voit ottaa yhteyttä osavaltiosi oikeusministeriin (attorney general). Japanissa voit ottaa yhteyttä henkilötietojen suojakomissioon (PPC, <a href="https://www.ppc.go.jp/en/">www.ppc.go.jp</a>), Etelä-Koreassa henkilötietojen suojakomissioon (PIPC, <a href="https://www.pipc.go.kr/eng/">www.pipc.go.kr</a>), Meksikossa korruption torjunnan ja hyvän hallinnon ministeriöön (<a href="https://www.gob.mx/buengobierno">www.gob.mx/buengobierno</a>) ja muissa maissa sikäläiseen tietosuojasta vastaavaan viranomaiseen, jos sellainen on.</p>
+<p>Halutessasi voit kirjoittaa ensin meille, jotta voimme yrittää ratkaista asian. Australian viranomainen pyytää tekemään niin.</p>
+</section>
+
+<section id="security">
+<h2>Tietoturva</h2>
+<p>Puhelimeesi tallennettua suojaa puhelimen oma suojaus. Googlen mukaan sen SDK:n tiedot salataan siirron aikana, ja RevenueCatin SDK käyttää salattuja yhteyksiä (HTTPS). Mikään menetelmä ei ole täysin turvallinen.</p>
+</section>
+
+<section id="changes">
+<h2>Selosteen muutokset</h2>
+<p>Jos muutamme selostetta, julkaisemme uuden version tässä päivämäärän kanssa. Jos muutos on tärkeä, mainitsemme siitä myös sovelluksen versiotiedoissa ja pyydämme suostumuksesi uudelleen, jos laki sitä vaatii.</p>
+</section>
+
+<section id="contact">
+<h2>Yhteystiedot</h2>
+<address>
+<strong>DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</strong><br>
+Estr. João Ducim 12, Jardim Jamaica<br>
+Santo André – SP, 09185-000<br>
+Brasilia<br>
+Sähköposti: <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a>
+</address>
+</section>
+</main>
+
+<footer>
+<nav class="linguas" aria-label="Language">
+<p><a href="../privacy-policy.html" lang="en" hreflang="en">English</a>
+<a href="../de/privacy-policy.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/privacy-policy.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/privacy-policy.html" lang="fr" hreflang="fr">Français</a>
+<a href="../it/privacy-policy.html" lang="it" hreflang="it">Italiano</a>
+<a href="../nl/privacy-policy.html" lang="nl" hreflang="nl">Nederlands</a>
+<a href="../pt/privacy-policy.html" lang="pt" hreflang="pt">Português</a>
+<a href="../da/privacy-policy.html" lang="da" hreflang="da">Dansk</a>
+<a href="../nb/privacy-policy.html" lang="nb" hreflang="nb">Norsk</a>
+<a href="../sv/privacy-policy.html" lang="sv" hreflang="sv">Svenska</a>
+<b lang="fi">Suomi</b>
+<a href="../pl/privacy-policy.html" lang="pl" hreflang="pl">Polski</a>
+<a href="../cs/privacy-policy.html" lang="cs" hreflang="cs">Čeština</a>
+<a href="../sk/privacy-policy.html" lang="sk" hreflang="sk">Slovenčina</a>
+<a href="../hu/privacy-policy.html" lang="hu" hreflang="hu">Magyar</a>
+<a href="../ro/privacy-policy.html" lang="ro" hreflang="ro">Română</a>
+<a href="../ja/privacy-policy.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ko/privacy-policy.html" lang="ko" hreflang="ko">한국어</a></p>
+</nav>
+<p><a href="index.html">Ohje</a> <a href="privacy-policy.html">Tietosuojaseloste</a> <a href="terms-of-use.html">Käyttöehdot</a> <a href="https://dakasa-app-store.github.io/">Julkaisijan verkkosivusto</a></p>
+<p>© 2026 DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Pomoc do aplikacji Archery Score Log: Featherow na iPhone’a i Androida. Napisz do nas, przywróć zakupy, zarządzaj subskrypcją Featherow Pro lub ją anuluj i sprawdź, jak działają rundy i poziomy.">
+<title>Pomoc – Archery Score Log: Featherow</title>
+<meta name="theme-color" content="#F1F3F6">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDI0IDEwMjQiPjxyZWN0IHdpZHRoPSIxMDI0IiBoZWlnaHQ9IjEwMjQiIHJ4PSIyMjAiIGZpbGw9IiMxNjE4MUQiLz48cGF0aCBkPSJNNDc5LjE1IDUyNC42NEw1NDQuODUgNDU4LjkzTDI5Mi4xNCAzOTUuNzVMMjI2LjQ0IDQ2MS40NloiIGZpbGw9IiNGRkM2MjkiLz48cGF0aCBkPSJNNDk5LjM2IDU0NC44NUw1NjUuMDcgNDc5LjE1TDYyOC4yNSA3MzEuODZMNTYyLjU0IDc5Ny41NloiIGZpbGw9IiNGRkM2MjkiLz48cGF0aCBkPSJNNTYwLjAxIDQ0My43N0w2MjUuNzIgMzc4LjA2TDQyNy42IDMyOC41M0wzNjEuODkgMzk0LjI0WiIgZmlsbD0iI0RCMzEyNyIvPjxwYXRoIGQ9Ik01ODAuMjMgNDYzLjk5TDY0NS45NCAzOTguMjhMNjk1LjQ3IDU5Ni40TDYyOS43NiA2NjIuMTFaIiBmaWxsPSIjREIzMTI3Ii8+PHBhdGggZD0iTTY0MC44OCAzNjIuOUw3MDYuNTkgMjk3LjJMNTY3LjA5IDI2Mi4zMkw1MDEuMzkgMzI4LjAzWiIgZmlsbD0iIzQ1QjRFRSIvPjxwYXRoIGQ9Ik02NjEuMSAzODMuMTJMNzI2LjggMzE3LjQxTDc2MS42OCA0NTYuOTFMNjk1Ljk3IDUyMi42MVoiIGZpbGw9IiM0NUI0RUUiLz48L3N2Zz4=">
+<style>
+/* Archery Score Log: Featherow: colors of the design (src/cores.ts): paper, carbon and a darker blue for links. */
+:root {
+  color-scheme: light;
+  --fundo: #F1F3F6;
+  --fundo-marca: #FFFFFF;
+  --cartao: #FFFFFF;
+  --borda: #DCE0E6;
+  --texto: #16181D;
+  --texto-2: #4E5561;
+  --link: #1B5FA8;
+  --marcador: #7C8491;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; background: var(--fundo); color: var(--texto); font: 1.0625rem/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; overflow-wrap: break-word; }
+.marca { border-bottom: 1px solid var(--borda); background: var(--fundo-marca); }
+.marca a { display: flex; align-items: center; gap: .75rem; max-width: 44rem; margin: 0 auto; padding: .875rem 1.25rem; color: var(--texto); text-decoration: none; font-weight: 600; letter-spacing: .01em; }
+.marca a:hover span, .marca a:focus-visible span { text-decoration: underline; text-underline-offset: 3px; }
+.icone { display: block; flex: none; width: 40px; height: 40px; border-radius: 9px; box-shadow: 0 0 0 1px var(--borda); }
+.icone-grande { display: block; width: 88px; height: 88px; border-radius: 20px; box-shadow: 0 0 0 1px var(--borda); margin: 2rem 0 0; }
+header, main, footer { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
+main header { padding: 0; }
+h1 { font-size: 1.875rem; line-height: 1.2; margin: 1.75rem 0 .75rem; letter-spacing: -.01em; }
+h2 { font-size: 1.3rem; line-height: 1.3; margin: 2.5rem 0 .75rem; padding-top: 1.25rem; border-top: 1px solid var(--borda); }
+h3 { font-size: 1.05rem; line-height: 1.4; margin: 1.5rem 0 .4rem; }
+p, ul, ol { margin: 0 0 1rem; }
+ul, ol { padding-left: 1.4rem; }
+li { margin: 0 0 .5rem; }
+li::marker { color: var(--marcador); }
+a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 3px; overflow-wrap: anywhere; }
+a:hover, a:focus-visible { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; border-radius: 2px; }
+b, strong { font-weight: 600; color: var(--texto); }
+sup { line-height: 0; }
+.lead { font-size: 1.15rem; }
+.muted, .meta { color: var(--texto-2); }
+.card, nav.toc, address { background: var(--cartao); border: 1px solid var(--borda); border-radius: 12px; padding: 1rem 1.25rem; margin: 0 0 1rem; font-style: normal; }
+.card > :last-child, nav.toc > :last-child, address > :last-child { margin-bottom: 0; }
+nav.toc { margin: 1.5rem 0; }
+nav.toc h2 { margin: 0 0 .5rem; padding: 0; border: 0; font-size: 1rem; }
+nav.toc ol { margin: 0; padding-left: 1.25rem; }
+nav.toc li { margin: 0 0 .25rem; }
+footer { margin-top: 2.5rem; padding-top: 1rem; padding-bottom: 2.5rem; border-top: 1px solid var(--borda); color: var(--texto-2); font-size: .95rem; }
+footer a { margin-right: 1rem; }
+.linguas b { margin-right: 1rem; }
+</style>
+</head>
+<body>
+<div class="marca"><a href="index.html"><svg class="icone" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><rect width="1024" height="1024" fill="#16181D"/><path d="M479.15 524.64L544.85 458.93L292.14 395.75L226.44 461.46Z" fill="#FFC629"/><path d="M499.36 544.85L565.07 479.15L628.25 731.86L562.54 797.56Z" fill="#FFC629"/><path d="M560.01 443.77L625.72 378.06L427.6 328.53L361.89 394.24Z" fill="#DB3127"/><path d="M580.23 463.99L645.94 398.28L695.47 596.4L629.76 662.11Z" fill="#DB3127"/><path d="M640.88 362.9L706.59 297.2L567.09 262.32L501.39 328.03Z" fill="#45B4EE"/><path d="M661.1 383.12L726.8 317.41L761.68 456.91L695.97 522.61Z" fill="#45B4EE"/></svg><span>Archery Score Log: Featherow</span></a></div>
+<header>
+<svg class="icone-grande" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><rect width="1024" height="1024" fill="#16181D"/><path d="M479.15 524.64L544.85 458.93L292.14 395.75L226.44 461.46Z" fill="#FFC629"/><path d="M499.36 544.85L565.07 479.15L628.25 731.86L562.54 797.56Z" fill="#FFC629"/><path d="M560.01 443.77L625.72 378.06L427.6 328.53L361.89 394.24Z" fill="#DB3127"/><path d="M580.23 463.99L645.94 398.28L695.47 596.4L629.76 662.11Z" fill="#DB3127"/><path d="M640.88 362.9L706.59 297.2L567.09 262.32L501.39 328.03Z" fill="#45B4EE"/><path d="M661.1 383.12L726.8 317.41L761.68 456.91L695.97 522.61Z" fill="#45B4EE"/></svg>
+<h1>Pomoc do aplikacji Archery Score Log: Featherow</h1>
+<p class="lead">Dziennik łuczniczy, który otwiera się na tarczy: dotknij tam, gdzie trafiła każda strzała, zapisuj nastawy celownika i patrz, jak rośnie Twoja średnia.</p>
+<p class="muted">Archery Score Log: Featherow to aplikacja na iPhone’a i Androida, dostępna w App Store i Google Play w krajach, w których dany sklep ją oferuje. Na telefonie nazywa się Featherow. Wydaje ją DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA.</p>
+</header>
+
+<main>
+<section aria-labelledby="help">
+<h2 id="help">Napisz do nas</h2>
+<div class="card">
+<p>Nasz adres e-mail to <a href="mailto:suporte@dakasa.me?subject=Featherow">suporte@dakasa.me</a>.</p>
+<p>W aplikacji dotknij <b>Ustawienia</b>, a potem <b>Napisz do nas</b>. Otworzy się Twoja aplikacja pocztowa z naszym adresem i wersją aplikacji.</p>
+</div>
+<p>Żebyśmy mogli Ci pomóc, napisz nam:</p>
+<ul>
+<li>czy używasz iPhone’a, czy telefonu z Androidem;</li>
+<li>jaką masz wersję aplikacji; znajdziesz ją w <b>Ustawienia &gt; O aplikacji Featherow</b>;</li>
+<li>przy jakiej czynności i co się stało;</li>
+<li>jeśli chodzi o zakup, numer zamówienia z potwierdzenia z App Store lub Google Play.</li>
+</ul>
+<p>Brakuje jakiejś rundy albo liczba się nie zgadza? Podaj nam odległość, liczbę strzał w serii, liczbę serii i tarczę oraz napisz, gdzie tę rundę strzela się w ten sposób.</p>
+</section>
+
+<section aria-labelledby="restore">
+<h2 id="restore">Przywracanie zakupów</h2>
+<p>Aplikacja nie ma kont. Featherow Pro i „Usuń reklamy” należą do konta w App Store lub Google Play, na którym zostały kupione. Po ponownej instalacji aplikacji albo zmianie telefonu zaloguj się na telefonie na to samo konto, a potem:</p>
+<ol>
+<li>Otwórz aplikację i dotknij <b>Ustawienia</b>.</li>
+<li>Dotknij <b>Przywróć zakupy</b>.</li>
+</ol>
+<p>Ekran Featherow Pro ma taki sam przycisk o nazwie <b>Przywróć</b>. Zakupów nie da się przenieść z jednego sklepu do drugiego: tego, co kupiono na iPhonie, nie można przywrócić na telefonie z Androidem i odwrotnie.</p>
+<p>Jeśli aplikacja informuje, że nie ma zakupów, sprawdź, czy telefon jest połączony z internetem i czy to to samo konto, na którym był zakup. Jeśli to nie pomaga, napisz do nas i podaj numer zamówienia z potwierdzenia.</p>
+</section>
+
+<section aria-labelledby="subscription">
+<h2 id="subscription">Zarządzanie subskrypcją Featherow Pro i jej anulowanie</h2>
+<p>Opłaty za subskrypcje pobierają i obsługują je Apple lub Google. Swoją możesz zmienić lub anulować w dowolnym momencie.</p>
+
+<h3>Z poziomu aplikacji</h3>
+<p>Przy aktywnej subskrypcji dotknij <b>Ustawienia</b>, potem <b>Featherow Pro</b>, a potem <b>Zarządzaj subskrypcją</b>. Otworzą się Twoje subskrypcje w App Store lub Google Play.</p>
+
+<h3>Na iPhonie</h3>
+<ol>
+<li>Otwórz <b>Ustawienia</b> na iPhonie i dotknij swojego imienia i nazwiska.</li>
+<li>Dotknij <b>Subskrypcje</b>.</li>
+<li>Dotknij Featherow Pro, a potem <b>Anuluj subskrypcję</b>.</li>
+</ol>
+<p>Możesz też przejść od razu do <a href="https://apps.apple.com/account/subscriptions">swoich subskrypcji w App Store</a>.</p>
+
+<h3>Na telefonie z Androidem</h3>
+<ol>
+<li>Otwórz <b>Sklep Google Play</b>.</li>
+<li>Dotknij ikony profilu, potem <b>Płatności i subskrypcje</b> i <b>Subskrypcje</b>.</li>
+<li>Wybierz Featherow Pro i dotknij <b>Anuluj subskrypcję</b>.</li>
+</ol>
+<p>Możesz też przejść od razu do <a href="https://play.google.com/store/account/subscriptions">swoich subskrypcji w Google Play</a>.</p>
+
+<h3>Warto wiedzieć</h3>
+<ul>
+<li>Aby nie zapłacić za kolejny okres, anuluj przed końcem bieżącego: w App Store co najmniej 24 godziny wcześniej, w Google Play w dowolnym momencie przed odnowieniem. To samo dotyczy darmowego okresu próbnego w planie rocznym.</li>
+<li>Usunięcie aplikacji nie anuluje subskrypcji.</li>
+<li>Po anulowaniu Pro działa do końca opłaconego okresu lub okresu próbnego.</li>
+<li>„Usuń reklamy” to jednorazowa płatność, a nie subskrypcja: nie ma czego anulować.</li>
+<li>Płatności, zwroty oraz, tam gdzie przewiduje to prawo, prawo odstąpienia od umowy obsługują Apple i Google na własnych zasadach. W przypadku App Store złóż wniosek na <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. W przypadku Google Play zajrzyj na <a href="https://support.google.com/googleplay/answer/2479637?hl=pl">stronę pomocy o zwrotach</a>. Więcej na ten temat w <a href="terms-of-use.html#withdrawal">warunkach korzystania</a>.</li>
+</ul>
+</section>
+
+<section aria-labelledby="plans">
+<h2 id="plans">Co jest za darmo, a co dodaje Pro</h2>
+<p>Za darmo możesz zapisywać każdą rundę, na tarczy lub na klawiaturze, układać własne rundy, ustawiać cele, pisać notatki, dodać wszystkie swoje łuki i włączyć przypomnienia o treningu. Wersja darmowa pokazuje w dzienniku, na wykresie i w średnich 10 ostatnich rund, przechowuje 3 nastawy celownika i wyświetla reklamy Google AdMob. Starsze rundy nigdy nie są usuwane: zostają na Twoim telefonie.</p>
+<ul>
+<li><b>Featherow Pro</b> to subskrypcja miesięczna lub roczna. Otwiera wszystkie rundy od pierwszej, wszystkie nastawy celownika z wartością szacunkową między dwiema nastawami, poziomy dla każdej rundy i każdego łuku oraz metryczkę w PDF, a do tego usuwa reklamy. Plan roczny obejmuje 7 dni za darmo dla nowych subskrybentów, jeśli sklep na to pozwala.</li>
+<li><b>Usuń reklamy</b> to jednorazowa płatność, która usuwa reklamy i nic więcej.</li>
+</ul>
+<p>App Store lub Google Play pokazuje cenę przed potwierdzeniem. Aby zobaczyć plany, dotknij <b>Ustawienia</b>, a potem <b>Featherow Pro</b>.</p>
+</section>
+
+<section aria-labelledby="questions">
+<h2 id="questions">Częste pytania</h2>
+<h3>Jak zapisać strzałę?</h3>
+<p>Dotknij tarczy tam, gdzie trafiła strzała. Dopóki trzymasz palec na ekranie, lupa pokazuje dokładne miejsce i wartość. Możesz też dotknąć <b>Użyj klawiatury</b> i wpisać wartości. Jeśli się pomylisz, dotknij <b>Cofnij</b> albo wartości strzały, aby ją zmienić.</p>
+<h3>Co się stanie, gdy zamknę aplikację w środku rundy?</h3>
+<p>Nic nie przepada. Każda strzała zapisuje się od razu, a runda czeka na Ciebie w zakładce <b>Wynik</b>.</p>
+<h3>Mojej rundy nie ma na liście. Co zrobić?</h3>
+<p>W zakładce <b>Wynik</b> dotknij <b>Zmień rundę</b>, a potem <b>Ułóż własną rundę</b>. Ustaw odległość, strzały, serie i tarczę, a runda trafi na Twoją listę.</p>
+<h3>Jak liczona jest strzała dotykająca linii?</h3>
+<p>Dostaje wyższą wartość. Tarcza uwzględnia średnicę strzał Twojego łuku, którą ustawiasz w <b>Ustawienia &gt; Łuki</b>. Jeśli w Twoim klubie lub na zawodach zdecydowano inaczej, zmień wartość strzały.</p>
+<h3>Jak zmienić wybór dotyczący reklam?</h3>
+<p>W Europejskim Obszarze Gospodarczym, w Wielkiej Brytanii i w Szwajcarii pyta Cię o to komunikat od Google. Aby zmienić odpowiedź, dotknij <b>Ustawienia</b> i <b>Prywatność w reklamach</b>. Ta pozycja pojawia się, jeśli tam, gdzie mieszkasz, jest co wybierać. Na Androidzie w każdym kraju możesz też usunąć identyfikator wyświetlania reklam w ustawieniach telefonu. Na iPhonie reklamy nigdy nie są spersonalizowane. Szczegóły wyjaśnia <a href="privacy-policy.html#choices">polityka prywatności</a>.</p>
+</section>
+
+<section aria-labelledby="rounds">
+<h2 id="rounds">Rundy i poziomy</h2>
+<p>Formaty rund to fakty: strzały, serie, odległość, tarcza i maksymalny wynik. Sprawdziliśmy je z obowiązującymi przepisami, a nazwy, opisy i rysunki są nasze. Poziomy też są nasze: każdy to część maksymalnego wyniku rundy.</p>
+<p><b>Niezależna aplikacja. Nie jest związana z żadną federacją ani imprezą łuczniczą i nie jest przez nie sponsorowana ani polecana. Nazwy należą do ich właścicieli. Poziomy to osobiste szacunki, a nie oficjalne wyniki.</b></p>
+</section>
+
+<section aria-labelledby="data">
+<h2 id="data">Twoje dane</h2>
+<ul>
+<li>Twoje rundy, łuki, nastawy celownika i ustawienia są zapisane tylko na Twoim telefonie i w jego kopii zapasowej. Nie możemy ich zobaczyć ani odzyskać.</li>
+<li>Zapisywanie wyników działa bez internetu. Aplikacja łączy się z internetem, żeby wyświetlać reklamy, sprawdzać zakupy i otwierać linki.</li>
+<li><a href="privacy-policy.html">Polityka prywatności</a> wyjaśnia, co otrzymują Google i RevenueCat i jak skorzystać ze swoich praw.</li>
+</ul>
+</section>
+
+<section aria-labelledby="publisher">
+<h2 id="publisher">Wydawca</h2>
+<address>
+<b>DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</b><br>
+Estr. João Ducim 12, Jardim Jamaica<br>
+Santo André – SP, 09185-000<br>
+Brazylia<br>
+E-mail: <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a>
+</address>
+</section>
+</main>
+
+<footer>
+<nav class="linguas" aria-label="Język">
+<p><a href="../index.html" lang="en" hreflang="en">English</a>
+<a href="../de/index.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/index.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/index.html" lang="fr" hreflang="fr">Français</a>
+<a href="../it/index.html" lang="it" hreflang="it">Italiano</a>
+<a href="../nl/index.html" lang="nl" hreflang="nl">Nederlands</a>
+<a href="../pt/index.html" lang="pt" hreflang="pt">Português</a>
+<a href="../da/index.html" lang="da" hreflang="da">Dansk</a>
+<a href="../nb/index.html" lang="nb" hreflang="nb">Norsk</a>
+<a href="../sv/index.html" lang="sv" hreflang="sv">Svenska</a>
+<a href="../fi/index.html" lang="fi" hreflang="fi">Suomi</a>
+<b lang="pl">Polski</b>
+<a href="../cs/index.html" lang="cs" hreflang="cs">Čeština</a>
+<a href="../sk/index.html" lang="sk" hreflang="sk">Slovenčina</a>
+<a href="../hu/index.html" lang="hu" hreflang="hu">Magyar</a>
+<a href="../ro/index.html" lang="ro" hreflang="ro">Română</a>
+<a href="../ja/index.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ko/index.html" lang="ko" hreflang="ko">한국어</a></p>
+</nav>
+<p><a href="index.html">Pomoc</a> <a href="privacy-policy.html">Polityka prywatności</a> <a href="terms-of-use.html">Warunki korzystania</a> <a href="https://dakasa-app-store.github.io/">Strona wydawcy</a></p>
+<p>© 2026 DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</p>
+</footer>
+</body>
+</html>
