@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="iPhone と Android 向けアプリ Chord Progression: Cadenzo のヘルプです。お問い合わせ、購入の復元、Cadenzo Pro の管理と解約、調、コードの表記、カポ、ノートの使い方をご案内します。">
+<title>ヘルプ – Chord Progression: Cadenzo</title>
+<meta name="theme-color" content="#1A1F21">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDI0IDEwMjQiIHdpZHRoPSIxMDI0IiBoZWlnaHQ9IjEwMjQiPjxnPjxyZWN0IHdpZHRoPSIxMDI0IiBoZWlnaHQ9IjEwMjQiIGZpbGw9IiNFQTlGNDAiLz48L2c+PGcgZmlsbD0iIzFBMUYyMSI+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNTEyIDUxMikgc2NhbGUoMC45KSByb3RhdGUoNDUpIHRyYW5zbGF0ZSgtNTEyIC00OTIpIj48cGF0aCBkPSJNNDUyIC02aDEyMGEyOCAyOCAwIDAgMSAyOCAyOHY5NGEyOCAyOCAwIDAgMSAtMjggMjhoLTEyMGEyOCAyOCAwIDAgMSAtMjggLTI4di05NGEyOCAyOCAwIDAgMSAyOCAtMjh6Ii8+PHJlY3QgeD0iNDYwIiB5PSIxMjQiIHdpZHRoPSIxMDQiIGhlaWdodD0iMzI2Ii8+PHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMzQzLjgzIDUyMS45MUExNzYgMTc2IDAgMSAxIDY4MC4xNyA1MjEuOTFBOTIgOTIgMCAwIDAgNjk2LjI1IDYwNi41M0EyMzYgMjM2IDAgMSAxIDMyNy43NSA2MDYuNTNBOTIgOTIgMCAwIDAgMzQzLjgzIDUyMS45MXpNNDI4IDU4My42YTg0IDg0IDAgMSAwIDE2OCAwYTg0IDg0IDAgMSAwIC0xNjggMHoiLz48L2c+PC9nPjwvc3ZnPg==">
+<style>
+/* Chord Progression: Cadenzo: colors of the design (docs/design/atelie/tokens.json, dark): slate and amber. */
+:root {
+  color-scheme: dark;
+  --fundo: #1A1F21;
+  --fundo-marca: #22272A;
+  --cartao: #22272A;
+  --borda: #32383B;
+  --texto: #E9EEF0;
+  --texto-2: #C2C6C9;
+  --link: #EA9F40;
+  --marcador: #9FA2A4;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; background: var(--fundo); color: var(--texto); font: 1.0625rem/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", Meiryo, Helvetica, Arial, sans-serif; overflow-wrap: anywhere; line-break: strict; }
+.marca { border-bottom: 1px solid var(--borda); background: var(--fundo-marca); }
+.marca a { display: flex; align-items: center; gap: .75rem; max-width: 44rem; margin: 0 auto; padding: .875rem 1.25rem; color: var(--texto); text-decoration: none; font-weight: 600; letter-spacing: .01em; }
+.marca a:hover span, .marca a:focus-visible span { text-decoration: underline; text-underline-offset: 3px; }
+.icone { display: block; flex: none; width: 40px; height: 40px; border-radius: 9px; box-shadow: 0 0 0 1px var(--borda); }
+.icone-grande { display: block; width: 88px; height: 88px; border-radius: 20px; box-shadow: 0 0 0 1px var(--borda); margin: 2rem 0 0; }
+header, main, footer { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
+main header { padding: 0; }
+h1 { font-size: 1.875rem; line-height: 1.2; margin: 1.75rem 0 .75rem; letter-spacing: -.01em; }
+h2 { font-size: 1.3rem; line-height: 1.3; margin: 2.5rem 0 .75rem; padding-top: 1.25rem; border-top: 1px solid var(--borda); }
+h3 { font-size: 1.05rem; line-height: 1.4; margin: 1.5rem 0 .4rem; }
+p, ul, ol { margin: 0 0 1rem; }
+ul, ol { padding-left: 1.4rem; }
+li { margin: 0 0 .5rem; }
+li::marker { color: var(--marcador); }
+a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 3px; overflow-wrap: anywhere; }
+a:hover, a:focus-visible { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; border-radius: 2px; }
+b, strong { font-weight: 600; color: var(--texto); }
+sup { line-height: 0; }
+.lead { font-size: 1.15rem; }
+.muted, .meta { color: var(--texto-2); }
+.card, nav.toc, address { background: var(--cartao); border: 1px solid var(--borda); border-radius: 12px; padding: 1rem 1.25rem; margin: 0 0 1rem; font-style: normal; }
+.card > :last-child, nav.toc > :last-child, address > :last-child { margin-bottom: 0; }
+nav.toc { margin: 1.5rem 0; }
+nav.toc h2 { margin: 0 0 .5rem; padding: 0; border: 0; font-size: 1rem; }
+nav.toc ol { margin: 0; padding-left: 1.25rem; }
+nav.toc li { margin: 0 0 .25rem; }
+footer { margin-top: 2.5rem; padding-top: 1rem; padding-bottom: 2.5rem; border-top: 1px solid var(--borda); color: var(--texto-2); font-size: .95rem; }
+footer a { margin-right: 1rem; }
+.linguas b { margin-right: 1rem; }
+</style>
+</head>
+<body>
+<div class="marca"><a href="index.html"><svg class="icone" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><g><rect width="1024" height="1024" fill="#EA9F40"/></g><g fill="#1A1F21"><g transform="translate(512 512) scale(0.9) rotate(45) translate(-512 -492)"><path d="M452 -6h120a28 28 0 0 1 28 28v94a28 28 0 0 1 -28 28h-120a28 28 0 0 1 -28 -28v-94a28 28 0 0 1 28 -28z"/><rect x="460" y="124" width="104" height="326"/><path fill-rule="evenodd" d="M343.83 521.91A176 176 0 1 1 680.17 521.91A92 92 0 0 0 696.25 606.53A236 236 0 1 1 327.75 606.53A92 92 0 0 0 343.83 521.91zM428 583.6a84 84 0 1 0 168 0a84 84 0 1 0 -168 0z"/></g></g></svg><span>Chord Progression: Cadenzo</span></a></div>
+<header>
+<svg class="icone-grande" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><g><rect width="1024" height="1024" fill="#EA9F40"/></g><g fill="#1A1F21"><g transform="translate(512 512) scale(0.9) rotate(45) translate(-512 -492)"><path d="M452 -6h120a28 28 0 0 1 28 28v94a28 28 0 0 1 -28 28h-120a28 28 0 0 1 -28 -28v-94a28 28 0 0 1 28 -28z"/><rect x="460" y="124" width="104" height="326"/><path fill-rule="evenodd" d="M343.83 521.91A176 176 0 1 1 680.17 521.91A92 92 0 0 0 696.25 606.53A236 236 0 1 1 327.75 606.53A92 92 0 0 0 343.83 521.91zM428 583.6a84 84 0 1 0 168 0a84 84 0 1 0 -168 0z"/></g></g></svg>
+<h1>Chord Progression: Cadenzo のヘルプ</h1>
+<p class="lead">コード進行を選び、好きな調に変えて、音を聴きながらギターやピアノで押さえる場所を確かめられます。気に入ったアイデアはノートに保存できます。</p>
+<p class="muted">Chord Progression: Cadenzo は iPhone と Android 向けのアプリで、App Store と Google Play の各ストアが提供する国で入手できます。スマートフォン上では Cadenzo と表示されます。発行元は DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA です。</p>
+</header>
+
+<main>
+<section aria-labelledby="help">
+<h2 id="help">お問い合わせ</h2>
+<div class="card">
+<p>メールアドレスは <a href="mailto:suporte@dakasa.me?subject=Cadenzo">suporte@dakasa.me</a> です。</p>
+</div>
+<p>スムーズに対応できるよう、次の内容をお知らせください。</p>
+<ul>
+<li>お使いの端末が iPhone か Android か</li>
+<li>アプリのバージョン（スマートフォンのアプリ一覧で確認できます）</li>
+<li>何をしていて、何が起きたか</li>
+<li>購入に関する場合は、App Store または Google Play の領収書にある注文番号</li>
+</ul>
+<p>コードの表示や音がおかしいと感じたときは、コード進行またはコードの名前、調、楽器、そして <b>Chord names</b> で選んでいる表記をお知らせください。</p>
+</section>
+
+<section aria-labelledby="restore">
+<h2 id="restore">購入の復元</h2>
+<p>このアプリにアカウントはありません。Cadenzo Pro と「Remove ads」（広告の削除）は、購入に使った App Store または Google Play のアカウントに紐づきます。アプリを再インストールした場合や機種変更をした場合は、スマートフォンで同じアカウントにサインインしてから、次の手順で復元してください。</p>
+<ol>
+<li>アプリを開き、<b>Settings</b> をタップします。</li>
+<li><b>Cadenzo Pro</b> をタップします。</li>
+<li>画面の一番下にある <b>Restore</b> をタップします。</li>
+</ol>
+<p>サブスクリプションも 1 回払いの購入も、この操作で元に戻ります。購入内容をストア間で移すことはできません。iPhone で購入したものを Android で復元することも、その逆もできません。</p>
+<p>購入が見つからないと表示された場合は、スマートフォンがインターネットに接続されているか、購入時と同じアカウントを使っているかをご確認ください。それでも解決しないときは、領収書の注文番号を添えてメールでご連絡ください。</p>
+</section>
+
+<section aria-labelledby="subscription">
+<h2 id="subscription">Cadenzo Pro の管理と解約</h2>
+<p>サブスクリプションの請求と管理は Apple または Google が行います。変更や解約はいつでもできます。</p>
+
+<h3>アプリから</h3>
+<p>サブスクリプションが有効なときは、<b>Settings</b>、<b>Manage subscription</b> の順にタップします。App Store または Google Play のサブスクリプション画面が開きます。</p>
+
+<h3>iPhone の場合</h3>
+<ol>
+<li>iPhone の<b>設定</b>を開き、自分の名前をタップします。</li>
+<li><b>サブスクリプション</b>をタップします。</li>
+<li>Cadenzo Pro をタップし、<b>サブスクリプションをキャンセルする</b>をタップします。</li>
+</ol>
+<p><a href="https://apps.apple.com/account/subscriptions">App Store のサブスクリプション</a>を直接開くこともできます。</p>
+
+<h3>Android の場合</h3>
+<ol>
+<li><b>Google Play ストア</b>を開きます。</li>
+<li>プロフィール アイコン、<b>お支払いと定期購入</b>、<b>定期購入</b>の順にタップします。</li>
+<li>Cadenzo Pro を選び、<b>定期購入を解約</b>をタップします。</li>
+</ol>
+<p><a href="https://play.google.com/store/account/subscriptions">Google Play の定期購入</a>を直接開くこともできます。</p>
+
+<h3>知っておいていただきたいこと</h3>
+<ul>
+<li>次の期間の請求を避けるには、現在の期間が終わる前に解約してください。App Store では終了の 24 時間以上前まで、Google Play では更新前であればいつでも解約できます。年額プランの無料トライアルも同じです。</li>
+<li>アプリを削除しても、サブスクリプションは解約されません。</li>
+<li>解約後も、支払い済みの期間またはトライアルが終わるまで Pro を使えます。</li>
+<li>「Remove ads」は 1 回払いの購入で、サブスクリプションではありません。解約の手続きは不要です。</li>
+<li>支払い、返金、および法律で認められている場合の撤回権については、Apple と Google がそれぞれの規定に基づいて対応します。App Store の場合は <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a> から申請してください。Google Play の場合は<a href="https://support.google.com/googleplay/answer/2479637?hl=en">払い戻しに関するヘルプページ</a>をご覧ください。詳しくは<a href="terms-of-use.html#withdrawal">利用規約</a>で説明しています。</li>
+</ul>
+</section>
+
+<section aria-labelledby="plans">
+<h2 id="plans">無料で使える機能と Pro で増える機能</h2>
+<p>無料版では、ポップ、ロック、ブルース、フォーク、クラシックのすべてのコード進行を、12 種類の調すべてで、ギターでもピアノでも開けます。音を聴く、そのコード進行が心地よく響く理由を読む、カポの位置を探す、40 種類のコードを最初のポジションで調べる、押さえた音からコード名を調べるといった機能も使え、アイデアは自分のメモを付けていくつでも保存できます。無料版には Google AdMob の広告が表示されます。コード進行の一覧とノートにはバナー広告が、アイデアをいくつか保存した後にはときどき全画面広告が表示されます。</p>
+<ul>
+<li><b>Cadenzo Pro</b> は月額または年額のサブスクリプションです。ジャズ、ソウル、ラテン、シネマ、モーダルのコード進行、ギターの指板とピアノでの各コードの全ポジション、ノートからの書き出しが使えるようになり、広告もなくなります。年額プランには、ストアが認める場合、初めて登録する方を対象に 7 日間の無料トライアルが付きます。</li>
+<li><b>Remove ads</b> は広告だけを削除する 1 回払いの購入です。Pro のその他の機能は含まれません。</li>
+</ul>
+<p>Pro の機能には、アプリ内で「Pro」のラベルが付いています。価格は、購入を確定する前に App Store または Google Play に表示されます。プランを見るには、<b>Settings</b>、<b>Cadenzo Pro</b> の順にタップします。1 回払いの購入は、<b>Settings</b> の <b>Remove ads</b> にあります。</p>
+</section>
+
+<section aria-labelledby="questions">
+<h2 id="questions">よくある質問</h2>
+<h3>調を変えるには？</h3>
+<p><b>Library</b> で、上部に表示されている調（「ト長調」など。英語表示では「G major」）をタップし、12 種類の調から 1 つを選びます。コードはすぐに切り替わります。短調のコード進行では、12 種類の短調が表示されます。</p>
+<h3>ギターとピアノを切り替えるには？</h3>
+<p><b>Library</b> で、上部の楽器名をタップし、<b>Guitar</b>（ギター）または <b>Piano</b>（ピアノ）を選びます。選んだ楽器はアプリ全体に適用されます。音はどちらの場合もピアノです。左利きの方は、<b>Settings</b> で <b>Left-handed guitar</b> をオンにしてください。</p>
+<h3>別のコード進行を選ぶには？</h3>
+<p><b>Library</b> で、コード進行の名前をタップします。名前、スタイル、コードで検索したり、スタイルや雰囲気で絞り込んだりできます。一覧の一番上にある <b>Why it works</b> では、開いているコード進行の中で各コードがどんな働きをしているかを説明しています。</p>
+<h3>コードの表記を変えるには？</h3>
+<p><b>Settings</b> を開き、<b>Chord names</b> をタップします。表記は 3 種類あります。</p>
+<ul>
+<li><b>Letters（英字）：</b>C、D、E、F、G、A、B</li>
+<li><b>Do-Re-Mi（ドレミ）：</b>Do、Re、Mi、Fa、Sol、La、Si</li>
+<li><b>German（ドイツ式）：</b>B を H、B♭ を B と書きます</li>
+</ul>
+<p>最初は、アプリの言語で一般的な表記になっています。日本語では、コードは C、Dm、G7 のように英字のままで、調の名前だけが日本語になります。たとえば C major はハ長調、G major はト長調と表示されます。韓国語でも同様に、コードは英字のままで、G major は 사장조 と表示されます。言語を変えるには、<b>Settings</b> の <b>Language</b> をタップします。</p>
+<h3>カポの使い方は？</h3>
+<p>ギターを選んだ状態で、<b>Library</b> の調をタップします。12 種類の調の下にある <b>Capo</b> に、よく使うオープンコードのフォームで弾けるカポの位置が最大 3 か所と、そのとき使うフォームが表示されます。コード名は常に実際に鳴る音を示し、手の形を示すものではありません。カポを外すには <b>No capo</b> をタップします。</p>
+<h3>コードの名前を調べるには？</h3>
+<p><b>Chords</b> を開いて <b>Find a chord</b> をタップし、弾いている音を鍵盤またはギターの指板でタップします。アプリが対応する 40 種類のどれかに当てはまれば、2 つ目の音から名前が表示されます。同じ音の組み合わせに複数の名前が付くこともあり、どれが最初に表示されるかは一番低い音で決まります。アプリがマイクで音を聞き取ったり、録音からコードを判別したりすることはありません。</p>
+<h3>ノートの使い方は？</h3>
+<p><b>Library</b> で <b>Save</b> をタップすると、コード進行が調、楽器、カポと一緒に保存されます。<b>Notebook</b> で開くと、再生したりメモを書いたりできます。アイデアを削除するには、横にスワイプするか、開いてメモをタップし、<b>Delete idea</b> をタップします。Cadenzo Pro では、<b>Export</b> を使って、スマートフォンの共有シートからアイデアをテキストで送れます。</p>
+<h3>広告の設定を変えるには？</h3>
+<p>欧州経済領域、英国、スイスでは、Google のメッセージで広告の設定を尋ねられます。お住まいの地域で選べる項目がある場合は、<b>Settings</b> の <b>Ads and your data</b> で変更できます。Android では、どの国でも、スマートフォンの設定で広告 ID を削除することもできます。iPhone では、広告がパーソナライズされることはありません。詳しくは<a href="privacy-policy.html#choices">プライバシーポリシー</a>をご覧ください。</p>
+</section>
+
+<section aria-labelledby="progressions">
+<h2 id="progressions">コード進行について</h2>
+<p>ライブラリの内容は当社が自ら書き、名称と概念を音楽理論の資料と照らし合わせて確認しました。コードの聴こえ方や説明のしかたは 1 つとは限りません。<b>Why it works</b> で紹介しているのは、そのうちの 1 つです。コードのポジションもよく使われる弾き方であり、唯一の弾き方ではありません。</p>
+<p><b>独立したアプリです。いかなるアーティスト、作曲家、音楽出版社、学校、ブランドとも提携しておらず、後援や推奨も受けていません。名称は各権利者に帰属します。このアプリは演奏と作曲のための参考資料であり、音楽講座ではなく、先生の代わりになるものでもありません。</b></p>
+</section>
+
+<section aria-labelledby="credits">
+<h2 id="credits">クレジット</h2>
+<p>ピアノのサンプル音源：Alexander Holm 作「Salamander Grand Piano V3」（<a href="https://archive.org/details/SalamanderGrandPianoV3">https://archive.org/details/SalamanderGrandPianoV3</a>）。クリエイティブ・コモンズ 表示 3.0 非移植（Creative Commons Attribution 3.0 Unported）ライセンス（<a href="https://creativecommons.org/licenses/by/3.0/">https://creativecommons.org/licenses/by/3.0/</a>）に基づいて使用しています。サンプルは、このアプリのために選別、トリミング、圧縮しています。</p>
+<p>コード進行の名称と概念は、Mark Gotham、Kyle Gullings、Chelsey Hamm、Bryn Hughes、Brian Jarvis、Megan Lavengood、John Peterson 著「Open Music Theory」（<a href="https://viva.pressbooks.pub/openmusictheory/">https://viva.pressbooks.pub/openmusictheory/</a>、CC BY-SA 4.0）と照らし合わせて確認しました。同書の文章はこのアプリでは使用していません。</p>
+<p>同じクレジットは、アプリの <b>Settings</b> の <b>Credits</b> にもあります。</p>
+</section>
+
+<section aria-labelledby="data">
+<h2 id="data">お客様のデータ</h2>
+<ul>
+<li>保存したコード進行、メモ、設定は、お使いのスマートフォンとそのバックアップにのみ保存されます。当社が見ることも、復元することもできません。</li>
+<li>コード進行、コード、音はオフラインで使えます。アプリがインターネットを使うのは、広告の表示、購入の確認、リンクを開くときです。</li>
+<li>Google と RevenueCat が受け取る情報と、お客様の権利を行使する方法は、<a href="privacy-policy.html">プライバシーポリシー</a>で説明しています。</li>
+</ul>
+</section>
+
+<section aria-labelledby="publisher">
+<h2 id="publisher">発行元</h2>
+<address>
+<b>DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</b><br>
+Estr. João Ducim 12, Jardim Jamaica<br>
+Santo André – SP, 09185-000<br>
+ブラジル<br>
+メール：<a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a>
+</address>
+</section>
+</main>
+
+<footer>
+<p><a href="index.html">ヘルプ</a> <a href="privacy-policy.html">プライバシーポリシー</a> <a href="terms-of-use.html">利用規約</a> <a href="https://dakasa-app-store.github.io/">発行元のウェブサイト</a></p>
+<p>© 2027 DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</p>
+</footer>
+</body>
+</html>

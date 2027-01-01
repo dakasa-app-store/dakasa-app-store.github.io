@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Hilfe zu Chord Progression: Cadenzo für iPhone und Android. Schreib uns, stelle deine Käufe wieder her, verwalte oder kündige Cadenzo Pro und erfahre, wie Tonarten, Akkordnamen, Kapodaster und Notizbuch funktionieren.">
+<title>Hilfe – Chord Progression: Cadenzo</title>
+<meta name="theme-color" content="#1A1F21">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDI0IDEwMjQiIHdpZHRoPSIxMDI0IiBoZWlnaHQ9IjEwMjQiPjxnPjxyZWN0IHdpZHRoPSIxMDI0IiBoZWlnaHQ9IjEwMjQiIGZpbGw9IiNFQTlGNDAiLz48L2c+PGcgZmlsbD0iIzFBMUYyMSI+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNTEyIDUxMikgc2NhbGUoMC45KSByb3RhdGUoNDUpIHRyYW5zbGF0ZSgtNTEyIC00OTIpIj48cGF0aCBkPSJNNDUyIC02aDEyMGEyOCAyOCAwIDAgMSAyOCAyOHY5NGEyOCAyOCAwIDAgMSAtMjggMjhoLTEyMGEyOCAyOCAwIDAgMSAtMjggLTI4di05NGEyOCAyOCAwIDAgMSAyOCAtMjh6Ii8+PHJlY3QgeD0iNDYwIiB5PSIxMjQiIHdpZHRoPSIxMDQiIGhlaWdodD0iMzI2Ii8+PHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMzQzLjgzIDUyMS45MUExNzYgMTc2IDAgMSAxIDY4MC4xNyA1MjEuOTFBOTIgOTIgMCAwIDAgNjk2LjI1IDYwNi41M0EyMzYgMjM2IDAgMSAxIDMyNy43NSA2MDYuNTNBOTIgOTIgMCAwIDAgMzQzLjgzIDUyMS45MXpNNDI4IDU4My42YTg0IDg0IDAgMSAwIDE2OCAwYTg0IDg0IDAgMSAwIC0xNjggMHoiLz48L2c+PC9nPjwvc3ZnPg==">
+<style>
+/* Chord Progression: Cadenzo: colors of the design (docs/design/atelie/tokens.json, dark): slate and amber. */
+:root {
+  color-scheme: dark;
+  --fundo: #1A1F21;
+  --fundo-marca: #22272A;
+  --cartao: #22272A;
+  --borda: #32383B;
+  --texto: #E9EEF0;
+  --texto-2: #C2C6C9;
+  --link: #EA9F40;
+  --marcador: #9FA2A4;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; background: var(--fundo); color: var(--texto); font: 1.0625rem/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; overflow-wrap: break-word; }
+.marca { border-bottom: 1px solid var(--borda); background: var(--fundo-marca); }
+.marca a { display: flex; align-items: center; gap: .75rem; max-width: 44rem; margin: 0 auto; padding: .875rem 1.25rem; color: var(--texto); text-decoration: none; font-weight: 600; letter-spacing: .01em; }
+.marca a:hover span, .marca a:focus-visible span { text-decoration: underline; text-underline-offset: 3px; }
+.icone { display: block; flex: none; width: 40px; height: 40px; border-radius: 9px; box-shadow: 0 0 0 1px var(--borda); }
+.icone-grande { display: block; width: 88px; height: 88px; border-radius: 20px; box-shadow: 0 0 0 1px var(--borda); margin: 2rem 0 0; }
+header, main, footer { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
+main header { padding: 0; }
+h1 { font-size: 1.875rem; line-height: 1.2; margin: 1.75rem 0 .75rem; letter-spacing: -.01em; }
+h2 { font-size: 1.3rem; line-height: 1.3; margin: 2.5rem 0 .75rem; padding-top: 1.25rem; border-top: 1px solid var(--borda); }
+h3 { font-size: 1.05rem; line-height: 1.4; margin: 1.5rem 0 .4rem; }
+p, ul, ol { margin: 0 0 1rem; }
+ul, ol { padding-left: 1.4rem; }
+li { margin: 0 0 .5rem; }
+li::marker { color: var(--marcador); }
+a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 3px; overflow-wrap: anywhere; }
+a:hover, a:focus-visible { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; border-radius: 2px; }
+b, strong { font-weight: 600; color: var(--texto); }
+sup { line-height: 0; }
+.lead { font-size: 1.15rem; }
+.muted, .meta { color: var(--texto-2); }
+.card, nav.toc, address { background: var(--cartao); border: 1px solid var(--borda); border-radius: 12px; padding: 1rem 1.25rem; margin: 0 0 1rem; font-style: normal; }
+.card > :last-child, nav.toc > :last-child, address > :last-child { margin-bottom: 0; }
+nav.toc { margin: 1.5rem 0; }
+nav.toc h2 { margin: 0 0 .5rem; padding: 0; border: 0; font-size: 1rem; }
+nav.toc ol { margin: 0; padding-left: 1.25rem; }
+nav.toc li { margin: 0 0 .25rem; }
+footer { margin-top: 2.5rem; padding-top: 1rem; padding-bottom: 2.5rem; border-top: 1px solid var(--borda); color: var(--texto-2); font-size: .95rem; }
+footer a { margin-right: 1rem; }
+.linguas b { margin-right: 1rem; }
+</style>
+</head>
+<body>
+<div class="marca"><a href="index.html"><svg class="icone" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><g><rect width="1024" height="1024" fill="#EA9F40"/></g><g fill="#1A1F21"><g transform="translate(512 512) scale(0.9) rotate(45) translate(-512 -492)"><path d="M452 -6h120a28 28 0 0 1 28 28v94a28 28 0 0 1 -28 28h-120a28 28 0 0 1 -28 -28v-94a28 28 0 0 1 28 -28z"/><rect x="460" y="124" width="104" height="326"/><path fill-rule="evenodd" d="M343.83 521.91A176 176 0 1 1 680.17 521.91A92 92 0 0 0 696.25 606.53A236 236 0 1 1 327.75 606.53A92 92 0 0 0 343.83 521.91zM428 583.6a84 84 0 1 0 168 0a84 84 0 1 0 -168 0z"/></g></g></svg><span>Chord Progression: Cadenzo</span></a></div>
+<header>
+<svg class="icone-grande" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><g><rect width="1024" height="1024" fill="#EA9F40"/></g><g fill="#1A1F21"><g transform="translate(512 512) scale(0.9) rotate(45) translate(-512 -492)"><path d="M452 -6h120a28 28 0 0 1 28 28v94a28 28 0 0 1 -28 28h-120a28 28 0 0 1 -28 -28v-94a28 28 0 0 1 28 -28z"/><rect x="460" y="124" width="104" height="326"/><path fill-rule="evenodd" d="M343.83 521.91A176 176 0 1 1 680.17 521.91A92 92 0 0 0 696.25 606.53A236 236 0 1 1 327.75 606.53A92 92 0 0 0 343.83 521.91zM428 583.6a84 84 0 1 0 168 0a84 84 0 1 0 -168 0z"/></g></g></svg>
+<h1>Hilfe zu Chord Progression: Cadenzo</h1>
+<p class="lead">Such dir eine Akkordfolge aus, spiel sie in jeder Tonart, hör sie dir an und sieh, wo du auf der Gitarre oder dem Klavier greifst. Danach speicherst du die Idee in deinem Notizbuch.</p>
+<p class="muted">Chord Progression: Cadenzo ist eine App für iPhone und Android. Du bekommst sie im App Store und bei Google Play in den Ländern, in denen der jeweilige Store sie anbietet. Auf deinem Smartphone heißt sie Cadenzo. Anbieter ist DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA.</p>
+</header>
+
+<main>
+<section aria-labelledby="help">
+<h2 id="help">Kontakt</h2>
+<div class="card">
+<p>Unsere E-Mail-Adresse ist <a href="mailto:suporte@dakasa.me?subject=Cadenzo">suporte@dakasa.me</a>.</p>
+</div>
+<p>Damit wir dir besser helfen können, schreib uns bitte:</p>
+<ul>
+<li>ob du ein iPhone oder ein Android-Smartphone benutzt;</li>
+<li>welche Version der App du hast (sie steht in der App-Liste deines Smartphones);</li>
+<li>was du gerade gemacht hast und was passiert ist;</li>
+<li>wenn es um einen Kauf geht, die Bestellnummer auf deinem Beleg vom App Store oder von Google Play.</li>
+</ul>
+<p>Sieht ein Akkord falsch aus oder klingt er falsch? Nenn uns die Akkordfolge oder den Akkord, die Tonart, das Instrument und die Option, die du unter <b>Chord names</b> eingestellt hast.</p>
+</section>
+
+<section aria-labelledby="restore">
+<h2 id="restore">Käufe wiederherstellen</h2>
+<p>Die App hat keine Benutzerkonten. Cadenzo Pro und „Remove ads“ gehören zu dem App-Store- oder Google-Play-Konto, mit dem sie gekauft wurden. Wenn du die App neu installiert oder das Smartphone gewechselt hast, melde dich dort mit demselben Konto an und geh dann so vor:</p>
+<ol>
+<li>Öffne die App und tippe auf <b>Settings</b>.</li>
+<li>Tippe auf <b>Cadenzo Pro</b>.</li>
+<li>Tippe ganz unten auf dem Bildschirm auf <b>Restore</b>.</li>
+</ol>
+<p>Damit holst du sowohl das Abo als auch den Einmalkauf zurück. Käufe lassen sich nicht von einem Store in den anderen übertragen: Was du auf einem iPhone gekauft hast, kannst du nicht auf einem Android-Smartphone wiederherstellen und umgekehrt.</p>
+<p>Wenn die App meldet, dass es keine Käufe gibt, prüfe, ob dein Smartphone online ist und ob du das Konto verwendest, mit dem du gekauft hast. Klappt es immer noch nicht, schreib uns und gib die Bestellnummer auf deinem Beleg an.</p>
+</section>
+
+<section aria-labelledby="subscription">
+<h2 id="subscription">Cadenzo Pro verwalten oder kündigen</h2>
+<p>Abos werden von Apple oder Google abgerechnet und verwaltet. Du kannst deins jederzeit ändern oder kündigen.</p>
+
+<h3>In der App</h3>
+<p>Wenn du ein aktives Abo hast, tippe auf <b>Settings</b> und dann auf <b>Manage subscription</b>. Es öffnen sich deine Abos im App Store oder bei Google Play.</p>
+
+<h3>Auf dem iPhone</h3>
+<ol>
+<li>Öffne auf deinem iPhone die <b>Einstellungen</b> und tippe auf deinen Namen.</li>
+<li>Tippe auf <b>Abonnements</b>.</li>
+<li>Tippe auf Cadenzo Pro und dann auf <b>Abo kündigen</b>.</li>
+</ol>
+<p>Du kannst auch direkt <a href="https://apps.apple.com/account/subscriptions">deine Abos im App Store</a> öffnen.</p>
+
+<h3>Auf einem Android-Smartphone</h3>
+<ol>
+<li>Öffne den <b>Google Play Store</b>.</li>
+<li>Tippe auf dein Profilsymbol, auf <b>Zahlungen &amp; Abos</b> und auf <b>Abos</b>.</li>
+<li>Wähle Cadenzo Pro aus und tippe auf <b>Abo kündigen</b>.</li>
+</ol>
+<p>Du kannst auch direkt <a href="https://play.google.com/store/account/subscriptions">deine Abos bei Google Play</a> öffnen.</p>
+
+<h3>Gut zu wissen</h3>
+<ul>
+<li>Damit dir der nächste Zeitraum nicht berechnet wird, kündige vor dem Ende des laufenden: im App Store mindestens 24 Stunden vorher, bei Google Play jederzeit vor der Verlängerung. Dasselbe gilt für die kostenlose Testphase des Jahresabos.</li>
+<li>Wenn du die App löschst, ist das Abo damit nicht gekündigt.</li>
+<li>Nach der Kündigung bleibt Pro bis zum Ende des bezahlten Zeitraums oder der Testphase aktiv.</li>
+<li>„Remove ads“ ist ein Einmalkauf und kein Abo: Da gibt es nichts zu kündigen.</li>
+<li>Apple und Google bearbeiten Zahlungen, Erstattungen und, soweit gesetzlich vorgesehen, das Widerrufsrecht nach ihren eigenen Regeln. Für den App Store stellst du deine Anfrage unter <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. Für Google Play findest du alles auf <a href="https://support.google.com/googleplay/answer/2479637?hl=en">der Hilfeseite zu Erstattungen</a>. Mehr dazu steht in den <a href="terms-of-use.html#withdrawal">Nutzungsbedingungen</a>.</li>
+</ul>
+</section>
+
+<section aria-labelledby="plans">
+<h2 id="plans">Was kostenlos ist und was Pro dazugibt</h2>
+<p>Kostenlos kannst du alle Akkordfolgen aus Pop, Rock, Blues, Folk und Klassik in allen 12 Tonarten öffnen, auf Gitarre oder Klavier, sie anhören, nachlesen, warum sie funktionieren, eine Position für den Kapodaster finden, 40 Akkordtypen in ihrer ersten Griffposition nachschlagen, einen Akkord anhand seiner Töne benennen und beliebig viele Ideen mit eigenen Notizen speichern. Die kostenlose Version zeigt Werbung von Google AdMob: ein Banner in der Liste der Akkordfolgen und im Notizbuch und ab und zu eine bildschirmfüllende Anzeige, nachdem du mehrere Ideen gespeichert hast.</p>
+<ul>
+<li><b>Cadenzo Pro</b> ist ein Monats- oder Jahresabo. Es schaltet die Akkordfolgen aus Jazz, Soul, Latin und Filmmusik sowie die modalen Akkordfolgen frei, dazu alle Positionen jedes Akkords auf dem Griffbrett und dem Klavier und den Export aus dem Notizbuch, und es entfernt die Werbung. Beim Jahresabo sind für alle, die zum ersten Mal abonnieren, 7 Tage kostenlos, sofern der Store es zulässt.</li>
+<li><b>Remove ads</b> ist ein Einmalkauf, der nur die Werbung entfernt. Die übrigen Pro-Funktionen sind nicht enthalten.</li>
+</ul>
+<p>Was zu Pro gehört, ist in der App mit „Pro“ gekennzeichnet. Der App Store oder Google Play zeigt dir den Preis, bevor du bestätigst. Um die Abos zu sehen, tippe auf <b>Settings</b> und dann auf <b>Cadenzo Pro</b>. Den Einmalkauf findest du in den <b>Settings</b> unter <b>Remove ads</b>.</p>
+</section>
+
+<section aria-labelledby="questions">
+<h2 id="questions">Häufige Fragen</h2>
+<h3>Wie wechsle ich die Tonart?</h3>
+<p>Tippe in der <b>Library</b> oben auf die Tonart, zum Beispiel „G-Dur“, und wähle eine der 12 Tonarten aus. Die Akkorde ändern sich sofort. Bei einer Akkordfolge in Moll siehst du die 12 Molltonarten.</p>
+<h3>Wie wechsle ich zwischen Gitarre und Klavier?</h3>
+<p>Tippe in der <b>Library</b> oben auf den Namen des Instruments und wähle <b>Guitar</b> oder <b>Piano</b>. Die Auswahl gilt für die ganze App. Der Klang ist in beiden Fällen ein Klavier. Wenn du mit links spielst, schalte in den <b>Settings</b> die Option <b>Left-handed guitar</b> ein.</p>
+<h3>Wie wähle ich eine andere Akkordfolge aus?</h3>
+<p>Tippe in der <b>Library</b> auf den Namen der Akkordfolge. Du kannst nach Name, Stil oder Akkord suchen oder nach Stil und Stimmung filtern. <b>Why it works</b> ganz oben in der Liste erklärt, welche Aufgabe jeder Akkord in der geöffneten Akkordfolge hat.</p>
+<h3>Wie ändere ich die Schreibweise der Akkorde?</h3>
+<p>Öffne die <b>Settings</b> und tippe auf <b>Chord names</b>. Es gibt drei Optionen:</p>
+<ul>
+<li><b>Letters:</b> die internationale Schreibweise C, D, E, F, G, A, B. Das B ist hier der Ton, der auf Deutsch H heißt;</li>
+<li><b>Do-Re-Mi:</b> Do, Re, Mi, Fa, Sol, La, Si;</li>
+<li><b>German:</b> die deutsche Schreibweise. Aus dem internationalen B wird H, und aus B♭ wird B.</li>
+</ul>
+<p>Die App startet mit der Schreibweise, die in ihrer Sprache üblich ist, auf Deutsch also mit H und B. Auf Japanisch und Koreanisch bleiben die Akkorde bei Buchstaben, und der Name der Tonart steht in der jeweiligen Sprache, zum Beispiel ト長調 oder 사장조 für G-Dur. Um die Sprache zu ändern, tippe in den <b>Settings</b> auf <b>Language</b>.</p>
+<h3>Wie funktioniert der Kapodaster?</h3>
+<p>Wähle die Gitarre aus und tippe in der <b>Library</b> auf die Tonart. Unter den 12 Tonarten zeigt dir <b>Capo</b> bis zu drei Bünde, in denen du mit dem Kapodaster gängige offene Griffe verwenden kannst, und welche Griffe das sind. Die Akkordnamen geben immer an, was erklingt, und nicht, was du greifst. Um den Kapodaster wieder abzunehmen, tippe auf <b>No capo</b>.</p>
+<h3>Wie finde ich den Namen eines Akkords?</h3>
+<p>Öffne <b>Chords</b>, tippe auf <b>Find a chord</b> und dann auf der Klaviatur oder dem Griffbrett auf die Töne, die du spielst. Ab dem zweiten Ton erscheint der Name, sofern die Töne einen der 40 Akkordtypen bilden, die die App kennt. Dieselben Töne können mehrere Namen haben: Der tiefste Ton entscheidet, welcher zuerst kommt. Die App hört nicht über das Mikrofon mit und erkennt keine Akkorde in Aufnahmen.</p>
+<h3>Wie funktioniert das Notizbuch?</h3>
+<p>Tippe in der <b>Library</b> auf <b>Save</b>, um die Akkordfolge mit Tonart, Instrument und Kapodaster zu speichern. Im <b>Notebook</b> kannst du sie öffnen, um sie abzuspielen oder eine Notiz zu schreiben. Um eine Idee zu löschen, wische sie zur Seite, oder öffne sie, tippe auf die Notiz und dann auf <b>Delete idea</b>. Mit Cadenzo Pro verschickst du die Idee über <b>Export</b> als Text, und zwar über das Teilen-Menü deines Smartphones.</p>
+<h3>Wie ändere ich meine Werbeeinstellungen?</h3>
+<p>Im Europäischen Wirtschaftsraum, im Vereinigten Königreich und in der Schweiz fragt dich eine Mitteilung von Google danach. Wenn es dort, wo du lebst, etwas auszuwählen gibt, kannst du deine Auswahl in den <b>Settings</b> unter <b>Ads and your data</b> ändern. Auf Android kannst du außerdem in jedem Land die Werbe-ID in den Einstellungen deines Smartphones löschen. Auf dem iPhone ist die Werbung nie personalisiert. Ausführlich steht das in der <a href="privacy-policy.html#choices">Datenschutzerklärung</a>.</p>
+</section>
+
+<section aria-labelledby="progressions">
+<h2 id="progressions">Über die Akkordfolgen</h2>
+<p>Wir haben die Bibliothek selbst geschrieben und die Namen und Begriffe anhand von Quellen zur Musiktheorie geprüft. Oft kann man einen Akkord auf mehr als eine Weise hören oder erklären: <b>Why it works</b> zeigt dir eine davon. Die Akkordpositionen sind gängige Arten, den jeweiligen Akkord zu spielen, aber nicht die einzigen.</p>
+<p><b>Unabhängige App. Nicht verbunden mit Künstlern, Komponisten, Musikverlagen, Schulen oder Marken und von ihnen weder gesponsert noch empfohlen. Die Namen gehören ihren jeweiligen Inhabern. Die App ist ein Nachschlagewerk zum Spielen und Schreiben, kein Musikkurs und kein Ersatz für eine Lehrkraft.</b></p>
+</section>
+
+<section aria-labelledby="credits">
+<h2 id="credits">Quellen und Mitwirkende</h2>
+<p>Klaviersamples: „Salamander Grand Piano V3“ von Alexander Holm (<a href="https://archive.org/details/SalamanderGrandPianoV3">https://archive.org/details/SalamanderGrandPianoV3</a>), lizenziert unter Creative Commons Attribution 3.0 Unported (<a href="https://creativecommons.org/licenses/by/3.0/">https://creativecommons.org/licenses/by/3.0/</a>). Die Samples wurden für diese App ausgewählt, zugeschnitten und komprimiert.</p>
+<p>Die Namen und Konzepte der Akkordfolgen wurden mit Open Music Theory von Mark Gotham, Kyle Gullings, Chelsey Hamm, Bryn Hughes, Brian Jarvis, Megan Lavengood und John Peterson abgeglichen (<a href="https://viva.pressbooks.pub/openmusictheory/">https://viva.pressbooks.pub/openmusictheory/</a>), CC BY-SA 4.0. Die App verwendet keinen Text aus dem Buch.</p>
+<p>Dieselben Angaben findest du in der App in den <b>Settings</b> unter <b>Credits</b>.</p>
+</section>
+
+<section aria-labelledby="data">
+<h2 id="data">Deine Daten</h2>
+<ul>
+<li>Deine gespeicherten Akkordfolgen, Notizen und Einstellungen liegen nur auf deinem Smartphone und in dessen Backup. Wir können sie weder sehen noch wiederherstellen.</li>
+<li>Die Akkordfolgen, die Akkorde und der Ton funktionieren offline. Die App nutzt das Internet für die Werbung, zum Prüfen deiner Käufe und zum Öffnen von Links.</li>
+<li>Die <a href="privacy-policy.html">Datenschutzerklärung</a> erklärt, was Google und RevenueCat erhalten und wie du deine Rechte ausübst.</li>
+</ul>
+</section>
+
+<section aria-labelledby="publisher">
+<h2 id="publisher">Anbieter</h2>
+<address>
+<b>DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</b><br>
+Estr. João Ducim 12, Jardim Jamaica<br>
+Santo André – SP, 09185-000<br>
+Brasilien<br>
+E-Mail: <a href="mailto:suporte@dakasa.me">suporte@dakasa.me</a>
+</address>
+</section>
+</main>
+
+<footer>
+<p><a href="index.html">Hilfe</a> <a href="privacy-policy.html">Datenschutzerklärung</a> <a href="terms-of-use.html">Nutzungsbedingungen</a> <a href="https://dakasa-app-store.github.io/">Website des Anbieters</a></p>
+<p>© 2027 DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA</p>
+</footer>
+</body>
+</html>
