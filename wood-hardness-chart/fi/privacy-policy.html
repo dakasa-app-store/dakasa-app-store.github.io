@@ -49,7 +49,7 @@ footer a { margin-right: .75rem; }
 <main>
 <header>
 <h1>Puulajit-sovelluksen tietosuojakäytäntö</h1>
-<p class="meta"><strong>Voimaantulopäivä:</strong> 24. joulukuuta 2026</p>
+<p class="meta"><strong>Voimaantulopäivä:</strong> 1. tammikuuta 2027</p>
 </header>
 
 <p>Tässä tietosuojakäytännössä kerrotaan, miten iOS- ja Android-laitteille tehty Puulajit-sovellus (”sovellus”) käsittelee tietoja. Sovelluksen julkaisee App Storessa ja Google Playssa DAKASA SOCIAL MIDIA &amp; ENGAJAMENTOS LTDA, joka on brasilialainen rajavastuuyhtiö (”me”).</p>
@@ -93,7 +93,8 @@ footer a { margin-right: .75rem; }
 <li><strong>Vertailusi:</strong> puulajit, jotka lisäät vertailuun.</li>
 <li><strong>Muistiinpanot</strong> (Puulajit Pro): se, mitä kirjoitat puulajista.</li>
 <li><strong>Asetukset:</strong> mittayksiköt, järjestys, suodattimet ja sovellukselle valitsemasi kieli.</li>
-<li><strong>Arvostelupyyntö:</strong> kuinka monena päivänä olet käyttänyt sovellusta ja niistä viimeisin, muutama katsomistasi puulajeista, viimeisin päivä, jona näit Pro-tilaukset tai koko näytön mainoksen, ja sovellusversio, joka viimeksi pyysi arvostelua, jotta sovellus ei pyydä sitä liian aikaisin, huonolla hetkellä tai kahdesti samassa versiossa.</li>
+<li><strong>Arvostelupyyntö:</strong> kuinka monena päivänä olet käyttänyt sovellusta ja niistä viimeisin, muutama katsomistasi puulajeista, viimeisin päivä, jona näit Pro-tilaukset, ilmaisen vertailun rajan tai koko näytön mainoksen, ja sovellusversio, joka viimeksi pyysi arvostelua, jotta sovellus ei pyydä sitä liian aikaisin, huonolla hetkellä tai kahdesti samassa versiossa.</li>
+<li><strong>Mainosrajat:</strong> sulkemiesi puulajien ja vertailujen määrä, päivä, jona laskenta alkoi, viimeaikaisten koko näytön mainosten määrä ja viimeisin päivä, jona katsoit mainoksen verrataksesi neljättä puulajia, jotta sovellus voi rajoittaa, kuinka usein mainoksia näytetään.</li>
 <li><strong>Ostojen tila:</strong> tieto siitä, onko Pro tai ”Poista mainokset” käytössä, jotta sovellus toimii ilman verkkoyhteyttä eikä näytä mainoksia maksaville käyttäjille. Myös RevenueCatin SDK säilyttää laitteella satunnaisen käyttäjätunnuksesi ja välimuistikopion ostoistasi.</li>
 </ul>
 <p>Nämä tiedot pysyvät laitteellasi lukuun ottamatta sitä, mitä RevenueCatin SDK lähettää RevenueCatille ja mistä kerrotaan kohdassa ”<a href="#purchases">Ostot</a>”. Emme voi nähdä, käyttää tai palauttaa niitä.</p>
@@ -110,6 +111,7 @@ footer a { margin-right: .75rem; }
 <section id="admob">
 <h2>Google AdMobin mainonta</h2>
 <p>Sovellus käyttää Google Mobile Ads SDK:ta (Google AdMob) mainosten näyttämiseen ja Googlen User Messaging Platform (UMP) SDK:ta tietosuoja- ja suostumusviestien näyttämiseen silloin, kun niitä vaaditaan. Molemmat ovat Googlen tarjoamia.</p>
+<p>Ilmaisessa versiossa näkyy mainoksia kolmessa paikassa: banneri taulukon alareunassa, silloin tällöin koko näytön mainos, kun suljet puulajin tai vertailun, ja vapaaehtoinen mainos, jonka voit halutessasi katsoa, jotta voit verrata neljättä puulajia keskiyöhön asti.</p>
 <p>Googlen Mobile Ads SDK:sta antamien tietojen mukaan SDK kerää ja lähettää Googlelle automaattisesti seuraavat tiedot, kun sovellus pyytää tai näyttää mainoksen:</p>
 <ul>
 <li><strong>IP-osoite,</strong> jonka perusteella voidaan arvioida laitteesi yleinen sijainti.</li>
@@ -147,7 +149,7 @@ footer a { margin-right: .75rem; }
 <section id="choices">
 <h2>Suostumus ja mainosten tietosuojavalinnat</h2>
 <ul>
-<li><strong>Tietosuojaviestit.</strong> Jos laki edellyttää valintaasi ennen mainosten lataamista, esimerkiksi Euroopan talousalueella, Yhdistyneessä kuningaskunnassa ja Sveitsissä, sovellus näyttää avattaessa Googlen suostumusviestin. Niissä Yhdysvaltain osavaltioissa, joissa on kuluttajien tietosuojalakeja, Googlen viesti henkilötietojen myynnistä tai jakamisesta avataan kohdasta <strong>Tietoja &gt; Mainosten tietosuojavalinnat</strong> eikä sovelluksen käynnistyessä. Googlen UMP SDK tallentaa valintasi laitteellesi.</li>
+<li><strong>Tietosuojaviestit.</strong> Jos laki edellyttää valintaasi ennen mainosten lataamista, esimerkiksi Euroopan talousalueella, Yhdistyneessä kuningaskunnassa ja Sveitsissä, sovellus näyttää Googlen suostumusviestin, kun lopetat ensimmäisen kerran puulajin tai vertailun tarkastelun, ennen kuin se lataa yhtään mainosta. Niissä Yhdysvaltain osavaltioissa, joissa on kuluttajien tietosuojalakeja, Googlen viesti henkilötietojen myynnistä tai jakamisesta avataan kohdasta <strong>Tietoja &gt; Mainosten tietosuojavalinnat</strong> eikä sovelluksen käynnistyessä. Googlen UMP SDK tallentaa valintasi laitteellesi.</li>
 <li><strong>Muuta valintaasi milloin tahansa.</strong> Avaa sovellus, napauta <strong>Tietoja</strong> (oikeassa yläkulmassa) ja sitten <strong>Mainosten tietosuojavalinnat</strong>. Vaihtoehto näkyy, kun sovelluksessa on mainoksia ja alueellasi käytetään tietosuojaviestiä. Jos ostat Puulajit Pron tai ”Poista mainokset” -tuotteen, sovellus ei enää pyydä mainoksia eikä näytä vaihtoehtoa. Jos Pro päättyy, mainokset ja vaihtoehto palaavat.</li>
 <li><strong>iPhonen seurantalupa.</strong> iPhonessa, iPadissa ja muissa Applen laitteissa sovellus ei seuraa sinua siinä merkityksessä, jossa Apple määrittelee seurannan (katso ”<a href="#admob">Google AdMobin mainonta</a>”). Siksi se ei pyydä lupaa seurata sinua, eikä mainostunniste (IDFA) ole sovelluksen tai Googlen käytettävissä.</li>
 <li><strong>Androidin mainostunnus.</strong> Voit nollata tai poistaa mainostunnuksesi laitteen asetuksissa (useimmissa laitteissa Asetukset &gt; Yksityisyys &gt; Mainokset tai Asetukset &gt; Google &gt; Mainokset).</li>
